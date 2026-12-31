@@ -1,0 +1,173 @@
+{
+ "format": "ll-bodypresets/1",
+ "note": "LeonidaLabsSE 0.69: community body presets (Body sliders). Codes checked against bodysliders.json.",
+ "presets": [
+  {
+   "id": "p01",
+   "who": "lucia",
+   "name": "Slim curvy",
+   "credit": "Shaniqwa",
+   "code": "SGBODY1-f2c26caf.62edb869.eff80fdd.d850f1ac.1959e557.b0b8830d.e50b1137.bcbdc322.e619434a",
+   "pics": [
+    "ll-presets/p01-1.webp",
+    "ll-presets/p01-2.webp"
+   ]
+  },
+  {
+   "id": "p02",
+   "who": "lucia",
+   "name": "Big round butt",
+   "credit": "Shaniqwa",
+   "code": "SGBODY1-4fccae9a.bb2f7204.1cf9908b.1045854b.e180d739.ba26c63b.ca9a0cef.e98904df.1959e557.e2cf81e3.a968f6c6.e50b1137.778859ce",
+   "pics": [
+    "ll-presets/p02-1.webp"
+   ]
+  },
+  {
+   "id": "p03",
+   "who": "lucia",
+   "name": "Fit hourglass",
+   "credit": "Shaniqwa",
+   "code": "SGBODY1-dba1c2ee.d5e5c291.1cf9908b.452ea98b.55e755a9.bb53d042.28cadf0c.0f29664d.2de666db.d760c515.ae407e41.2d02bc5c.ab0ce5d8.7a8a216c.e9c38bc1.66a13844.4db43c13.24f96806.62f1a97c.bc2d2c58.0300d05b.4a2ef8e4.715e8f1f.e2cf81e3.11c8cc14.73042db1.55bc168d.61a642b9.3845e72b.78dbdd55.8d3200df.0a4780c5.c16b785b",
+   "pics": [
+    "ll-presets/p03-1.webp"
+   ]
+  },
+  {
+   "id": "p04",
+   "who": "lucia",
+   "name": "Athletic thick",
+   "credit": "V",
+   "code": "SGBODY1-61e84f1d.a1c5ccdd.03266a09.f21716c8.bb53d042.07168619.3c70ef3c.2b7db278.265cffcd.ab0ce5d8.e9c38bc1.4db43c13.e98904df.0f0dea89.d850f1ac.01f83d44.103e6500.51f8fc3c.efc1259f.afe7c820.8a0be93b.74c897e3",
+   "pics": [
+    "ll-presets/p04-1.webp"
+   ]
+  },
+  {
+   "id": "p05",
+   "who": "lucia",
+   "name": "Athletic slim",
+   "credit": "V",
+   "code": "SGBODY1-f2c26caf.178bb5f3.03266a09.a26315f1.a3c60b08.2b7db278.265cffcd.ab0ce5d8.e9c38bc1.4db43c13.e98904df.d850f1ac.01f83d44.e2cf81e3.e0621b4c.59d3f793.eb20cc79.8a0be93b.74c897e3",
+   "pics": [
+    "ll-presets/p05-1.webp"
+   ]
+  },
+  {
+   "id": "p06",
+   "who": "lucia",
+   "name": "Slim flat stomach",
+   "credit": "V",
+   "code": "SGBODY1-9187134f.53f9a174.1045854b.b5be17ed.07168619.e180d739.ba26c63b.ab0ce5d8.cef84f6f.4db43c13.a93712f0.6dd01854.d850f1ac.97e8810d.a3de6d52.e1a19f27.b0360bc4.a927382a.066f791f.60f230a5.cf2d2ce2.111d886e.66592c6a.0a4780c5.74c897e3",
+   "pics": [
+    "ll-presets/p06-1.webp"
+   ]
+  },
+  {
+   "id": "p07",
+   "who": "lucia",
+   "name": "Thick",
+   "credit": "V",
+   "code": "SGBODY1-e3a5b95a.a1c5ccdd.03266a09.9356d783.e180d739.2b7db278.ae407e41.ab0ce5d8.41255628.d39ea025.14d7cb92.e98904df.0f0dea89.d850f1ac.01f83d44.103e6500.11c8cc14.fdc48c88.efc1259f.60f230a5.1eb1d72e.534a1046.d72ba480.7ad9d1d3.110cd8f4",
+   "pics": [
+    "ll-presets/p07-1.webp",
+    "ll-presets/p07-2.webp"
+   ]
+  },
+  {
+   "id": "p08",
+   "who": "lucia",
+   "name": "Medium thick",
+   "credit": "V",
+   "code": "SGBODY1-03ff7512.1cf9908b.03266a09.a26315f1.52e888ed.07168619.2484bc76.e180d739.2b7db278.ae407e41.44c4dc7c.ab0ce5d8.cef84f6f.4db43c13.1d70a417.a93712f0.6dd01854.d850f1ac.0ff1d707.2d29021d.11c8cc14.55d45e0a.49fafaf7.066f791f.60f230a5.cf2d2ce2.78dbdd55.b60e8237.512c7f8d.74c897e3",
+   "pics": [
+    "ll-presets/p08-1.webp",
+    "ll-presets/p08-2.webp"
+   ]
+  },
+  {
+   "id": "p09",
+   "who": "lucia",
+   "name": "Normal thick",
+   "credit": "V",
+   "code": "SGBODY1-61e84f1d.bb2f7204.d495c9cc.9adb4624.9356d783.e0b6a8d3.07168619.2484bc76.e180d739.2b7db278.ae407e41.ab0ce5d8.cef84f6f.4db43c13.1d70a417.a93712f0.6dd01854.d850f1ac.1959e557.5f8cbaf6.e0621b4c.b0360bc4.a927382a.066f791f.60f230a5.cf2d2ce2.eb20cc79.66592c6a.94e6fffd.74c897e3",
+   "pics": [
+    "ll-presets/p09-1.webp",
+    "ll-presets/p09-2.webp"
+   ]
+  },
+  {
+   "id": "p10",
+   "who": "lucia",
+   "name": "BBL Barbie",
+   "credit": "Barbie (posted by Shaniqwa)",
+   "code": "SGBODY1-76dc7729.178bb5f3.1045854b.b5be17ed.e180d739.10ab62cb.32175688.bc186131.0ff1d707.22df1f5d.e50b1137.3845e72b.3e6c15d6.e619434a.535c3858.7ad9d1d3",
+   "pics": [
+    "ll-presets/p10-1.webp",
+    "ll-presets/p10-2.webp"
+   ]
+  },
+  {
+   "id": "p11",
+   "who": "lucia",
+   "name": "Slim natural",
+   "credit": "Wild patrick (posted by danny)",
+   "code": "SGBODY1-61e84f1d.3a54fe6d.55e755a9.5d4a9ff1.c5591e92.2484bc76.e180d739.265cffcd.6ea43d5e.2d3c0db5.042bbbc9.37bd1cac.25386d04.a9024134.00fb4013.6b9514fe.05a96d9a.0959eaa2.ec953a4a.c1ab5a6f.e06e1984.7e496ecb.2a64ba2d.8f911918.10bf34e5.94ba9707.6a2764ea.8dcf88df.c16b785b",
+   "pics": [
+    "ll-presets/p11-1.webp",
+    "ll-presets/p11-2.webp"
+   ]
+  },
+  {
+   "id": "p12",
+   "who": "jason",
+   "name": "Max muscle",
+   "credit": "Shaniqwa",
+   "code": "SGBODY1-bb2f7204.1cf9908b.65fe1695.bb53d042.07168619.0f29664d.2de666db.2b7db278.ae407e41.0c24c77c.ab0ce5d8.3b5365db.41255628.bec15f6b.4db43c13.a74ebb70.ef4f4a05.e602bd89.11c8cc14.304b6df1.69689ccc.969e1dea",
+   "pics": [
+    "ll-presets/p12-1.webp",
+    "ll-presets/p12-2.webp"
+   ]
+  },
+  {
+   "id": "p13",
+   "who": "jason",
+   "name": "Shredded",
+   "credit": "Zaid (posted by Shaniqwa)",
+   "code": "SGBODY1-f2c26caf.0a1e6220.178bb5f3.65fe1695.a26315f1.bb53d042.07168619.0f29664d.e180d739.d760c515.ae407e41.b74d436f.c9d80c77.cd69fc43.4cd94fab.bec15f6b.4db43c13.a74ebb70.128a6180.ff83119d.33185b2a.27f135a5.7835c27c.5f8cbaf6.51f8fc3c.fdc48c88.67d1240a.cc1be5c1.5c732539.6f1b9bc2.e619434a.f8cd0eeb",
+   "pics": [
+    "ll-presets/p13-1.webp"
+   ]
+  },
+  {
+   "id": "p14",
+   "who": "jason",
+   "name": "Big bearded build",
+   "credit": "Shaniqwa",
+   "code": "SGBODY1-dba1c2ee.6b8d4395.bb53d042.07168619.0f29664d.2de666db.2b7db278.ae407e41.0c24c77c.ab0ce5d8.3b5365db.41255628.bec15f6b.4db43c13.a74ebb70.128a6180.830441f3.32d95948.507d342c.1959e557.ad2717eb.1d7862a3.bd7b0612.e50b1137.bcbdc322.cb306246.78dbdd55.c4ae7c26",
+   "pics": [
+    "ll-presets/p14-1.webp"
+   ]
+  },
+  {
+   "id": "p15",
+   "who": "jason",
+   "name": "Muscular lean legs",
+   "credit": "Shaniqwa",
+   "code": "SGBODY1-bb53d042.07168619.0f29664d.2de666db.2b7db278.ae407e41.0c24c77c.ab0ce5d8.3b5365db.41255628.bec15f6b.4db43c13.a74ebb70.128a6180.e0ca00f5.32175688.dc319bf7.c441e20c.304b6df1.69689ccc.1020b55d.969e1dea",
+   "pics": [
+    "ll-presets/p15-1.webp"
+   ]
+  },
+  {
+   "id": "p16",
+   "who": "jason",
+   "name": "Lean",
+   "credit": "Shaniqwa",
+   "code": "SGBODY1-5d4a9ff1.07168619.0f29664d.0b4b4c93.6ea43d5e.57e6185a.37bd1cac.25386d04.1d70a417.6dd01854.bc186131.f8f84887.fb971e2e.079147b6.22df1f5d.8081ee58.f40ad0f6.ebd5c74c.07e4a424.8a76a35b.2295229b.1283a1ae",
+   "pics": [
+    "ll-presets/p16-1.webp"
+   ]
+  }
+ ]
+}

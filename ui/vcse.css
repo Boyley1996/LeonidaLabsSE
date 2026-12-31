@@ -1,0 +1,1461 @@
+/* Copyright (C) 2026 Boyley1996 (LeonidaLabsSE, https://github.com/Boyley1996) - GNU GPL v3 with the additional terms in NOTICE. */
+/* Vice City Save Editor: Boyley1996's private build of Save Garage. Its look (neon pink and Vice City cyan) and the
+   reworked screens: the brand, the Character look tabs, the Add by hash cards. Loaded last, so it wins. */
+:root {
+  --vc-pink: #ff2d95;
+  --vc-pink-soft: #ff8cc6;
+  --vc-cyan: #22d3ee;
+  --vc-cyan-soft: #8be9f7;
+  --vc-card: #14121c;
+  --vc-line: #2c2838;
+  --sg-vice-magenta: var(--vc-pink);
+  --sg-coral: #ff4fa3;
+  --sg-tangerine: var(--vc-cyan);
+  --sg-flamingo: var(--vc-pink-soft);
+}
+
+/* ---- brand */
+.brand.vc-brand { display: flex; align-items: center; gap: .7rem; text-decoration: none; }
+.vc-logo { display: flex; flex-direction: column; line-height: .9; }
+.vc-logo-a { font-family: "Archivo SG", sans-serif; font-style: italic; font-weight: 900; font-size: 1.7rem; letter-spacing: .01em;
+  background: linear-gradient(90deg, var(--vc-pink), #ff6ac1 55%, var(--vc-cyan)); -webkit-background-clip: text; background-clip: text; color: transparent;
+  filter: drop-shadow(0 0 10px rgba(255, 45, 149, .35)); }
+.vc-logo-b { font-family: "Archivo SG", sans-serif; font-weight: 800; font-stretch: 75%; font-size: .78rem; letter-spacing: .38em; color: var(--vc-cyan); text-transform: uppercase; margin-top: .2rem; }
+.brand.vc-brand .brand-sub { color: var(--sg-smoke); }
+/* Save Garage's own links and its updater: not in this build */
+/* VCSE is free and makes nothing: Save Garage's own Discord and support stay, so players keep using and supporting it */
+#vip-pill, #update-pill, #update, .vip-link { display: none !important; }
+
+/* ---- Character look */
+.vc-head { position: relative; }
+.vc-head .vc-exp { margin-top: .8rem; display: inline-flex; gap: .6rem; align-items: center; font-size: .9rem; color: var(--sg-smoke); }
+.vc-head .vc-exp.is-on { color: var(--vc-cyan-soft); }
+.vc-tabs { display: flex; gap: .4rem; margin: 1.4rem 0 1.2rem; padding: .35rem; background: var(--sg-night-950); border: 1px solid var(--vc-line); border-radius: 999px; width: fit-content; flex-wrap: wrap; }
+.vc-tab { display: inline-flex; align-items: center; gap: .45rem; padding: .55rem 1.1rem; border-radius: 999px; border: 0; background: transparent; color: var(--sg-haze); font: inherit; font-weight: 600; cursor: pointer; }
+.vc-tab .icon, .vc-tab svg { width: 1.05rem; height: 1.05rem; }
+.vc-tab:hover { color: var(--sg-shell); background: var(--sg-night-800); }
+.vc-tab.is-on { background: linear-gradient(90deg, var(--vc-pink), #ff5fb0); color: #1a0410; box-shadow: 0 0 18px rgba(255, 45, 149, .35); }
+.vc-count { display: inline-grid; place-items: center; min-width: 1.35rem; height: 1.35rem; padding: 0 .35rem; border-radius: 999px; background: var(--vc-cyan); color: #04202a; font-size: .75rem; font-weight: 800; }
+.vc-tab.is-on .vc-count { background: #1a0410; color: var(--vc-pink-soft); }
+.vc-opts { margin: .8rem 0 1.2rem; border: 1px solid var(--vc-line); border-radius: 12px; padding: .6rem .9rem; background: var(--vc-card); }
+.vc-opts > summary { cursor: pointer; color: var(--sg-haze); font-weight: 600; }
+.vc-opts[open] > summary { margin-bottom: .8rem; }
+
+/* ---- Add by hash */
+.vc-parts .vc-lead { max-width: 60rem; margin-bottom: 1rem; }
+.vc-total { color: var(--vc-cyan-soft); font-weight: 700; margin: 0 0 1rem; }
+.vc-group { margin: 0 0 1.6rem; }
+.vc-group-h { display: flex; align-items: center; gap: .55rem; font-family: "Archivo SG", sans-serif; font-size: 1.15rem; margin: 0 0 .7rem; color: var(--sg-shell); }
+.vc-group-h svg, .vc-group-h .icon { width: 1.2rem; height: 1.2rem; color: var(--vc-pink); }
+.vc-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 26rem), 1fr)); gap: .9rem; }
+.vc-card { background: var(--vc-card); border: 1px solid var(--vc-line); border-radius: 14px; padding: 1rem 1.1rem; display: flex; flex-direction: column; gap: .55rem; }
+.vc-card.has-picks { border-color: rgba(34, 211, 238, .55); box-shadow: 0 0 0 1px rgba(34, 211, 238, .15) inset; }
+.vc-card-h { display: flex; align-items: center; justify-content: space-between; gap: .5rem; }
+.vc-card-h h4 { margin: 0; font-size: 1rem; font-weight: 700; color: var(--sg-shell); }
+.vc-card > .note { margin: 0; font-size: .85rem; }
+.vc-form { display: flex; gap: .5rem; align-items: end; flex-wrap: wrap; margin: 0; }
+.vc-form .ah-f { display: flex; flex-direction: column; gap: .25rem; margin: 0; }
+.vc-form .ah-f > span:not(.vh) { font-size: .78rem; color: var(--sg-smoke); }
+.vc-form .ah-f-hash { flex: 1 1 14rem; }
+.vc-form .ah-f-hash input { width: 100%; font-family: ui-monospace, Consolas, monospace; }
+.vc-form select { min-width: 12rem; }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.vc-card .ah-res { border-top: 1px dashed var(--vc-line); padding-top: .6rem; }
+.vc-card .ah-list { margin: .2rem 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: .4rem; }
+.vc-card .ah-row { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .6rem; padding: .45rem .6rem; border-radius: 10px; background: rgba(34, 211, 238, .07); border: 1px solid rgba(34, 211, 238, .25); }
+.vc-card .ah-row .ah-row-part { display: none; }
+.vc-card .ah-row-hash { color: var(--vc-cyan-soft); }
+.vc-card .ah-row button { margin-inline-start: auto; }
+.vc-sub { font-size: .8rem; color: var(--sg-smoke); margin: .3rem 0 0; }
+
+/* ---- streamlined: the long lists of where each experimental option is, folded away (the switch stays) */
+.wd-exp-top > ul, .wd-exp-top .exp-list, .ga-exp-top > ul { display: none; }
+.wd-exp-top, .ga-exp-top { padding-block: .6rem !important; }
+/* the placement checker in the Outfit editor */
+.vc-anyitem { margin-top: 1.2rem; padding: 1rem 1.1rem; border: 1px solid rgba(34, 211, 238, .45); border-radius: 14px; background: var(--vc-card); }
+.vc-any-h { display: flex; align-items: center; gap: .5rem; }
+.vc-any-h svg { width: 1.1rem; height: 1.1rem; color: var(--vc-cyan); }
+.vc-anyitem .w3e-adv-row { display: flex; gap: .5rem; }
+.vc-anyitem .w3e-adv-row input { flex: 1; font-family: ui-monospace, Consolas, monospace; }
+.vc-place { margin: .6rem 0; padding: .6rem .8rem; border-radius: 10px; background: rgba(34, 211, 238, .07); border: 1px solid rgba(34, 211, 238, .25); }
+.vc-place p { margin: .15rem 0; }
+.vc-ok { color: #7ef0b0; }
+.vc-warn { color: #ffd479; }
+.vc-anyitem .w3e-adv-row input.in { min-width: 0; width: auto; height: 2.6rem; padding: 0 .8rem; border-radius: 10px; border: 1px solid var(--vc-line); background: var(--sg-night-950); color: var(--sg-shell); font-size: 1rem; }
+
+/* ==== Alpha 0.2: the new Edit page (the approved mockup) ==== */
+/* NPC swap */
+.vc-swap { display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start; margin-top: 1rem; }
+.vc-swap-list { flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 12px; }
+.vc-search { display: flex; align-items: center; gap: 10px; padding: 0 16px; min-height: 52px; border: 1px solid #2a2436; border-radius: 12px; background: #110d1a; }
+.vc-search input { flex: 1; min-width: 0; background: transparent; border: 0; color: #f3eef7; font-size: 16px; outline: none; min-height: 48px; }
+.vc-search:focus-within { border-color: var(--vc-cyan); }
+.vc-grp-h { margin: 6px 0 0; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; color: var(--vc-cyan-soft); }
+.vc-grp-h.is-proven, .vc-grp-h.is-players { color: #6be49c; }
+.vc-grp-h.is-added { color: var(--vc-pink-soft); }
+.vc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px; }
+.vc-char { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 14px 10px; min-height: 140px; border: 1px solid #2a2436; border-radius: 14px; background: #120e1b; color: #f3eef7; cursor: pointer; text-align: center; touch-action: manipulation; }
+.vc-char:hover { border-color: #4a3f5e; background: #18122a; }
+.vc-char.is-sel { border: 2px solid var(--vc-pink); background: #1e0f1f; padding: 13px 9px; }
+.vc-char.is-picked .vc-char-t { color: #6be49c; }
+.vc-char-n { font-weight: 700; font-size: 15px; line-height: 1.2; overflow-wrap: anywhere; }
+.vc-char-t { display: inline-flex; gap: 4px; align-items: center; font-size: 12px; }
+.vc-char-t .icon { width: 14px; height: 14px; }
+.vc-pic { display: grid; place-items: center; overflow: hidden; background: #1d1728; flex: none; }
+.vc-pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.vc-pic.is-head { width: 72px; height: 72px; border-radius: 50%; border: 2px solid #3a3148; }
+.vc-char.is-sel .vc-pic.is-head { border-color: var(--vc-pink); }
+.vc-ini { font-family: "Archivo SG", sans-serif; font-weight: 800; font-size: 26px; color: #0b0912; background: var(--vc-pink-soft); width: 100%; height: 100%; display: grid; place-items: center; }
+.vc-ini[hidden] { display: none; }
+.vc-more { justify-content: center; }
+.vc-aside { flex: 1 1 300px; max-width: 460px; position: sticky; top: 12px; max-height: calc(100vh - 24px); overflow-y: auto; overscroll-behavior: contain; border: 1px solid var(--vc-pink); border-radius: 16px; background: #160d1c; padding: 18px; display: flex; flex-direction: column; gap: 10px; }
+.vc-big { position: relative; border-radius: 12px; overflow: hidden; background: #1a1424; }
+.vc-pic.is-upper { width: 100%; aspect-ratio: 3 / 4; border-radius: 12px; }
+.vc-pic.is-upper .vc-ini { font-size: 72px; }
+.vc-big-tag { position: absolute; left: 10px; top: 10px; padding: 4px 9px; border-radius: 999px; background: rgba(11, 9, 18, .78); font-size: 12px; color: #d7d1e3; }
+.vc-aside-n { font-size: 20px; }
+.vc-look, .vc-f { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #a59fb8; }
+.vc-look select, .vc-f select { min-height: 44px; border-radius: 9px; border: 1px solid #3a3148; background: #0b0912; color: #f3eef7; padding: 0 10px; font-size: 15px; }
+.vc-look select { border-color: var(--vc-pink); }
+.vc-comes-h { color: #b8b1c9; font-size: 14px; }
+.vc-comes { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 2px; }
+.vc-det { border-top: 1px solid #3a2638; padding-top: 8px; }
+.vc-det-btn { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; color: var(--vc-cyan-soft); }
+.vc-det-body { display: flex; flex-direction: column; gap: 10px; margin-top: 6px; font-size: 14px; }
+.vc-det-gh { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.vc-det-gh b { flex: 1; }
+.vc-det-list { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+.vc-det-list li { display: flex; align-items: center; gap: 8px; padding: 4px 0 4px 8px; border-left: 2px solid #2a2436; }
+.vc-det-n { flex: 1; min-width: 0; color: #d7d1e3; overflow-wrap: anywhere; }
+.vc-det-list code, .vc-chip code, .vc-res-h code { color: #b8f3fb; }
+.vc-copy { min-width: 72px; border-color: var(--vc-cyan) !important; color: #b8f3fb !important; }
+.vc-det-face { display: flex; flex-direction: column; gap: 4px; padding-top: 6px; border-top: 1px dashed #3a2638; }
+.vc-use { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; padding: 10px 12px; border-radius: 10px; background: #10241a; color: #6be49c; }
+.vc-use > span { display: inline-flex; gap: 6px; align-items: center; font-weight: 700; }
+.vc-use-btn { min-height: 48px; font-size: 16px; }
+
+/* Add by hash */
+.vc-hash { border: 1px solid var(--vc-pink); border-radius: 18px; background: #160d1c; padding: 22px 24px; display: flex; flex-direction: column; gap: 14px; }
+.vc-hash-h { margin: 0; font-family: "Archivo SG", sans-serif; font-size: 22px; }
+.vc-important { display: flex; gap: 12px; padding: 12px 14px; border-radius: 12px; background: #2a1f08; border: 1px solid #ffd479; color: #ffe7a8; font-size: 14px; }
+.vc-important b { white-space: nowrap; }
+.vc-steps { margin: 0; padding-left: 20px; color: #d7d1e3; display: flex; flex-direction: column; gap: 4px; }
+.vc-exs, .vc-clr { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.vc-pill { min-height: 36px; padding: 6px 12px; border-radius: 999px; border: 1px solid #3a3148; background: transparent; color: #d7d1e3; font-size: 13px; font-weight: 600; cursor: pointer; }
+.vc-pill:hover:not(:disabled) { border-color: var(--vc-cyan); color: #fff; }
+.vc-hash-form { display: flex; gap: 10px; flex-wrap: wrap; }
+.vc-hash-in { flex: 1 1 280px; min-height: 54px; border-radius: 12px !important; font-size: 18px !important; font-family: ui-monospace, Consolas, monospace !important; }
+.vc-hash-form .btn { min-height: 54px; padding: 0 28px; font-size: 16px; }
+.vc-res { display: flex; flex-direction: column; gap: 12px; padding: 16px 18px; border-radius: 12px; background: #0f2a30; border: 1px solid var(--vc-cyan); }
+.vc-res.is-warn { border-color: #ffd479; }
+.vc-res.is-bad { border-color: #ff6b6b; background: #2a0f14; }
+.vc-res-h { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; font-size: 17px; }
+.vc-res-g { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }
+.vc-goes { min-height: 44px; display: flex; align-items: center; color: #b8f3fb; }
+.vc-draw { margin: 0; font-weight: 600; }
+.vc-draw.is-ok { color: #6be49c; }
+.vc-draw.is-warn { color: #ffd479; }
+.vc-where { border-top: 1px dashed #2f4f56; padding-top: 10px; }
+.vc-where summary { cursor: pointer; color: var(--vc-cyan-soft); min-height: 36px; display: flex; align-items: center; }
+.vc-where-f { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+.vc-where-f .vc-f { flex: 1 1 240px; }
+.vc-risk { margin: 0; padding: 10px 12px; border-radius: 9px; background: #2a1a08; border: 1px solid #ffb27a; color: #ffd9b8; font-size: 14px; }
+.vc-risk.is-stop { background: #2a0f14; border-color: #ff6b6b; color: #ffc9c9; }
+.vc-back { align-self: flex-start; border-color: #ffb27a !important; color: #ffd9b8 !important; }
+.vc-add-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.vc-anyway { display: flex; gap: 8px; align-items: center; min-height: 40px; color: #ffd9b8; }
+.vc-add { min-height: 46px; }
+.vc-add.is-risk { background: #ffb27a; color: #2a1405; border: 0; font-weight: 800; }
+.vc-added { display: flex; flex-direction: column; gap: 10px; padding: 14px 16px; border-radius: 12px; border: 1px solid #3a3148; background: #110d1a; }
+.vc-added-h { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.vc-added-h b { flex: 1 1 200px; }
+.vc-ask { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 10px 12px; border-radius: 9px; background: #2a1a08; border: 1px solid #ffb27a; color: #ffd9b8; font-size: 14px; }
+.vc-ask span { flex: 1 1 220px; }
+.vc-yes { background: #ffb27a !important; color: #2a1405 !important; border: 0 !important; font-weight: 800; }
+.vc-added-gh { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--vc-cyan-soft); }
+.vc-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.vc-chip { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 4px 4px 4px 12px; border-radius: 999px; border: 1px solid #3a3148; background: #1a1424; font-size: 14px; }
+.vc-chip.is-risk { border-color: #ffb27a; }
+.vc-chip .note { font-size: 12px; }
+.vc-x { min-width: 34px; min-height: 34px; border-radius: 999px; border: 1px solid #3a3148; background: transparent; color: #d7d1e3; cursor: pointer; }
+.vc-x:hover:not(:disabled) { border-color: #ff6b6b; color: #fff; }
+.vc-undo { align-self: flex-start; }
+
+/* the Ally X and other small or touch screens */
+@media (max-width: 900px) {
+  .vc-aside { position: static; max-width: none; }
+  .vc-grid { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); }
+}
+@media (pointer: coarse) {
+  .vc-char { min-height: 150px; }
+  .vc-pill, .vc-x { min-height: 44px; }
+  .vc-x { min-width: 44px; }
+}
+
+/* ==== the Edit step as the mockup (body.vcx-edit) ==== */
+body.vcx-edit #find-pill { display: none !important; }   /* the steps (sign in, get a save, edit, send) stay */
+.vcx { display: flex; flex-direction: column; gap: 20px; max-width: 1240px; margin: 0 auto; padding-bottom: 40px; font-size: 15px; }
+.vcx-top { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.vcx-save { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 8px 14px; border: 1px solid #2a2436; border-radius: 999px; background: #0b0912; }
+.vcx-save .dot { width: 8px; height: 8px; border-radius: 50%; background: #4ade80; }
+.vcx-mis { color: #d7d1e3; } .vcx-plat { color: #a59fb8; }
+.vcx-change { margin-left: auto; color: var(--vc-cyan-soft); font-size: 14px; cursor: pointer; }
+.vcx-change-d { margin-left: auto; } .vcx-change-d summary { list-style: none; }
+.vcx-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+.vcx-tab { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 10px 18px; border-radius: 12px; border: 1px solid #2a2436; background: #110d1a; color: #d7d1e3; font-weight: 700; font-size: 15px; cursor: pointer; }
+.vcx-tab:hover { border-color: #4a3f5e; }
+.vcx-tab.is-on { background: #ff2d95; border-color: #ff2d95; color: #1a0410; }
+.vcx-n { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: #2a2436; color: #f3eef7; font-size: 13px; }
+.vcx-tab.is-on .vcx-n { background: #1a0410; color: #ff8cc6; }
+.vcx-main { display: flex; flex-direction: column; gap: 20px; }
+.vcx-h { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 24px; }
+.vcx-h h1 { margin: 0; font-family: "Archivo SG", sans-serif; font-size: 32px; }
+.vcx-h p { margin: 6px 0 0; color: #b8b1c9; }
+.vcx-exp { display: inline-flex; align-items: center; gap: 10px; font-size: 14px; color: #ffd479; cursor: pointer; }
+.vcx-exp.is-on { color: #6be49c; }
+.vcx-kero { border: 1px solid var(--vc-cyan); border-radius: 14px; background: #0f1a20; padding: 16px 20px; }
+.vcx-kero > summary { cursor: pointer; font-weight: 700; display: flex; gap: 8px; align-items: center; min-height: 32px; }
+.vcx-kero .ns-fold-body { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; }
+.vcx-kero .callout { font-size: 13px; }
+.vcx-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
+.vcx-who { display: flex; gap: 8px; flex-wrap: wrap; }
+.vcx-pill { min-height: 46px; padding: 10px 20px; border-radius: 12px; border: 1px solid #2a2436; background: transparent; color: #d7d1e3; font-size: 15px; font-weight: 700; cursor: pointer; }
+.vcx-pill.is-on { border: 2px solid var(--vc-pink); background: #1e0f1f; color: #fff; }
+.vcx-now { color: #b8b1c9; font-size: 14px; }
+.vcx-row .cl-back { margin: 0; }
+.vcx-keep { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 14px 16px; border: 1px solid #2a2436; border-radius: 14px; background: #110d1a; }
+.vcx-keep > b { margin-right: 6px; }
+.vcx-keep .cl-parts, .vcx-keep fieldset { border: 0; margin: 0; padding: 0; }
+.vcx-sec { display: flex; flex-direction: column; gap: 14px; }
+.vcx-sec h2 { margin: 0; font-family: "Archivo SG", sans-serif; font-size: 22px; }
+.vcx-card { border: 1px solid #2a2436; border-radius: 16px; background: #110d1a; padding: 18px; }
+.vcx-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
+.vcx-c { text-align: left; display: flex; flex-direction: column; gap: 6px; padding: 20px; min-height: 120px; border: 1px solid #2a2436; border-radius: 16px; background: #110d1a; color: #f3eef7; cursor: pointer; }
+.vcx-c:hover { border-color: var(--vc-cyan); }
+.vcx-c b { font-size: 18px; } .vcx-c span { color: #b8b1c9; font-size: 14px; }
+.vcx-c .vcx-c-go { margin-top: auto; align-self: flex-start; padding: 8px 14px; border-radius: 10px; background: var(--vc-cyan); color: #04202a; font-weight: 700; }
+.vcx-back { align-self: flex-start; }
+/* the Save bar: the mockup's bottom bar */
+body.vcx-edit #pending { background: #160d1c !important; border-top: 1px solid var(--vc-pink) !important; }
+body.vcx-edit #pending .btn.primary { background: var(--vc-pink) !important; color: #1a0410 !important; font-weight: 800; min-height: 48px; padding: 0 26px; }
+@media (max-width: 900px) { .vcx-h h1 { font-size: 26px; } .vcx-tab { padding: 8px 12px; } }
+.vcx-kero .note { margin: 8px 0; }
+.vcx-kero-f { display: flex; flex-direction: column; gap: 10px; }
+.vcx-kero-f textarea { width: 100%; box-sizing: border-box; min-height: 72px; border-radius: 10px; font-family: ui-monospace, Consolas, monospace; }
+.vcx-kero-row { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px 18px; }
+.vcx-kero-row .ip { min-height: 44px; width: 240px; }
+.vcx-cyan { background: var(--vc-cyan) !important; color: #04202a !important; border: 0 !important; font-weight: 800; min-height: 46px; }
+.vcx-msg { margin: 8px 0 0; color: #6be49c; } .vcx-msg.is-bad { color: #ffb27a; }
+.vcx-k { min-height: 44px; padding: 8px 14px; border-radius: 999px; border: 1px solid #3a3148; background: transparent; color: #d7d1e3; font-weight: 600; cursor: pointer; }
+.vcx-k.is-on { border-color: #6be49c; background: #10241a; color: #6be49c; }
+.vcx-keep .note { flex: 1 1 220px; }
+/* the Edit step's own slim header (the mockup's): the app's big header steps aside */
+body.vcx-edit .vcx { padding-top: 0; }
+.vcx-top { box-sizing: border-box; width: 100vw; margin-left: calc(50% - 50vw); padding: 14px max(24px, calc(50vw - 620px)); border-bottom: 1px solid #2a2436; background: #110d1a; gap: 16px 28px; }
+.vcx-logo { display: flex; flex-direction: column; line-height: .9; }
+.vcx-logo .vc-logo-a { font-size: 28px; }
+.vcx-sub { font-size: 11px; color: #8d86a3; margin-top: 6px; line-height: 1.2; letter-spacing: 0; font-family: inherit; }
+.vcx-exp input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.vcx p, .vcx .note { max-width: none; }
+.vcx-kero-f textarea, .vcx .ip { background: #0b0912 !important; color: #f3eef7; border: 1px solid #2a2436; }
+.vcx-hcs { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+.vcx-hc { border: 1px solid #2a2436; border-radius: 14px; background: #110d1a; padding: 16px; display: flex; flex-direction: column; gap: 8px; }
+.vcx-hc.is-open { border-color: var(--vc-cyan); }
+.vcx-hc span { color: #b8b1c9; font-size: 14px; }
+.vcx-hc .btn { align-self: flex-start; min-height: 40px; }
+.vcx-picker { grid-column: 1 / -1; border: 1px solid var(--vc-cyan); border-radius: 16px; background: #110d1a; padding: 18px; }
+.vcx-picker-h { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+.vcx-picker-h h3 { margin: 0; font-size: 18px; flex: 1; }
+/* the footer stays on every screen: it carries the credit lines both authors' licence terms ask to stay visible */
+.vc-char-now { font-size: 12px; color: var(--vc-cyan-soft); }
+/* Outfits (the mockup's) */
+.vcx-ofs { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; }
+.vcx-of { display: flex; flex-direction: column; gap: 6px; text-align: left; padding: 12px; border: 1px solid #2a2436; border-radius: 14px; background: #110d1a; color: #f3eef7; cursor: pointer; }
+.vcx-of:hover { border-color: #4a3f5e; }
+.vcx-of.is-on { border: 2px solid var(--vc-cyan); padding: 11px; }
+.vcx-of-pic { height: 70px; border-radius: 10px; background: #1d1728; display: grid; place-items: center; color: #8d86a3; font-size: 13px; }
+.vcx-of > span:last-child { font-size: 13px; color: #a59fb8; }
+.vcx-oe { display: flex; flex-wrap: wrap; gap: 24px; border: 1px solid var(--vc-cyan); border-radius: 18px; background: #110d1a; padding: 22px; }
+.vcx-oe-3d { flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+.vcx-oe-3d .w3e-view { min-height: 380px; border-radius: 14px; }
+.vcx-oe-mid { flex: 1 1 300px; display: flex; flex-direction: column; gap: 10px; }
+.vcx-oe-add { flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 10px; }
+.vcx-oe h3 { margin: 0; font-size: 18px; }
+.vcx-worn { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 10px; background: #1a1424; }
+.vcx-worn > span { flex: 1; min-width: 0; }
+.vcx-oe-acts { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.vcx-purple { background: #c797fd !important; color: #1a0d2a !important; border: 0 !important; font-weight: 800; }
+.vcx-npcsteps { border: 1px solid #ffd479; border-radius: 10px; background: #2a1d08; padding: 10px 12px; color: #ffe7a8; font-size: 13px; }
+.vcx-npcsteps summary { cursor: pointer; font-weight: 700; }
+.vcx-npcsteps ol { margin: 8px 0 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; }
+.vcx-must { margin-top: 10px; padding: 10px 12px; border-radius: 8px; background: #3a1010; border: 1px solid #ff6b6b; color: #ffd6d6; }
+.vcx-must p { margin: 4px 0 0; }
+.vcx-addc { display: flex; gap: 8px; }
+.vcx-addc .ip { flex: 1; min-height: 46px; font-family: ui-monospace, Consolas, monospace; }
+/* the 3D view popped out: floating over the page, moved by its bar, resized by the corner */
+.vcx-oe-3d.is-float { position: fixed; z-index: 60; left: auto; right: 24px; top: 80px; width: 380px; height: 520px; resize: both; overflow: hidden;
+  border: 1px solid var(--vc-pink); border-radius: 14px; background: #110d1a; box-shadow: 0 18px 50px rgba(0,0,0,.6); padding: 0 8px 8px; }
+.vcx-oe-3d.is-float .w3e-view { flex: 1; min-height: 0; }
+.vcx-float-h { display: flex; align-items: center; gap: 10px; padding: 8px 4px; cursor: move; touch-action: none; user-select: none; }
+.vcx-float-h > span:first-child { font-weight: 700; flex: 1; }
+.vcx-3d-wait { min-height: 380px; border-radius: 14px; background: #1d1728; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; color: #a59fb8; text-align: center; padding: 16px; }
+body.vcx-edit #pending .vcx-bar-sum { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 20px; }
+body.vcx-edit #pending .vcx-bar-sum #pending-title { font-weight: 700; font-family: inherit; font-size: 16px; }
+.vcx-total-btn { border: 1px solid #ffd479 !important; color: #ffe7a8 !important; background: transparent !important; font-weight: 700; }
+.vcx-total { flex-basis: 100%; display: flex; flex-direction: column; gap: 8px; padding: 14px 16px; margin-bottom: 8px; border-radius: 12px; background: #1c1508; border: 1px solid #ffd479; color: #e8dcc0; font-size: 14px; }
+.vcx-total b { font-size: 16px; }
+.vcx-total-bar { height: 10px; border-radius: 999px; background: #3a2f12; overflow: hidden; }
+.vcx-total-bar span { display: block; height: 10px; }
+.vcx-keepit { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; font-size: 14px; }
+.vcx-keepit legend { font-size: 13px; color: #a59fb8; padding: 0; margin-bottom: 4px; }
+.vcx-keepit label { display: inline-flex; gap: 6px; align-items: center; min-height: 40px; cursor: pointer; }
+.vc-mine { display: flex; flex-wrap: wrap; gap: 8px; }
+.vc-grp-h.is-mine { color: #c797fd; }
+.vcx-share { display: flex; flex-direction: column; gap: 10px; padding: 14px 16px; border: 1px solid #c797fd; border-radius: 14px; background: #150f22; }
+.vcx-share-top { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
+.vcx-share-d { color: #b8b1c9; font-size: 14px; flex: 1 1 280px; }
+.vcx-share-out { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.vcx-share-out code { flex: 1 1 400px; min-width: 0; overflow-x: auto; white-space: nowrap; padding: 10px 12px; border-radius: 9px; background: #0b0912; border: 1px solid #3a3148; color: #8be9f7; font-size: 13px; }
+.vc-glook { display: flex; flex-direction: column; gap: 8px; padding: 10px; border-radius: 10px; background: #1a1424; }
+.vcx-sg { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 6px; font-size: 11px; color: #8d86a3; }
+.vcx-sg .link, .vcx-sg a { font-size: 11px; color: var(--vc-cyan-soft); padding: 0; min-height: 0; }
+.vcx-send-sg { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 28px auto 0; max-width: 1240px; padding: 12px 16px; border: 1px solid #2a2436; border-radius: 12px; background: #110d1a; color: #b8b1c9; font-size: 14px; }
+.vcx-send-sg .link, .vcx-send-sg a { color: var(--vc-cyan-soft); font-size: 14px; }
+.vcx-send-sg p { margin: 0; flex-basis: 100%; color: #d7d1e3; }
+.vcx-note-hgm { margin: 12px 0; padding: 12px 14px; border: 1px solid #39ff88; border-radius: 10px; background: rgba(57,255,136,.07); color: #39ff88; font-weight: 600; text-shadow: 0 0 8px rgba(57,255,136,.55); }
+/* the Lucia / Jason pill the player is sent back to (a hash made for the other body) */
+@keyframes vcx-pulse { 0%,100% { box-shadow: 0 0 0 0 rgba(255,46,151,.0); transform: scale(1); } 50% { box-shadow: 0 0 0 8px rgba(255,46,151,.55); transform: scale(1.08); } }
+.vcx-pill.vcx-pulse { animation: vcx-pulse .7s ease-in-out 6; border-color: #ff2e97; }
+.vc-body b { display: block; margin-bottom: .25rem; }
+.vc-body p { margin: .25rem 0; }
+.vc-body .btn { margin-top: .4rem; }
+/* the picked character's panel: nothing in it is squashed when it gets long (the picture went to nothing) */
+.vc-aside > * { flex-shrink: 0; }
+.vc-big { min-height: 160px; }
+/* the game-look picker reads as a dropdown */
+.vc-look-pick em { font-style: normal; color: #ff8cc8; }
+.vc-look-pick select { appearance: none; -webkit-appearance: none; cursor: pointer; padding-right: 40px; font-weight: 600;
+  background: #0b0912 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23ff2e97' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 12px center; }
+.vc-look-pick select:hover { background-color: #1d1427; }
+.vc-glook > summary { display: flex; justify-content: space-between; align-items: center; cursor: pointer; font-weight: 700; color: #f3eef7; list-style: none; min-height: 36px; }
+.vc-glook > summary::-webkit-details-marker { display: none; }
+.vc-gl-tog { font-size: 13px; color: #43e6ff; border: 1px solid #43e6ff; border-radius: 999px; padding: 2px 12px; }
+.vc-glook[open] > summary { margin-bottom: 6px; }
+/* the steps are back above the Edit page: its own bar is one slim line (the save, Change save, the Save Garage links) */
+body.vcx-edit .vcx-top { padding: 10px 24px; }
+.vcx-logo.is-slim { margin-left: auto; display: flex; align-items: center; font-size: 13px; }
+
+/* ==== Outfit editor, full width: [categories | clothes] on the left, the 3D view and what's worn on the right ==== */
+.vcx-oe3 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 380px); gap: 20px; border: 1px solid var(--vc-cyan); border-radius: 18px; background: #110d1a; padding: 18px; }
+.vcx-oe3 h3 { margin: 0 0 8px; font-size: 17px; }
+.vcx-oe3-main { min-width: 0; display: flex; flex-direction: column; gap: 10px; }
+.vcx-oe3-side { display: flex; flex-direction: column; gap: 10px; position: sticky; top: 12px; align-self: start; max-height: calc(100vh - 110px); overflow-y: auto; overscroll-behavior: contain; }
+.vcx-oe3-side > * { flex-shrink: 0; }
+.vcx-oe3-3dh { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.vcx-oe3-3dh h3 { margin: 0; }
+.vcx-oe3 .vcx-oe-3d { flex: none; }
+.vcx-oe3 .vcx-oe-3d .w3e-view { min-height: 340px; }
+.vcx-worns { display: flex; flex-direction: column; gap: 6px; }
+.vcx-worns .vcx-worn { padding: 8px 10px; font-size: 14px; }
+.vcx-addrow { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; }
+.vcx-addrow .vcx-addc { flex: 1 1 320px; }
+.vcx-wore { display: flex; gap: 8px; align-items: center; margin: 0; padding: 10px 12px; border-radius: 10px; background: rgba(57,255,136,.12); border: 1px solid #39ff88; color: #b9ffd5; font-weight: 600; }
+.vcx-popb .icon { width: 16px; height: 16px; }
+/* the picker inside: the categories as a neat column on the left, the clothes beside them, tiles ~30% smaller */
+.vcx-oe3 .w3e-picker { border: 0; padding: 0; background: none; }
+.vcx-oe3 .w3e-sheetb, .vcx-oe3 .w3e-src { display: none !important; }
+.vcx-oe3 .w3e-picker-body { display: grid !important; grid-template-columns: 200px minmax(0, 1fr); column-gap: 16px; row-gap: 10px; align-items: start; }
+.vcx-oe3 .w3e-picker-body > * { grid-column: 2; }
+.vcx-oe3 .w3e-picker-body > .w3e-cats { grid-column: 1; grid-row: 1 / span 30; display: flex; flex-direction: column; gap: 4px; position: sticky; top: 12px; }
+.vcx-oe3 .w3e-catb { display: grid; grid-template-columns: 26px 1fr auto; justify-items: start; align-items: center; gap: 8px; min-height: 40px; padding: 6px 10px; text-align: left; border-radius: 10px; }
+.vcx-oe3 .w3e-catb > :first-child { width: 22px; height: 22px; }
+.vcx-oe3 .w3e-catb .wd3-catpic { width: 26px; height: 26px; border-radius: 6px; object-fit: cover; }
+.vcx-oe3 .w3e-catb span { font-size: 14px; line-height: 1.2; }
+.vcx-oe3 .w3e-catb .w3e-n { font-size: 12px; opacity: .75; }
+.vcx-oe3 .w3e-catb .w3e-dot { position: absolute; right: 4px; top: 4px; }
+.vcx-oe3 .w3e-tiles { grid-template-columns: repeat(auto-fill, minmax(6rem, 1fr)); gap: .6rem .5rem; }
+.vcx-oe3 .w3e-tnm { font-size: 12.5px; }
+.vcx-oe3 .w3e-tsub, .vcx-oe3 .gg3-cur { font-size: 11.5px; }
+/* the source switch: the character's own clothes, or NPC clothes */
+.vcn-src { display: inline-flex; border: 1px solid #3a3148; border-radius: 999px; padding: 3px; gap: 3px; background: #0b0912; }
+.vcn-srcb { display: inline-flex; align-items: center; gap: 6px; border: 0; background: none; color: #cfc6dd; border-radius: 999px; padding: 8px 16px; font: inherit; font-weight: 700; cursor: pointer; min-height: 40px; }
+.vcn-srcb .icon { width: 16px; height: 16px; }
+.vcn-srcb.is-on { background: var(--vc-pink); color: #1a0410; }
+/* NPC clothes */
+.vcn { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 16px; align-items: start; }
+.vcn-cats { display: flex; flex-direction: column; gap: 4px; position: sticky; top: 12px; }
+.vcn-cat { position: relative; display: grid; grid-template-columns: 22px 1fr auto; align-items: center; gap: 8px; min-height: 40px; padding: 6px 10px; border-radius: 10px; border: 1px solid #2c2438; background: #17111f; color: #f3eef7; font: inherit; font-size: 14px; text-align: left; cursor: pointer; }
+.vcn-cat .icon { width: 20px; height: 20px; }
+.vcn-cat b { font-size: 12px; font-weight: 600; opacity: .75; }
+.vcn-cat.is-on { border-color: var(--vc-pink); background: #2a1230; box-shadow: inset 3px 0 0 var(--vc-pink); }
+.vcn-cat.is-none { opacity: .45; }
+.vcn-dot { position: absolute; right: 5px; top: 5px; width: 7px; height: 7px; border-radius: 50%; background: var(--vc-pink); }
+.vcn-main { min-width: 0; display: flex; flex-direction: column; gap: 10px; }
+.vcn-q { display: flex; align-items: center; gap: 8px; }
+.vcn-q input { flex: 1; min-height: 44px; }
+.vcn-note { margin: 0; font-size: 13px; color: #a59fb8; }
+.vcn-tiles { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(6rem, 1fr)); gap: .6rem .5rem; }
+.vcn-tile { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.vcn-tpic { position: relative; aspect-ratio: 1; display: grid; place-items: center; border-radius: 12px; border: 1px solid #2c2438; background: linear-gradient(160deg, #241a31, #140f1c); color: #cbb8e6; cursor: pointer; }
+.vcn-tpic .icon { width: 38%; height: 38%; opacity: .8; }
+.vcn-tpic:hover:not(:disabled) { border-color: var(--vc-cyan); }
+.vcn-tile.is-worn .vcn-tpic { border-color: var(--vc-pink); box-shadow: 0 0 0 2px rgba(255,46,151,.35); }
+.vcn-badge { position: absolute; top: 5px; left: 5px; display: inline-flex; gap: 3px; align-items: center; font-size: 10.5px; font-weight: 800; background: var(--vc-pink); color: #1a0410; border-radius: 999px; padding: 2px 7px; }
+.vcn-badge .icon { width: 11px; height: 11px; opacity: 1; }
+.vcn-nm { font-size: 12.5px; line-height: 1.25; overflow-wrap: anywhere; }
+.vcn-tile code { font-size: 11px; color: #43e6ff; }
+.vcn-vers { display: flex; flex-wrap: wrap; gap: 3px; }
+.vcn-v { min-width: 24px; height: 24px; padding: 0 5px; border-radius: 6px; border: 1px solid #3a3148; background: #0b0912; color: #cfc6dd; font: inherit; font-size: 11.5px; cursor: pointer; }
+.vcn-v.is-on { background: var(--vc-pink); border-color: var(--vc-pink); color: #1a0410; font-weight: 800; }
+.vcn-looks { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; }
+.vcn-look { display: flex; flex-direction: column; gap: 3px; align-items: flex-start; text-align: left; padding: 10px 12px; border-radius: 12px; border: 1px solid #2c2438; background: #17111f; color: #f3eef7; font: inherit; cursor: pointer; }
+.vcn-look:hover:not(:disabled) { border-color: var(--vc-pink); }
+.vcn-look span { font-size: 13px; color: #cfc6dd; }
+.vcn-look em { font-style: normal; font-size: 12px; color: #ff8cc8; font-weight: 700; }
+/* the popped-out 3D view: a clear window with its own title bar */
+.vcx-oe-3d.is-float { border: 2px solid var(--vc-cyan) !important; box-shadow: 0 18px 60px rgba(0,0,0,.6), 0 0 0 1px rgba(67,230,255,.3); background: #0d0a14; }
+.vcx-float-h { display: flex; align-items: center; gap: 8px; padding: 8px 10px; background: #1a1328; cursor: move; border-bottom: 1px solid #2c2438; }
+.vcx-float-h .icon { width: 18px; height: 18px; color: var(--vc-cyan); }
+.vcx-float-h b { font-size: 14px; }
+.vcx-float-h .note { font-size: 12px; margin-right: auto; }
+@media (max-width: 1100px) {
+  .vcx-oe3 { grid-template-columns: 1fr; }
+  .vcx-oe3-side { position: static; max-height: none; }
+}
+@media (max-width: 760px) {
+  .vcx-oe3 .w3e-picker-body, .vcn { grid-template-columns: 1fr; }
+  .vcx-oe3 .w3e-picker-body > .w3e-cats, .vcn-cats { grid-row: auto; position: static; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+}
+.vcx { max-width: 1800px; }
+body.vcx-edit main, body.vcx-edit #main, body.vcx-edit .wrap { max-width: none !important; }
+/* Hair, tattoos & make-up: tidy cards, each with what's on now and how to use it */
+.vcx-hcs { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
+.vcx-hc { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; padding: 14px; border-radius: 14px; border: 1px solid #2c2438; background: #17111f; }
+.vcx-hc.is-open { border-color: var(--vc-pink); box-shadow: 0 0 0 1px var(--vc-pink); }
+.vcx-hc-now { color: #43e6ff; font-weight: 600; font-size: 14px; }
+.vcx-hc-how { color: #a59fb8; font-size: 13px; line-height: 1.35; flex: 1; }
+.vcx-hc .btn { margin-top: 4px; }
+.vcx-picker { margin-top: 12px; }
+.vcx-picker-h { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.vcx-picker-h h3 { margin: 0; margin-right: auto; }
+.vcp { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; }
+.vcp-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 8px; }
+.vcp-it { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 12px; border-radius: 12px; border: 1px solid #2c2438; background: #140f1c; }
+.vcp-it.is-on { border-color: #39ff88; }
+.vcp-n { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.vcp-n .note { font-size: 12px; }
+.vcp-w { font-size: 12px; color: #a59fb8; }
+.vcp-w code { color: #43e6ff; }
+.vcp-ok { display: inline-flex; gap: 4px; align-items: center; color: #39ff88; font-weight: 700; font-size: 13px; }
+.vcp-ok .icon { width: 14px; height: 14px; }
+/* the NPC searches: Save Garage's .search grows to 20rem in a column (the empty gap); the icon sits over the text */
+.vcn-q { flex: none; }
+.vcn-q input { padding-inline-start: 2.6rem; }
+/* the popped-out 3D view opens fully on screen, below the steps bar and above the bottom bar (drag to move) */
+.vcx-oe-3d.is-float { top: auto; right: auto; left: 24px; bottom: 104px; height: min(520px, calc(100vh - 250px)); max-height: calc(100vh - 230px); }
+/* the bar after saving a file on this computer: the Save Garage line and the note to NotHGM, small */
+.vcx-bar-sg { color: #cfc6dd; }
+.vcx-note-hgm.is-bar { display: block; margin: 4px 0 0; padding: 0; border: 0; font-size: 12px; line-height: 1.35; max-width: 70ch; }
+/* every tattoo, by body area */
+.vct-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.vct-chip { border: 1px solid #3a3148; background: #0b0912; color: #cfc6dd; border-radius: 999px; padding: 6px 12px; font: inherit; font-size: 13px; cursor: pointer; min-height: 34px; }
+.vct-chip.is-on { background: var(--vc-pink); border-color: var(--vc-pink); color: #1a0410; font-weight: 700; }
+.vct-npc { color: #39ff88; }
+/* an NPC piece's picture over its type icon (the icon shows when there is no picture) */
+.vcn-tpic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: 11px; }
+.vcn-tpic:has(img) > .icon { opacity: 0; }
+
+/* VCSE: tattoo parlour list inside the Hair, tattoos & make-up card, with close-up pictures */
+.vcx-parlour .section-head{margin-top:.25rem}
+.tt-list li.tt-row.has-pic{grid-template-columns:auto minmax(0,1fr) auto auto;gap:.3rem .9rem}
+@media (max-width: 40rem){.tt-list li.tt-row.has-pic{grid-template-columns:auto minmax(0,1fr)}.tt-list li.tt-row.has-pic .tags,.tt-list li.tt-row.has-pic .tt-sws{grid-column:2}}
+.tt-pic{flex:none;width:84px;height:84px;border-radius:10px;overflow:hidden;background:#241a31;border:1px solid rgba(255,255,255,.08)}
+.tt-pic img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* VCSE: NPC tattoo close-ups in the tattoo lists */
+.vcp-it.has-pic{align-items:center}
+.vcp-pic{flex:none;width:72px;height:72px;border-radius:10px;overflow:hidden;background:#241a31;border:1px solid rgba(255,255,255,.08);margin-right:.25rem}
+.vcp-pic img{width:100%;height:100%;object-fit:cover;display:block}
+.vcp-it.has-pic .vcp-n{flex:1;min-width:0}
+
+/* VCSE: NPC tattoos in 3D (tattoo3d.js) */
+.vct-3d-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .8rem;margin:.2rem 0 .6rem}
+.vct-3d-bar .note{margin:0}
+.vct-3dp{border:1px solid var(--line,rgba(255,255,255,.12));border-radius:12px;padding:.6rem;margin:.2rem 0 .8rem;background:rgba(0,0,0,.18)}
+.vct-3dp-h{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem}
+.vct-3dp-h b{margin-right:auto}
+.vct-3dp-slot{height:min(62vh,560px);margin:.5rem 0 .3rem;border-radius:10px;overflow:hidden;background:radial-gradient(ellipse at 50% 35%,#3a3346,#1b1822 75%)}
+.vct-3dv,.vct-3dv canvas{width:100%;height:100%;display:block;touch-action:none}
+.vct-3dp .note{margin:.2rem 0 0}
+.vcp-it .vct-3db{min-width:2.6rem;font-weight:600}
+.vcp-it .vct-3db.is-on{background:var(--purple,#8a5cf6);color:#fff}
+
+/* VCSE: the tattoo lists' body-part menu, down the left */
+.vct-wrap{display:grid;grid-template-columns:minmax(170px,210px) minmax(0,1fr);gap:1rem;align-items:start}
+.vct-main{min-width:0}
+.vct-side{position:sticky;top:12px;display:flex;flex-direction:column;gap:3px;max-height:calc(100vh - 24px);overflow-y:auto;padding:.5rem;border:1px solid var(--line,rgba(255,255,255,.12));border-radius:12px;background:rgba(0,0,0,.18)}
+.vct-side-h{margin:.1rem .3rem .3rem;font-weight:700;font-size:.85rem;text-transform:uppercase;letter-spacing:.04em;opacity:.8}
+.vct-grp{display:flex;justify-content:space-between;align-items:center;gap:.5rem;width:100%;text-align:left;padding:.42rem .6rem;border-radius:8px;border:1px solid transparent;background:transparent;color:inherit;font:inherit;font-size:.9rem;cursor:pointer}
+.vct-grp:hover{background:rgba(255,255,255,.06)}
+.vct-grp.is-on{background:var(--vc-pink,#ff3fa4);color:#fff;font-weight:600}
+.vct-grp .m{opacity:.75;font-size:.8rem;font-variant-numeric:tabular-nums}
+.vct-grp.is-on .m{opacity:1}
+.vct-side .note{margin:.4rem .3rem 0;font-size:.78rem}
+.vct-sort{display:flex;flex-direction:column;gap:.25rem;margin:.6rem .3rem .2rem;font-size:.85rem}
+.vct-sort select{width:100%}
+.tt-txt .tt-where{opacity:.8}
+@media (max-width:760px){
+  .vct-wrap{grid-template-columns:1fr}
+  .vct-side{position:static;flex-direction:row;flex-wrap:wrap;max-height:none}
+  .vct-grp{width:auto}
+  .vct-side .note{flex-basis:100%}
+}
+
+/* VCSE: the game's own name for a tattoo, and its hash on the right, under the name (light blue) */
+.tg-off{display:flex;justify-content:space-between;align-items:baseline;gap:.6rem;color:#7cc8ff;font-size:.78rem;line-height:1.3;min-width:0}
+.tg-off-n{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.tg-off-h{flex:none;color:#7cc8ff;background:none;padding:0;font-size:.78rem}
+.tt-txt .tg-off{grid-column:1/-1}
+.tt-txt .tg-off,.vcp-n .tg-off{width:100%;align-self:stretch;box-sizing:border-box}
+.tt-list li.tt-row .tt-txt{min-width:0;width:100%}
+
+/* ==== VCSE: the other steps (Choose your console, Connect, Sign in, Pair, Download, Operations, Send back) in the
+   Edit step's look: its slim top bar, a 1240px column, 32px titles, cards with coloured edges, pill buttons ==== */
+body.vcse:not(.vcx-edit) #main { width: min(100% - 48px, 1240px); padding-top: 0; font-size: 15px; }
+body.vcse:not(.vcx-edit) #main > *:not(.vcx-top):not(.vcf-top) { max-width: none; }
+body.vcse:not(.vcx-edit) #main p, body.vcse:not(.vcx-edit) #main .note { max-width: 900px; }
+body.vcse:not(.vcx-edit) .sgxb-page, body.vcse:not(.vcx-edit) .sgpm { display: flex; flex-direction: column; gap: 20px; padding-bottom: 40px; }
+body.vcse:not(.vcx-edit) .sgxb-page > .sgxb-message:empty { display: none; }
+/* the slim bar: the save's pill becomes the Xbox account's; Previous / Next sit in it */
+.vcf-top { margin-bottom: 4px; }
+.vcf-top .dot.is-off { background: #ffb547; }
+.vcf-top .vcf-nav { margin: 0 0 0 auto; gap: 8px; }
+.vcf-top .vcf-nav .btn { min-height: 38px; padding: 6px 14px; border-radius: 10px; font-size: 14px; }
+.vcf-top .vcf-nav .btn:last-child:not([disabled]) { background: var(--vc-cyan); color: #04202a; border-color: var(--vc-cyan); font-weight: 800; }
+/* the title: the Edit step's 32px heading, with the step as a pink numbered pill */
+body.vcse:not(.vcx-edit) .title-card { margin: 0; gap: 8px; }
+body.vcse:not(.vcx-edit) .title-card h1 { font-family: "Archivo SG", sans-serif; font-size: 32px; line-height: 1.1; max-width: none; margin: 4px 0 0; }
+body.vcse:not(.vcx-edit) .title-card > p { margin: 0; color: #b8b1c9; font-size: 15px; }
+body.vcse:not(.vcx-edit) .step-chips { gap: 8px; font-size: 13px; color: #a59fb8; }
+body.vcse:not(.vcx-edit) .step-chips .chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; border-radius: 999px; background: #ff2d95; color: #1a0410; font-weight: 800; border: 0; }
+body.vcse:not(.vcx-edit) .step-chips .chip .st3-here { color: #1a0410; font-weight: 600; }
+body.vcse:not(.vcx-edit) .st3-meter, body.vcse:not(.vcx-edit) .st3-dots { display: none; }
+/* cards: the Edit step's dark cards; the main one in each step has a coloured edge (cyan to read, purple to check,
+   pink to send) */
+body.vcse:not(.vcx-edit) #main .panel { border: 1px solid #2a2436; border-radius: 16px; background: #110d1a; padding: 18px 20px; box-shadow: none; }
+body.vcse:not(.vcx-edit) #main .panel h2, body.vcse:not(.vcx-edit) #main .st3-ready-h { font-family: "Archivo SG", sans-serif; font-size: 20px; margin: 0 0 10px; }
+body.vcse:not(.vcx-edit) .sgxb-about, body.vcse:not(.vcx-edit) #main .st3-ready { border-color: var(--vc-cyan) !important; background: #0f1a20 !important; }
+body.vcse:not(.vcx-edit) [data-sgxb-screen="signin"] .panel { border-color: #b98cff !important; background: #150f20 !important; }
+body.vcse:not(.vcx-edit) .sgxb-send { border-color: var(--vc-pink) !important; background: #160d1c !important; }
+body.vcse:not(.vcx-edit) .sgxb-page .row { margin-block: 14px 0; gap: 10px; }
+body.vcse:not(.vcx-edit) .sgxb-page .title-card .row { margin-top: 10px; }
+/* buttons: the Edit step's 46px rounded pills; quiet ones dark with a line */
+body.vcse:not(.vcx-edit) #main .btn { min-height: 46px; padding: 10px 20px; border-radius: 12px; font-size: 15px; font-weight: 700; }
+body.vcse:not(.vcx-edit) #main .btn.quiet, body.vcse:not(.vcx-edit) #main .btn:not(.primary):not(.danger) { background: #110d1a; border: 1px solid #2a2436; color: #e8e2f0; }
+body.vcse:not(.vcx-edit) #main .btn:not(.primary):not(.danger):not([disabled]):hover { border-color: var(--vc-cyan); }
+body.vcse:not(.vcx-edit) #main .btn[disabled] { opacity: .45; }
+body.vcse:not(.vcx-edit) .vcf-top .vcf-nav .btn { min-height: 38px; padding: 6px 14px; font-size: 14px; }
+/* the saves: cards like the Edit step's, the completion as a pink badge */
+body.vcse:not(.vcx-edit) .sgxb-saves { margin: 0; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+body.vcse:not(.vcx-edit) .sgxb-saves .save { padding: 18px 20px; border: 1px solid #2a2436; border-radius: 16px; background: #110d1a; gap: 6px; }
+body.vcse:not(.vcx-edit) .sgxb-saves .save .t { font-size: 18px; font-weight: 800; color: #f3eef7; }
+body.vcse:not(.vcx-edit) .sgxb-saves .save > strong { display: inline-block; padding: 2px 10px; border-radius: 999px; background: #2a0f22; color: #ff8cc6; font-size: 13px; }
+body.vcse:not(.vcx-edit) .sgxb-saves .save small { color: var(--vc-cyan-soft); font-weight: 700; }
+/* Download: the folder button and the download's time in one row, not centred */
+body.vcse:not(.vcx-edit) .sgxb-download-content { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-start; gap: 10px 18px; margin: 0; padding: 14px 18px; border: 1px solid #2a2436; border-radius: 14px; background: #110d1a; text-align: left; }
+body.vcse:not(.vcx-edit) .sgxb-download-content p { margin: 0; color: #6be49c; }
+body.vcse:not(.vcx-edit) .sgxb-timestamp { color: #b8b1c9; }
+body.vcse:not(.vcx-edit) .sgxb-path { color: #8d86a3; font-size: 13px; margin: 10px 0 0; }
+/* Choose your console: big cards, cyan edge when pointed at */
+body.vcse:not(.vcx-edit) .sgpm-platforms { gap: 14px; }
+body.vcse:not(.vcx-edit) .sgpm-choice { border: 1px solid #2a2436; border-radius: 16px; background: #110d1a; padding: 22px; box-shadow: none; }
+body.vcse:not(.vcx-edit) .sgpm-choice:hover, body.vcse:not(.vcx-edit) .sgpm-choice:focus-visible { border-color: var(--vc-cyan); }
+body.vcse:not(.vcx-edit) .sgpm-name { font-family: "Archivo SG", sans-serif; font-size: 22px; }
+body.vcse:not(.vcx-edit) .sgpm-choice[data-sgpm-choice="xbox"] { border-color: #3d2f55; }
+/* folds and checklists in the same look */
+body.vcse:not(.vcx-edit) #main details.st3-fold, body.vcse:not(.vcx-edit) #main details.other-save { border-radius: 12px; }
+body.vcse:not(.vcx-edit) #main .sgxb-ack { display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 12px 14px; border: 1px solid #3a3148; border-radius: 12px; background: #0b0912; font-weight: 700; }
+body.vcse:not(.vcx-edit) #main .sgxb-status { font-size: 15px; }
+@media (max-width: 900px) { body.vcse:not(.vcx-edit) .title-card h1 { font-size: 26px; } .vcf-top .vcf-nav { margin-left: 0; } }
+body.vcse:not(.vcx-edit) .sgxb-download-content { flex-direction: row; max-width: none; margin: 0; }
+body.vcse:not(.vcx-edit) .sgxb-saves .save small.sgxb-fact { color: #b8b1c9; font-weight: 500; }
+body.vcse:not(.vcx-edit) .sgxb-saves .save small.sgxb-fact span:first-child { color: #8d86a3; }
+.vcf-top .vcx-logo { flex-basis: 100%; align-items: flex-end; margin-top: -6px; }
+body.vcse:not(.vcx-edit) #main:not(:has(.vcf-top)) { padding-top: 24px; }
+body.vcse:not(.vcx-edit) .step-chips .chip ~ .chip { background: transparent; color: #ff8cc6; border: 1px solid #5a2a48; }
+body.vcse:not(.vcx-edit) .step-chips .chip ~ .chip .st3-here { color: #a59fb8; }
+body.vcse:not(.vcx-edit) #main .vcx-send-sg p { max-width: none; }
+body.vcse:not(.vcx-edit) #main .vcx-send-sg { margin-top: 0; }
+body.vcse:not(.vcx-edit) #main details.caps > summary h2, body.vcse:not(.vcx-edit) #main .section-head h2 { font-family: "Archivo SG", sans-serif; font-size: 22px; line-height: 1.2; }
+
+/* VCSE: the Edit step's pieces meter (under the section tabs) */
+.vcx-meter { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 10px 14px; border: 1px solid #2a2436; border-radius: 12px; background: #0b0912; font-size: 14px; }
+.vcx-meter:empty { display: none; }
+.vcm-h { font-weight: 800; color: #d7d1e3; margin-right: 4px; }
+.vcm-one { display: inline-flex; align-items: center; gap: 8px; padding: 4px 10px; border-radius: 999px; border: 1px solid transparent; color: #a59fb8; }
+.vcm-one.is-on { border-color: #3a3148; background: #110d1a; color: #f3eef7; }
+.vcm-one.is-over { border-color: #ff6b6b; }
+.vcm-bar { position: relative; width: 120px; height: 8px; border-radius: 999px; background: #2a2436; overflow: hidden; }
+.vcm-bar > span { position: absolute; inset: 0 auto 0 0; border-radius: 999px; transition: width .25s ease; }
+.vcm-n { font-weight: 800; font-variant-numeric: tabular-nums; }
+.vcm-warn { color: #ff6b6b; font-weight: 700; }
+@media (prefers-reduced-motion: reduce) { .vcm-bar > span { transition: none; } }
+.vct-3dp-h .vct-3dc.is-on { background: var(--vc-cyan) !important; color: #04202a !important; border-color: var(--vc-cyan) !important; }
+.vct-3dp-cl:empty{display:none} .vct-3dp-cl{color:var(--vc-cyan-soft)}
+
+/* VCSE: the tattoo 3D view popped out (as the Outfit editor's): floating, moved by its bar, resized by the corner */
+.vct-3dp.is-float { position: fixed; z-index: 61; right: 24px; top: 80px; width: 420px; height: 620px; resize: both; overflow: hidden; margin: 0;
+  display: flex; flex-direction: column; border: 2px solid var(--vc-cyan) !important; border-radius: 14px; background: #0d0a14 !important;
+  box-shadow: 0 18px 60px rgba(0,0,0,.6), 0 0 0 1px rgba(67,230,255,.3); padding: 0 8px 8px; }
+.vct-3dp.is-float .vct-3dp-h { cursor: move; touch-action: none; user-select: none; padding: 8px 4px; flex-wrap: wrap; }
+.vct-3dp.is-float .vct-3dp-h .note { flex-basis: 100%; order: 9; margin: 0; font-size: 12px; }
+.vct-3dp.is-float .vct-3dp-slot { flex: 1; min-height: 0; height: auto; margin: 4px 0; }
+.vct-3dp.is-float > p.note:not(.vct-3dp-cl) { display: none; }
+.vct-3dp.is-float .btn { min-height: 34px !important; padding: 4px 10px !important; font-size: 13px !important; }
+
+/* VCSE: My outfits (saved whole outfits) and the Save to My outfits form */
+.vcx-myo { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; margin-top: 10px; }
+.vcx-myo-card { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px; border-radius: 12px; background: #1a1424; border: 1px solid rgba(255,255,255,.08); }
+.vcx-myo-card > b { font-size: 15px; }
+.vcx-myo-list { margin: 2px 0 6px; font-size: 13px; color: #b9b2cc; line-height: 1.4; }
+.vcx-myo-acts { display: flex; gap: 8px; flex-wrap: wrap; margin-top: auto; }
+.vcx-myo-acts .is-sure { color: #ff6b8a; border-color: #ff6b8a; }
+.vcx-myo-empty { margin-top: 12px; }
+.vcx-osave { display: grid; gap: 8px; width: 100%; padding: 12px; border-radius: 12px; background: #1a1424; border: 1px solid var(--vc-cyan, #43e6ff); margin-top: 8px; }
+.vcx-osave label { display: grid; gap: 4px; font-weight: 600; font-size: 13px; }
+.vcx-osave > div { display: flex; gap: 8px; }
+.vcx-osave .note { margin: 0; font-size: 12px; }
+.vcx-osaveb { margin-top: 4px; }
+
+/* VCSE: un-buy the tattoo shop's piercings by type */
+.vcx-vps { display: grid; gap: 8px; margin: 10px 0; }
+.vcx-vp { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 14px; border-radius: 12px; background: #1a1424; border: 1px solid rgba(255,255,255,.08); }
+.vcx-vp > div { display: grid; gap: 2px; }
+.vcx-vp .note { margin: 0; font-size: 13px; }
+.vcx-vp.is-done { border-color: #3ddc97; }
+.vcx-vp-ok { display: flex; align-items: center; gap: 6px; color: #3ddc97; font-weight: 600; font-size: 13px; }
+.vcx-vp-ok .icon { width: 16px; height: 16px; }
+
+/* VCSE: the heart (favourites): a round glass button, the heart filled pink to purple with a pop and a ring when on */
+.vcx-heart { position: relative; display: inline-grid; place-items: center; flex: none; width: 34px; height: 34px; padding: 0; border-radius: 50%; cursor: pointer;
+  background: rgba(20, 14, 32, .72); border: 1px solid rgba(255,255,255,.14); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+  box-shadow: 0 2px 8px rgba(0,0,0,.35); transition: transform .15s ease, background .15s ease, border-color .15s ease, box-shadow .2s ease; }
+.vcx-heart .vcx-heart-i { width: 18px; height: 18px; overflow: visible; }
+.vcx-heart .vcx-heart-i path { fill: transparent; stroke: #f3eefc; stroke-width: 1.9; stroke-linejoin: round; transition: fill .2s ease, stroke .2s ease; }
+.vcx-heart:hover { transform: scale(1.08); border-color: rgba(255,95,184,.6); }
+.vcx-heart:hover .vcx-heart-i path { stroke: #ff7cc6; }
+.vcx-heart:active { transform: scale(.92); }
+.vcx-heart:focus-visible { outline: 2px solid var(--vc-cyan, #43e6ff); outline-offset: 2px; }
+.vcx-heart.is-on { background: rgba(255,95,184,.16); border-color: rgba(255,95,184,.7); box-shadow: 0 0 0 1px rgba(255,95,184,.25), 0 0 14px rgba(255,95,184,.45); }
+.vcx-heart.is-on .vcx-heart-i path { fill: url(#vcx-heart-g); stroke: #ff8fd0; stroke-width: 1.2; }
+.vcx-heart.is-pop .vcx-heart-i { animation: vcx-heart-pop .42s cubic-bezier(.2,1.6,.4,1); }
+.vcx-heart.is-pop.is-on::after { content: ""; position: absolute; inset: -2px; border-radius: 50%; border: 2px solid #ff5fb8; animation: vcx-heart-ring .5s ease-out forwards; pointer-events: none; }
+@keyframes vcx-heart-pop { 0% { transform: scale(.6); } 55% { transform: scale(1.3); } 100% { transform: scale(1); } }
+@keyframes vcx-heart-ring { from { opacity: .9; transform: scale(.8); } to { opacity: 0; transform: scale(1.7); } }
+@media (prefers-reduced-motion: reduce) { .vcx-heart, .vcx-heart * { animation: none !important; transition: none !important; } }
+/* where it sits: the corner of a clothing tile; beside the buttons of a list row */
+.vcn-tile { position: relative; }
+.vcn-tile > .vcx-heart, .w3e-fav.vcx-heart { position: absolute; top: 6px; inset-inline-end: 6px; z-index: 2; }
+.w3e-fav.vcx-heart::after { inset: -2px; }
+.vcp-it > .vcx-heart { margin-inline-end: 6px; }
+.vcn-srcb-fav .vcx-heart-i { width: 16px; height: 16px; }
+.vcn-srcb-fav .vcx-heart-i path { fill: transparent; stroke: currentColor; stroke-width: 2; }
+.vcn-srcb-fav.is-on .vcx-heart-i path { fill: currentColor; }
+/* the Favourites lists: grouped by category */
+.vcx-favg { margin: 14px 0 6px; }
+.vcx-favg > h4 { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; font-size: 14px; letter-spacing: .02em; color: #e9e3f7; }
+.vcx-favg > h4 .icon { width: 16px; height: 16px; color: var(--vc-pink, #ff5fb8); }
+.vcx-favg > h4 b { font-size: 12px; font-weight: 600; color: #a59fb8; background: rgba(255,255,255,.07); border-radius: 999px; padding: 1px 8px; }
+.vcx-favs-empty { display: flex; gap: 14px; align-items: center; padding: 18px; margin-top: 10px; border-radius: 14px; background: #1a1424; border: 1px dashed rgba(255,95,184,.35); }
+.vcx-favs-empty .vcx-heart-i { width: 34px; height: 34px; flex: none; }
+.vcx-favs-empty .vcx-heart-i path { fill: url(#vcx-heart-g); stroke: none; }
+.vcx-favs-empty p { margin: 0; color: #cfc8e2; }
+.vcn-tag { display: block; font-size: 12px; color: #a59fb8; margin-top: 2px; }
+.vcn-tile.is-worn .vcn-tag { color: #3ddc97; }
+
+/* the credit lines at the top beside the name (NOTICE: NotHGM's term 1 and Boyley1996's term 1) */
+.brand-sub a { color: inherit; text-decoration: none; }
+.brand-sub a:hover { text-decoration: underline; }
+.credit-lines { line-height: 1.6; }
+.vcx-credits { display: block; font-size: 12px; line-height: 1.45; color: var(--sg-smoke, #a59fb8); align-self: center; margin-inline-start: 4px; }
+/* the credit lines right after the logo (the logo keeps the space after it for the credits) */
+.mast .brand.vc-brand { margin-inline-end: 0; }
+.mast .vcx-credits { order: 1; margin-inline-end: auto; padding-inline-start: .8rem; border-inline-start: 1px solid var(--sg-line-2, rgba(255,255,255,.15)); }
+/* the credit lines in light blue, Boyley1996's name in neon green */
+.vcx-credits, .vcx-credits a, footer .legal, .credit-lines, .credit-lines a { color: #7cc8ff !important; }
+.vcx-me { color: #39ff14; font-weight: 700; text-shadow: 0 0 6px rgba(57,255,20,.55), 0 0 14px rgba(57,255,20,.3); }
+.vcx-hgm { color: #ffe14d; font-weight: 700; }
+/* the two names pulse: a slow glow, in and out (none for players who ask for less motion) */
+.vcx-me { animation: vcx-pulse-me 2.4s ease-in-out infinite; }
+.vcx-hgm { animation: vcx-pulse-hgm 2.4s ease-in-out infinite; animation-delay: 1.2s; }
+@keyframes vcx-pulse-me {
+  0%, 100% { text-shadow: 0 0 4px rgba(57,255,20,.35); filter: brightness(1); }
+  50% { text-shadow: 0 0 8px rgba(57,255,20,.95), 0 0 18px rgba(57,255,20,.6), 0 0 28px rgba(57,255,20,.35); filter: brightness(1.25); }
+}
+@keyframes vcx-pulse-hgm {
+  0%, 100% { text-shadow: 0 0 3px rgba(255,225,77,.3); filter: brightness(1); }
+  50% { text-shadow: 0 0 8px rgba(255,225,77,.9), 0 0 18px rgba(255,225,77,.5); filter: brightness(1.2); }
+}
+@media (prefers-reduced-motion: reduce) { .vcx-me, .vcx-hgm { animation: none; } }
+
+/* LeonidaLabsSE: the wordmark, after the logo art: italic neon outline letters, Leonida cyan, Labs purple, SE pink,
+   with "Your save. Your rules." under it */
+.ll-logo { display: flex; flex-direction: column; line-height: 1; }
+.ll-word { font-family: "Archivo SG", sans-serif; font-style: italic; font-weight: 900; font-size: 1.75rem; letter-spacing: .01em; white-space: nowrap; }
+.ll-word > span { color: transparent; -webkit-text-stroke: 1.4px currentColor; paint-order: stroke fill; }
+.ll-a { --ll: #43e6ff; color: #43e6ff !important; }
+.ll-b { --ll: #b05bff; color: #b05bff !important; }
+.ll-c { --ll: #ff3fb4; color: #ff3fb4 !important; }
+.ll-word > span { -webkit-text-fill-color: rgba(255,255,255,.04); filter: drop-shadow(0 0 3px var(--ll)) drop-shadow(0 0 9px var(--ll)); }
+.ll-tag { font-family: "Archivo SG", sans-serif; font-weight: 600; font-size: .7rem; letter-spacing: .16em; color: #e9e3f7; margin-top: .3rem; text-shadow: 0 0 6px rgba(176,91,255,.5); }
+@supports not (-webkit-text-stroke: 1px black) { .ll-word > span { -webkit-text-fill-color: currentColor; } }
+/* the logo's RGB wave (like RGB RAM): every letter runs through the colours a little behind the one before, so they
+   ripple across the word; the glow breathes too. Players who ask for less motion get the still neon logo */
+.ll-word > .ll-l { color: #ff2d55 !important; --ll: currentColor; animation: ll-rgb 4s linear infinite, ll-glow 2.4s ease-in-out infinite;
+  animation-delay: calc(var(--i) * -0.18s), calc(var(--i) * -0.09s); }
+@keyframes ll-rgb { from { filter: drop-shadow(0 0 3px currentColor) drop-shadow(0 0 9px currentColor) hue-rotate(0deg); }
+  to { filter: drop-shadow(0 0 3px currentColor) drop-shadow(0 0 9px currentColor) hue-rotate(360deg); } }
+@keyframes ll-glow { 0%, 100% { opacity: .82; } 50% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .ll-word > .ll-l { animation: none; }
+  .ll-word > .ll-l.ll-a { color: #43e6ff !important; } .ll-word > .ll-l.ll-b { color: #b05bff !important; } .ll-word > .ll-l.ll-c { color: #ff3fb4 !important; }
+}
+/* the tagline as a neon sign: "Your save." lit while "Your rules." is off, then it flickers off and "Your rules." buzzes
+   on, and back again (6 s round). Off = dim tubes; on = bright with a glow. Still (both lit) for less motion */
+.ll-tag > span { display: inline-block; color: #e9e3f7; }
+.ll-t1 { animation: ll-sign-a 6s linear infinite; }
+.ll-t2 { animation: ll-sign-b 6s linear infinite; }
+@keyframes ll-sign-a {
+  0%   { color: #4a4458; text-shadow: none; }
+  2%   { color: #fff; text-shadow: 0 0 6px #43e6ff, 0 0 14px #43e6ff; }
+  3%   { color: #4a4458; text-shadow: none; }
+  5%   { color: #fff; text-shadow: 0 0 6px #43e6ff, 0 0 14px #43e6ff; }
+  6%   { color: #4a4458; text-shadow: none; }
+  8%, 44% { color: #fff; text-shadow: 0 0 6px #43e6ff, 0 0 16px #43e6ff, 0 0 26px rgba(67,230,255,.6); }
+  46%  { color: #8f88a3; text-shadow: 0 0 4px rgba(67,230,255,.4); }
+  48%, 100% { color: #4a4458; text-shadow: none; }
+}
+@keyframes ll-sign-b {
+  0%, 50% { color: #4a4458; text-shadow: none; }
+  52%  { color: #fff; text-shadow: 0 0 6px #ff3fb4, 0 0 14px #ff3fb4; }
+  53%  { color: #4a4458; text-shadow: none; }
+  55%  { color: #fff; text-shadow: 0 0 6px #ff3fb4, 0 0 14px #ff3fb4; }
+  56%  { color: #4a4458; text-shadow: none; }
+  58%, 94% { color: #fff; text-shadow: 0 0 6px #ff3fb4, 0 0 16px #ff3fb4, 0 0 26px rgba(255,63,180,.6); }
+  96%  { color: #8f88a3; text-shadow: 0 0 4px rgba(255,63,180,.4); }
+  98%, 100% { color: #4a4458; text-shadow: none; }
+}
+@media (prefers-reduced-motion: reduce) { .ll-t1, .ll-t2 { animation: none; } .ll-t1 { text-shadow: 0 0 6px #43e6ff; } .ll-t2 { text-shadow: 0 0 6px #ff3fb4; } }
+
+/* LeonidaLabsSE logo from Boyley's artwork (art/ll-*.png, the neon tubes cut out of it): the flask triangle, then
+   the wordmark. "LeonidaLabs" pulses and stutters like a neon sign on a bad transformer; "SE" dims and comes back;
+   the triangle breathes and blinks now and then. All still for players who ask for less motion */
+.ll-logo { display: flex !important; flex-direction: row !important; align-items: center; gap: .55rem; }
+.ll-emb { height: 46px; width: auto; display: block; animation: ll-emb 7s linear infinite; }
+.ll-txt { display: flex; flex-direction: column; }
+.ll-word { display: flex; align-items: flex-end; font-size: 0; line-height: 0; }
+.ll-word img { height: 34px; width: auto; display: block; }
+.ll-wa { animation: ll-tube 5.3s linear infinite; }
+.ll-wb { animation: ll-se 4.1s ease-in-out infinite; }
+.ll-tag { margin-top: .3rem; }
+@keyframes ll-tube {
+  0%, 100% { filter: brightness(1) drop-shadow(0 0 6px rgba(67,230,255,.45)); }
+  20% { filter: brightness(1.18) drop-shadow(0 0 10px rgba(67,230,255,.7)); }
+  40% { filter: brightness(1) drop-shadow(0 0 6px rgba(67,230,255,.45)); }
+  61% { filter: brightness(1.05) drop-shadow(0 0 7px rgba(67,230,255,.5)); }
+  62% { filter: brightness(.35) drop-shadow(0 0 0 transparent); }
+  63% { filter: brightness(1.1) drop-shadow(0 0 8px rgba(67,230,255,.6)); }
+  64.5% { filter: brightness(.45) drop-shadow(0 0 0 transparent); }
+  66% { filter: brightness(1.15) drop-shadow(0 0 10px rgba(67,230,255,.65)); }
+  80% { filter: brightness(1.12) drop-shadow(0 0 9px rgba(67,230,255,.6)); }
+}
+@keyframes ll-se {
+  0%, 100% { filter: brightness(1) drop-shadow(0 0 7px rgba(255,63,180,.5)); opacity: 1; }
+  45% { filter: brightness(.62) drop-shadow(0 0 2px rgba(255,63,180,.25)); opacity: .82; }
+  52% { filter: brightness(.5) drop-shadow(0 0 1px rgba(255,63,180,.2)); opacity: .74; }
+  53% { filter: brightness(.95) drop-shadow(0 0 6px rgba(255,63,180,.45)); opacity: 1; }
+  54.5% { filter: brightness(.55) drop-shadow(0 0 1px rgba(255,63,180,.2)); opacity: .78; }
+  70% { filter: brightness(.9) drop-shadow(0 0 6px rgba(255,63,180,.45)); opacity: .95; }
+}
+@keyframes ll-emb {
+  0%, 100% { filter: brightness(1) drop-shadow(0 0 6px rgba(67,230,255,.55)); }
+  30% { filter: brightness(1.2) drop-shadow(0 0 12px rgba(67,230,255,.8)); }
+  86% { filter: brightness(1) drop-shadow(0 0 6px rgba(67,230,255,.55)); }
+  87% { filter: brightness(.25); } 88% { filter: brightness(1); } 89.5% { filter: brightness(.3); } 91% { filter: brightness(1.1) drop-shadow(0 0 9px rgba(67,230,255,.7)); }
+}
+@media (prefers-reduced-motion: reduce) { .ll-emb, .ll-wa, .ll-wb { animation: none; } }
+.brand .ll-emb { height: 50px; }
+.brand .ll-word img { height: 36px; }
+
+/* the two names in the credit lines, as neon tubes like the logo: they pulse, and stutter now and then, each on its
+   own timing (Boyley1996 neon green, NotHGM yellow). Still for players who ask for less motion */
+.vcx-me { animation: vcx-tube-me 5.3s linear infinite !important; }
+.vcx-hgm { animation: vcx-tube-hgm 6.1s linear infinite !important; animation-delay: -2s !important; }
+@keyframes vcx-tube-me {
+  0%, 100% { color: #39ff14; text-shadow: 0 0 4px rgba(57,255,20,.55), 0 0 10px rgba(57,255,20,.3); }
+  22% { color: #6dff52; text-shadow: 0 0 6px rgba(57,255,20,.95), 0 0 16px rgba(57,255,20,.6), 0 0 26px rgba(57,255,20,.35); }
+  44% { color: #39ff14; text-shadow: 0 0 4px rgba(57,255,20,.55), 0 0 10px rgba(57,255,20,.3); }
+  70% { color: #39ff14; text-shadow: 0 0 5px rgba(57,255,20,.7), 0 0 12px rgba(57,255,20,.4); }
+  71% { color: #1d6b12; text-shadow: none; }
+  72% { color: #5aff3d; text-shadow: 0 0 6px rgba(57,255,20,.9), 0 0 14px rgba(57,255,20,.5); }
+  73.5% { color: #1d6b12; text-shadow: none; }
+  75% { color: #6dff52; text-shadow: 0 0 6px rgba(57,255,20,.95), 0 0 16px rgba(57,255,20,.6); }
+}
+@keyframes vcx-tube-hgm {
+  0%, 100% { color: #ffe14d; text-shadow: 0 0 4px rgba(255,225,77,.5), 0 0 10px rgba(255,225,77,.28); }
+  25% { color: #fff07a; text-shadow: 0 0 6px rgba(255,225,77,.9), 0 0 16px rgba(255,225,77,.55); }
+  50% { color: #ffe14d; text-shadow: 0 0 4px rgba(255,225,77,.5), 0 0 10px rgba(255,225,77,.28); }
+  80% { color: #ffe14d; text-shadow: 0 0 5px rgba(255,225,77,.65); }
+  81% { color: #6e5f1e; text-shadow: none; }
+  82.5% { color: #fff07a; text-shadow: 0 0 6px rgba(255,225,77,.85); }
+  84% { color: #6e5f1e; text-shadow: none; }
+  85.5% { color: #fff07a; text-shadow: 0 0 6px rgba(255,225,77,.9), 0 0 14px rgba(255,225,77,.5); }
+}
+.vcx-cl, .vcx-credits a, .credit-lines a { cursor: pointer; text-decoration: none; }
+.vcx-cl:hover, .vcx-credits a:hover, .credit-lines a:hover { text-decoration: underline; text-underline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .vcx-me, .vcx-hgm { animation: none !important; } }
+.vcx-cl, footer .legal a.vcx-cl { color: #7cc8ff !important; }
+
+/* the credit lines at the top of every page in the logo's colours (cyan, purple, pink, as LeonidaLabsSE), the names
+   keeping their own neon; in the footer the names are plain: NotHGM yellow, Boyley1996 solid green */
+.vcx-credits a { color: transparent !important; background: linear-gradient(90deg, #43e6ff 0%, #8f7bff 45%, #c25bff 65%, #ff3fb4 100%);
+  -webkit-background-clip: text; background-clip: text; filter: drop-shadow(0 0 4px rgba(143,123,255,.35)); }
+.vcx-credits a .vcx-me, .vcx-credits a .vcx-hgm { -webkit-text-fill-color: currentColor; }
+footer .vcx-me, footer .vcx-hgm { animation: none !important; text-shadow: none !important; filter: none !important; }
+footer .vcx-me { color: #39ff14 !important; }
+footer .vcx-hgm { color: #ffe14d !important; }
+
+/* a slow colour glow round the whole logo (triangle, wordmark, tagline): fades in and out over 7 s, cyan and pink,
+   under the tubes' own pulse and stutter. Still for players who ask for less motion */
+.ll-logo { animation: ll-breathe 7s ease-in-out infinite; }
+@keyframes ll-breathe {
+  0%, 100% { filter: drop-shadow(0 0 0 rgba(67,230,255,0)) drop-shadow(0 0 0 rgba(255,63,180,0)); }
+  50% { filter: drop-shadow(-4px 0 14px rgba(67,230,255,.55)) drop-shadow(6px 0 18px rgba(255,63,180,.45)); }
+}
+@media (prefers-reduced-motion: reduce) { .ll-logo { animation: none; filter: drop-shadow(-3px 0 10px rgba(67,230,255,.35)) drop-shadow(4px 0 12px rgba(255,63,180,.3)); } }
+
+/* the names at the top, calmer: a slight glow that breathes, and a slow stutter only now and then (12 s and 14 s,
+   on their own timings); the footer's names stay still and plain */
+.vcx-credits .vcx-me { animation: vcx-tube-me2 12s ease-in-out infinite !important; }
+.vcx-credits .vcx-hgm { animation: vcx-tube-hgm2 14s ease-in-out infinite !important; animation-delay: -5s !important; }
+@keyframes vcx-tube-me2 {
+  0%, 100% { color: #39ff14; text-shadow: 0 0 3px rgba(57,255,20,.35); }
+  30% { color: #4fff2e; text-shadow: 0 0 5px rgba(57,255,20,.55), 0 0 10px rgba(57,255,20,.25); }
+  60% { color: #39ff14; text-shadow: 0 0 3px rgba(57,255,20,.35); }
+  80% { color: #39ff14; text-shadow: 0 0 3px rgba(57,255,20,.35); }
+  82% { color: #2a9e17; text-shadow: none; }
+  85% { color: #45ff26; text-shadow: 0 0 4px rgba(57,255,20,.45); }
+  87% { color: #2a9e17; text-shadow: none; }
+  90% { color: #39ff14; text-shadow: 0 0 4px rgba(57,255,20,.4); }
+}
+@keyframes vcx-tube-hgm2 {
+  0%, 100% { color: #ffe14d; text-shadow: 0 0 3px rgba(255,225,77,.3); }
+  35% { color: #ffea6e; text-shadow: 0 0 5px rgba(255,225,77,.5), 0 0 10px rgba(255,225,77,.22); }
+  65% { color: #ffe14d; text-shadow: 0 0 3px rgba(255,225,77,.3); }
+  84% { color: #ffe14d; text-shadow: 0 0 3px rgba(255,225,77,.3); }
+  86% { color: #a8923a; text-shadow: none; }
+  89% { color: #ffe35a; text-shadow: 0 0 4px rgba(255,225,77,.4); }
+  91% { color: #a8923a; text-shadow: none; }
+  94% { color: #ffe14d; text-shadow: 0 0 4px rgba(255,225,77,.35); }
+}
+@media (prefers-reduced-motion: reduce) { .vcx-credits .vcx-me, .vcx-credits .vcx-hgm { animation: none !important; } }
+
+/* the credit lines at the top: a rolling colour, light blue into deep blue and purple, on into pink, and back again,
+   slowly and smoothly (a gradient twice the line's width sliding across it, there and back). The names keep theirs */
+.vcx-credits a { background-color: transparent !important; background-image: linear-gradient(90deg, #7cc8ff 0%, #4f7dff 22%, #6a4dff 38%, #9a4dff 52%, #c25bff 68%, #ff3fb4 86%, #ff6ac6 100%) !important; background-repeat: no-repeat;
+  background-size: 200% 100% !important; -webkit-background-clip: text !important; background-clip: text !important; color: transparent !important;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+  animation: vcx-roll 7s ease-in-out infinite alternate; }
+@keyframes vcx-roll { from { background-position: 0% 50%; } to { background-position: 100% 50%; } }
+@media (prefers-reduced-motion: reduce) { .vcx-credits a { animation: none; background-position: 50% 50%; } }
+
+/* LeonidaLabsSE: the footer credit links read as one line of text (a flex link made the names separate blocks) */
+footer .legal a.vcx-cl { display: inline !important; }
+footer .legal a.vcx-cl .vcx-me, footer .legal a.vcx-cl .vcx-hgm { display: inline !important; }
+
+/* ==== LeonidaLabsSE: Clothes & looks as X / Y / Z (menu buttons, what they show, the live 3D view) ==== */
+.vcx-xyz { display: grid; grid-template-columns: 172px minmax(0, 1fr) 8px var(--vcx-zw, 420px); gap: 0 14px; align-items: start; margin-top: 10px; }
+.vcx-xyz.is-popped { grid-template-columns: 172px minmax(0, 1fr); }
+.vcx-xyz.is-popped .vcx-z { display: contents; }
+.vcx-x { position: sticky; top: calc(var(--vcx-head, 120px) + 8px); display: flex; flex-direction: column; gap: 4px; max-height: calc(100vh - var(--vcx-head, 120px) - 24px); overflow: auto; padding-right: 2px; }
+.vcx-xb { display: flex; align-items: center; gap: 8px; width: 100%; min-height: 34px; padding: 6px 10px; border-radius: 10px; border: 1px solid rgba(124,200,255,.16);
+  background: rgba(255,255,255,.035); color: inherit; font: 600 13px/1.2 inherit; text-align: left; cursor: pointer; transition: background .15s, border-color .15s, transform .12s; }
+.vcx-xb .icon, .vcx-xb .vcx-heart-i { width: 16px; height: 16px; flex: none; opacity: .85; }
+.vcx-xb .vcx-heart-i { fill: url(#vcx-heart-g); }
+.vcx-xb:hover { background: rgba(124,200,255,.09); border-color: rgba(124,200,255,.35); }
+.vcx-xb.is-on { background: linear-gradient(90deg, rgba(255,63,180,.28), rgba(124,77,255,.22)); border-color: rgba(255,106,198,.65); box-shadow: 0 0 12px rgba(255,63,180,.25); }
+.vcx-xb:active { transform: scale(.98); }
+.vcx-y { min-width: 0; }
+.vcx-y > h2 { margin: 0 0 10px; font-size: 18px; }
+.vcx-y .vcx-picker { margin-top: 0; }
+.vcx-y .vcx-picker-h [data-act="vcx-pick"] { display: none; }      /* the X menu opens and closes these now */
+.vcx-y-edit { margin-top: 14px; }
+.vcx-y .vcx-ofs { grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: 8px; }
+.vcx-y .vcx-of { padding: 8px; }
+.vcx-y .vcx-of-pic { min-height: 46px; font-size: 12px; }
+.vcx-split { position: sticky; top: calc(var(--vcx-head, 120px) + 8px); align-self: stretch; min-height: 320px; max-height: calc(100vh - var(--vcx-head, 120px) - 24px);
+  cursor: col-resize; border-radius: 4px; background: linear-gradient(180deg, transparent, rgba(124,200,255,.35), rgba(255,63,180,.35), transparent); opacity: .55; touch-action: none; }
+.vcx-split:hover, .vcx-xyz.is-dragging .vcx-split { opacity: 1; box-shadow: 0 0 10px rgba(124,200,255,.5); }
+.vcx-xyz.is-dragging { user-select: none; }
+.vcx-z { position: sticky; top: calc(var(--vcx-head, 120px) + 8px); min-width: 0; }
+.vcx-z .vcx-oe-3d:not(.is-float) { height: calc(100vh - var(--vcx-head, 120px) - 90px); min-height: 360px; }
+.vcx-z .vcx-oe3-3dh { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
+.vcx-z .vcx-oe3-3dh h3 { margin: 0; font-size: 14px; }
+@media (max-width: 1100px) { .vcx-xyz { grid-template-columns: 150px minmax(0, 1fr); } .vcx-split { display: none; } .vcx-z { grid-column: 1 / -1; position: static; } }
+
+/* LeonidaLabsSE: the Edit screen uses the full window (Save Garage caps every page at --sg-page-max) */
+main:has(> .vcx) { width: calc(100% - 28px); max-width: none; }
+main:has(> .vcx) > .vcx { max-width: none; margin: 0; }
+.vcx-slim { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.vcx-slim > * { margin: 0 !important; }
+.vcx-y .vcx-picker-h h3 { display: none; }
+.vcx-y .vcx-picker-h { justify-content: flex-end; }
+.vcx-yh { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 8px; }
+.vcx-yh h2 { margin: 0; font-size: 18px; }
+.vcx-ed { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; }
+.vcx-ed select { min-width: 220px; }
+.vcx-y > h3 { margin: 18px 0 8px; font-size: 15px; }
+/* Clothing in Y: one switch (game / NPC / favourites), no hash box (it has its own button), no second wardrobe switch */
+.vcx-y[data-vcx-menu="clothing"] .vcx-addc,
+.vcx-y[data-vcx-menu="clothing"] .vcn-srcb[data-k="mine"],
+.vcx-y[data-vcx-menu="clothing"] .w3e-srcb { display: none !important; }
+.vcx-y[data-vcx-menu="clothing"] .vcx-oe3-main > h3, .vcx-y[data-vcx-menu="clothing"] > h3 { display: none; }
+.vcx-y[data-vcx-menu="clothing"] .w3e-src { display: none !important; }
+/* LeonidaLabsSE: one clear row above the X / Y / Z: who you're editing (big, with faces and counts), and Changes on */
+.vcx:has(.vcx-xyz) .vcx-meter { display: none; }                 /* the counts are on the character buttons here */
+.vcx:has(.vcx-xyz) { gap: 10px; }
+.vcx-slim { padding: 8px 10px; border-radius: 16px; background: rgba(255,255,255,.03); border: 1px solid rgba(124,200,255,.14); }
+.vcw-row { display: flex; gap: 10px; flex-wrap: wrap; }
+.vcw { display: flex; align-items: center; gap: 12px; min-width: 250px; padding: 8px 16px 8px 8px; border-radius: 14px; cursor: pointer; color: inherit; font: inherit; text-align: left;
+  background: rgba(255,255,255,.04); border: 2px solid rgba(255,255,255,.12); opacity: .72; transition: opacity .15s, border-color .15s, box-shadow .15s, background .15s; }
+.vcw:hover { opacity: 1; border-color: rgba(124,200,255,.5); }
+.vcw.is-on { opacity: 1; border-color: #ff3fb4; background: linear-gradient(90deg, rgba(255,63,180,.22), rgba(124,77,255,.16)); box-shadow: 0 0 16px rgba(255,63,180,.35); }
+.vcw img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; border: 2px solid rgba(255,255,255,.25); flex: none; }
+.vcw.is-on img { border-color: #ff6ac6; }
+.vcw-t { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.vcw-t b { font-size: 17px; line-height: 1.1; }
+.vcw-m { display: flex; align-items: center; gap: 8px; font-size: 12px; }
+.vcw-bar { width: 90px; height: 6px; border-radius: 3px; background: rgba(255,255,255,.12); overflow: hidden; }
+.vcw-bar > span { display: block; height: 100%; border-radius: 3px; }
+.vcw-n { font-weight: 700; font-variant-numeric: tabular-nums; }
+.vcw-l { opacity: .7; }
+.vcw-now { margin-left: auto; padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; background: #ff3fb4; color: #14061a; }
+.vcw.is-over .vcw-n { color: #ff6b6b !important; }
+/* LeonidaLabsSE: a tighter header on the Edit screen, and a slim one once you scroll */
+main:has(> .vcx) { padding-top: 8px; }
+body.ll-slim .mast { padding-top: 4px !important; padding-bottom: 4px !important; row-gap: 2px !important; }
+body.ll-slim .brand .ll-emb { height: 30px; }
+body.ll-slim .brand .ll-word img { height: 22px; }
+body.ll-slim .brand .ll-tag { display: none; }
+body.ll-slim .mast .vcx-credits a { font-size: 11px; line-height: 1.25; }      /* both lines the same size, never hidden */
+body.ll-slim #version, body.ll-slim .mast .ver { display: none; }
+body.ll-slim .steps, body.ll-slim .mast nav[aria-label] { transform: scale(.92); transform-origin: left center; }
+.mast, .mast * { transition: height .18s, padding .18s, font-size .18s; }
+@media (prefers-reduced-motion: reduce) { .mast, .mast * { transition: none; } }
+/* the clothing list rolls all the way down with the page (no box of its own to scroll, no "show more") */
+.vcx-y .w3e-picker-body { max-height: none !important; overflow: visible !important; }
+/* the search boxes follow you down the list, just under the header */
+.vcx-y .w3e-search, .vcx-y .vcn-search, .vcx-y [data-fav-q], .vcx-y .vct-search {
+  position: sticky; top: calc(var(--vcx-head, 80px) + 4px); z-index: 5; background: var(--sg-bg, #0b0b10); padding: 6px 0; box-shadow: 0 8px 12px -8px rgba(0,0,0,.8); }
+/* LeonidaLabsSE tiles: a colour drop-down under each piece; the picture shows the colour picked */
+.vcx-y [data-act="w3e-more"] { opacity: .6; }
+.w3e-tpic.ll-tint::after { content: ""; position: absolute; inset: 0; background: var(--tint); mix-blend-mode: multiply; opacity: .55; pointer-events: none; border-radius: inherit; }
+.ll-col { margin-top: 6px; position: relative; }
+.ll-col > summary { list-style: none; display: flex; align-items: center; gap: 7px; padding: 5px 8px; border-radius: 9px; cursor: pointer; font-size: 12px;
+  background: rgba(255,255,255,.05); border: 1px solid rgba(124,200,255,.22); }
+.ll-col > summary::-webkit-details-marker { display: none; }
+.ll-col > summary::after { content: "▾"; margin-left: auto; opacity: .7; }
+.ll-col[open] > summary { border-color: #ff6ac6; }
+.ll-cn { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.ll-cc { opacity: .6; white-space: nowrap; }
+.ll-dot { width: 16px; height: 16px; flex: none; border-radius: 50%; background: var(--sw, #888); border: 1px solid rgba(255,255,255,.35); box-shadow: inset 0 0 0 1px rgba(0,0,0,.25); }
+.ll-cols { position: absolute; z-index: 20; left: 0; right: 0; top: calc(100% + 4px); max-height: 240px; overflow: auto; padding: 4px; border-radius: 10px;
+  background: #15121e; border: 1px solid rgba(255,106,198,.45); box-shadow: 0 10px 24px rgba(0,0,0,.6); }
+.ll-colo { display: flex; align-items: center; gap: 8px; width: 100%; padding: 6px 8px; border: 0; border-radius: 7px; background: none; color: inherit; font: 500 12px/1.2 inherit; text-align: left; cursor: pointer; }
+.ll-colo:hover { background: rgba(124,200,255,.12); }
+.ll-colo.is-on { background: rgba(255,63,180,.2); }
+.ll-wn { margin-left: auto; font-size: 10px; font-weight: 700; color: #39ff14; text-transform: uppercase; }
+/* above the 3D view: Wear it now, Save to wardrobe */
+.ll-zacts { display: flex; gap: 8px; align-items: flex-start; margin-bottom: 8px; flex-wrap: wrap; }
+.ll-zacts > .btn { flex: 1; justify-content: center; }
+.ll-tosl { position: relative; flex: 1; }
+.ll-tosl > summary { list-style: none; width: 100%; justify-content: center; }
+.ll-tosl > summary::-webkit-details-marker { display: none; }
+.ll-tosl > summary.is-off { opacity: .5; pointer-events: none; }
+.ll-tosl-m { position: absolute; z-index: 30; right: 0; top: calc(100% + 4px); width: 280px; max-height: 360px; overflow: auto; padding: 8px; border-radius: 12px;
+  background: #15121e; border: 1px solid rgba(255,106,198,.45); box-shadow: 0 12px 28px rgba(0,0,0,.65); }
+.ll-tos { display: flex; justify-content: space-between; gap: 8px; width: 100%; padding: 8px 10px; margin-top: 4px; border-radius: 9px; border: 1px solid rgba(255,255,255,.1); background: rgba(255,255,255,.04); color: inherit; font: 13px inherit; cursor: pointer; }
+.ll-tos:hover { border-color: #ff6ac6; }
+.ll-free { color: #39ff14; font-size: 12px; font-weight: 700; }
+.ll-over { color: #ffb347; font-size: 12px; }
+.vcx-y .w3e-tile, .w3e-tiles > .w3e-tile { min-width: 0; }            /* a long colour name never widens a tile */
+.ll-col, .ll-col > summary { min-width: 0; max-width: 100%; }
+.ll-col > summary { overflow: hidden; }
+.ll-cc { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.ll-cc { display: none; }                                            /* the count is already on the line above */
+.ll-cols { overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: #ff6ac6 transparent; -webkit-overflow-scrolling: touch; }
+.ll-cols::-webkit-scrollbar { width: 6px; } .ll-cols::-webkit-scrollbar-thumb { background: #ff6ac6; border-radius: 3px; }
+/* LeonidaLabsSE: a popped-out 3D view opens on the right, where it was docked, never over the X menu (a dragged one stays where it was put) */
+.vcx-xyz.is-popped .vcx-oe-3d.is-float { left: auto; right: 20px; bottom: auto; top: calc(var(--vcx-head, 80px) + 12px); width: 420px; height: min(680px, calc(100vh - var(--vcx-head, 80px) - 40px)); max-height: none; }
+.ll-zacts-y { display: flex; justify-content: flex-end; margin-bottom: 8px; } .ll-zacts-y .ll-zacts { width: min(460px, 100%); margin: 0; }
+.ll-zacts-y { justify-content: flex-start !important; }
+.vcx-y[data-vcx-menu="clhash"] .vcx-addc { display: flex; gap: 8px; max-width: 640px; }
+.vcx-y[data-vcx-menu="clhash"] .vcx-addc input { flex: 1; }
+/* with the 3D view docked, the type tiles (Everything, Tops, Shoes…) shrink to fit one neat row; popped out they stay full size */
+.vcx-xyz:not(.is-popped) .vcx-y .w3e-cats { display: flex; flex-wrap: wrap; gap: 6px; }
+.vcx-xyz:not(.is-popped) .vcx-y .w3e-catb { flex: 1 1 72px; min-width: 72px; max-width: 110px; padding: 6px 4px; min-height: 0; gap: 2px; font-size: 11px; }
+.vcx-xyz:not(.is-popped) .vcx-y .w3e-catb .icon, .vcx-xyz:not(.is-popped) .vcx-y .w3e-catb .wd3-catpic { width: 18px; height: 18px; }
+.vcx-xyz:not(.is-popped) .vcx-y .w3e-catb .w3e-n { font-size: 10px; }
+/* the X menu picks Clothing or NPC clothes; no switch in the middle */
+.vcx-y[data-vcx-menu="clothing"] .vcn-src, .vcx-y[data-vcx-menu="npcclothes"] .vcn-src,
+.vcx-y[data-vcx-menu="npcclothes"] .vcx-addc, .vcx-y[data-vcx-menu="npcclothes"] .w3e-src, .vcx-y[data-vcx-menu="npcclothes"] > h3 { display: none !important; }
+
+/* ==== LeonidaLabsSE: every left menu in the Clothing layout — type tiles in a row, a search that follows you, compact picture tiles ==== */
+/* NPC clothes: the category list becomes a row of type tiles, the pieces the same tiles as Clothing */
+.vcx-y .vcn { display: block !important; }
+.vcx-y .vcn-cats { display: flex !important; flex-wrap: wrap; gap: 6px; position: static !important; width: auto !important; max-height: none !important; margin-bottom: 10px; }
+.vcx-y .vcn-cat { flex: 1 1 78px; min-width: 78px; max-width: 120px; display: flex !important; flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding: 6px 4px !important;
+  min-height: 58px; border-radius: 12px; font-size: 11px; text-align: center; position: relative; line-height: 1.15; }
+.vcx-y .vcn-cat .icon { width: 18px; height: 18px; }
+.vcx-y .vcn-cat b { font-size: 10px; opacity: .75; font-weight: 600; }
+.vcx-y .vcn-cat .vcn-dot { position: absolute; top: 5px; right: 6px; }
+.vcx-y .vcn-q { position: sticky; top: calc(var(--vcx-head, 80px) + 4px); z-index: 5; background: var(--sg-bg, #0b0b10); padding: 6px 0; }
+.vcx-y .vcn-tiles { display: grid !important; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; }
+.vcx-y .vcn-tile { min-width: 0; }
+.vcx-y .vcn-tpic { width: 100%; aspect-ratio: 1; height: auto !important; }
+.ll-ver { display: inline-grid; place-items: center; width: 18px; height: 18px; flex: none; border-radius: 50%; background: rgba(124,200,255,.2); font-size: 10px; font-weight: 700; }
+.ll-hx { opacity: .55; font-size: 10px; }
+
+/* NPC hairstyles, hair colours, make-up, NPC tattoos: compact tiles instead of wide text cards */
+.vcx-y :is(ul, div, ol):has(> .vcp-it) { display: grid !important; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)) !important; gap: 10px !important; }
+.vcx-y .vcp-it { min-width: 0; display: flex !important; flex-direction: column; align-items: stretch; gap: 6px; padding: 8px !important; min-height: 0 !important; height: auto !important; font-size: 12px; position: relative; }
+.vcx-y .vcp-it .vcp-pic { width: 100%; aspect-ratio: 1; height: auto; border-radius: 10px; overflow: hidden; }
+.vcx-y .vcp-it .vcp-pic img { width: 100%; height: 100%; object-fit: cover; }
+.vcx-y .vcp-it .vcp-n { font-size: 12px; line-height: 1.25; min-width: 0; overflow-wrap: anywhere; }
+.vcx-y .vcp-it .vcp-n b, .vcx-y .vcp-it .vcp-n strong { font-size: 13px; }
+.vcx-y .vcp-it .vcx-heart { position: absolute; top: 12px; right: 12px; transform: scale(.85); }
+.vcx-y .vcp-it .btn { width: 100%; justify-content: center; margin-top: auto; }
+
+/* the game's hairstyles, brows, lashes, beards and colours: compact tiles instead of tall cards */
+.vcx-y .sh-grid, .vcx-y .bb-grid { display: grid !important; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)) !important; gap: 10px !important; }
+.vcx-y .sh-card { min-width: 0; }
+.vcx-y .sh-card .sh-media { aspect-ratio: 1; height: auto !important; min-height: 0 !important; }
+.vcx-y .sh-card .sh-media img { width: 100%; height: 100%; object-fit: cover; }
+.vcx-y .sh-card .sh-pick { padding: 8px !important; gap: 6px; font-size: 12px; }
+.vcx-y .sh-card .sh-line { font-size: 12px; line-height: 1.25; }
+.vcx-y .sh-card .sh-line b, .vcx-y .sh-card .sh-line strong { font-size: 13px; }
+
+/* the tattoo parlour: tiles instead of full-width rows */
+.vcx-y :is(ul, ol):has(> .tt-row) { display: grid !important; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)) !important; gap: 10px !important; }
+.vcx-y .tt-row { min-width: 0; display: flex !important; flex-direction: column; align-items: stretch; gap: 6px; padding: 8px !important; height: auto !important; min-height: 0 !important; }
+.vcx-y .tt-row .tt-pic { width: 100% !important; height: auto !important; aspect-ratio: 1; border-radius: 10px; overflow: hidden; }
+.vcx-y .tt-row .tt-pic img { width: 100%; height: 100%; object-fit: cover; }
+.vcx-y .tt-row .tt-txt { min-width: 0; font-size: 12px; }
+.vcx-y .tt-row .nm { font-size: 13px; overflow-wrap: anywhere; }
+.vcx-y .tt-row .toggle { align-self: flex-start; }
+
+/* searches on every list follow you down */
+.vcx-y :is(.bb-q, .sh-q, .vcp-q, .vct-q, .tt-q, search, .search):not(.vcn-q):not(.w3e-search) { position: sticky; top: calc(var(--vcx-head, 80px) + 4px); z-index: 5; background: var(--sg-bg, #0b0b10); }
+.vcn-tpic { position: relative; } .ll-vbadge { position: absolute; left: 6px; bottom: 6px; padding: 1px 7px; border-radius: 999px; font-size: 10px; font-weight: 800; background: #7c4dff; color: #fff; box-shadow: 0 0 8px rgba(124,77,255,.6); }
+.vcx-y .vcn-cats { flex-direction: row !important; grid-template-columns: none !important; } .vcx-y .vcn-main { min-width: 0; width: 100%; }
+/* the drop-down list is wider than its tile, one line per choice */
+.ll-cols { right: auto !important; width: max(100%, 300px); }
+.ll-colo { white-space: nowrap; }
+.ll-colo > span:not(.ll-dot):not(.ll-ver):not(.ll-wn) { overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.ll-colo .ll-hx { display: block; }
+.vcx-y .vcn-tiles > li:nth-child(6n) .ll-cols, .vcx-y .w3e-tiles > li:nth-child(6n) .ll-cols { left: auto; right: 0 !important; }   /* the last column opens leftwards */
+/* NPC outfits: one tile per NPC look, its picture a collage of the look's own clothing pieces */
+.ll-looks { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; }
+.ll-look { min-width: 0; display: flex; flex-direction: column; gap: 4px; padding: 8px; border-radius: 14px; background: rgba(255,255,255,.035); border: 1px solid rgba(124,200,255,.16); }
+.ll-look:hover { border-color: rgba(255,106,198,.55); }
+.ll-look-pic { aspect-ratio: 1; border-radius: 10px; overflow: hidden; display: grid; gap: 2px; background: rgba(124,77,255,.12); place-items: center; }
+.ll-look-pic.n2 { grid-template-columns: 1fr 1fr; } .ll-look-pic.n3, .ll-look-pic.n4 { grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; }
+.ll-look-pic.n3 img:first-child { grid-row: span 2; }
+.ll-look-pic img { width: 100%; height: 100%; object-fit: cover; background: rgba(0,0,0,.25); }
+.ll-look-pic .icon { width: 40px; height: 40px; opacity: .5; }
+.ll-look-who { font-size: 13px; margin-top: 4px; }
+.ll-look-t { font-size: 11px; opacity: .75; line-height: 1.25; min-height: 2.5em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.ll-look .btn { margin-top: auto; justify-content: center; }
+.ll-look-q { position: sticky; top: calc(var(--vcx-head, 80px) + 4px); z-index: 5; background: var(--sg-bg, #0b0b10); padding: 6px 0; }
+.ll-look-pic { border: 0; padding: 0; cursor: pointer; width: 100%; color: inherit; } .ll-look-pic:hover { outline: 2px solid #ff6ac6; }
+
+/* ==== Tattoos (parlour and NPC), Make-up, Brows…: the Clothing layout ==== */
+.vcx-y .vct-wrap { display: block !important; }
+.vcx-y .vct-side { position: static !important; width: auto !important; max-height: none !important; display: flex !important; flex-direction: row !important; flex-wrap: wrap; align-items: center; gap: 6px;
+  margin-bottom: 10px; padding: 0 !important; background: none !important; border: 0 !important; }
+.vcx-y .vct-side-h, .vcx-y .vct-side > .note, .vcx-y .vct-side > p:not(.vct-side-h) { display: none !important; }
+.vcx-y .vct-grp { width: auto !important; flex: 1 1 82px; min-width: 82px; max-width: 140px; display: flex !important; flex-direction: column; align-items: center; justify-content: center; gap: 1px;
+  min-height: 50px; padding: 6px 4px !important; border-radius: 12px; font-size: 11px; text-align: center; line-height: 1.15; }
+.vcx-y .vct-grp b, .vcx-y .vct-grp .n, .vcx-y .vct-grp span:last-child { font-size: 10px; opacity: .75; }
+.vcx-y .vct-side label, .vcx-y .vct-sort { display: flex; align-items: center; gap: 6px; font-size: 12px; margin-left: auto; }
+.vcx-y .vct-side select { min-width: 140px; }
+/* the parlour tiles: one tidy strip for Owned / Worn */
+.vcx-y .tt-row .tt-where { font-size: 11px; opacity: .7; }
+.vcx-y .tt-row .tg-off { display: flex; gap: 4px; font-size: 10px; opacity: .65; min-width: 0; }
+.vcx-y .tt-row .tg-off-n { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.vcx-y .tt-row .tags { display: flex; flex-wrap: wrap; gap: 4px; }
+.vcx-y .tt-row .tags .wd-tag { font-size: 10px; padding: 1px 6px; }
+.vcx-y .tt-row .tt-sws { display: flex !important; gap: 4px; flex-wrap: nowrap; justify-content: space-between; margin-top: auto; padding: 5px 6px; border-radius: 9px; background: rgba(255,255,255,.04); }
+.vcx-y .tt-row .tt-sw { font-size: 11px !important; gap: 4px !important; white-space: nowrap; transform: none !important; }
+.vcx-y .tt-row .tt-sw .track { transform: scale(.82); transform-origin: left center; }
+/* cards with no picture yet stay short, so rows line up and nothing is a big empty box */
+.vcx-y .vcp-it .vcp-pic:not(:has(img)) { display: none; }
+.vcx-y .vcp-it:not(:has(.vcp-pic img)) { min-height: 0; }
+.vcx-y .vcp-grid:has(.vcp-it:not(:has(.vcp-pic img))) { align-items: start; }
+.vcx-y .vcp-it .vcp-n { padding-right: 30px; min-width: 0; }
+.vcx-y .vcp-it .vcp-n > * { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; display: block; }
+.vcx-y .vct-grp { border: 1px solid rgba(255,255,255,.12) !important; background: rgba(255,255,255,.03) !important; }
+.vcx-y .vct-grp:hover { border-color: rgba(255,63,164,.6) !important; }
+.vcx-y .vct-grp.is-on { background: var(--vc-pink,#ff3fa4) !important; border-color: transparent !important; }
+/* Tattoos / NPC tattoos in the layout: no intro, how-it-works or warning boxes; the parlour / NPC switch is the X buttons */
+.vcx-y .wd3-intro, .vcx-y .wd3-fold.tt-how, .vcx-y [data-keep="tt-how"], .vcx-y .tt-tools .callout, .vcx-y .vcn-src:has([data-act="vcx-ttab"]) { display: none !important; }
+.vcx-y .tt-tools > .note { font-size: 12px; margin: 4px 0; }
+.vcx-y .tt-head { margin: 0 0 6px; }
+/* no warning boxes on the tattoo screens (the pieces meter at the top keeps count) */
+.vcx-y .vcx-parlour > .callout, .vcx-y .vct-main > p.note:first-child { display: none !important; }
+/* Sort sits at the end of the body-part tiles, on the same line */
+.vcx-y .vct-sort { flex: 0 0 auto !important; flex-direction: row !important; margin-left: auto; font-size: 12px; }
+.vcx-y .vct-sort select { min-width: 120px; padding: 6px 28px 6px 10px; }
+/* Owned / Worn: two clean rows, label beside its switch */
+.vcx-y .tt-row .tt-sws { flex-direction: column !important; align-items: stretch; gap: 4px !important; }
+.vcx-y .tt-row .tt-sw { display: flex !important; flex-direction: row-reverse; justify-content: space-between; align-items: center; width: 100%; }
+.vcx-y .tt-row .tt-sw .track { transform: none; flex: 0 0 auto; }
+/* cards in a row don't stretch to the tallest one */
+.vcx-y .vcp-list { align-items: start !important; }
+
+/* ==== NPC swap: kinds on the left, character tiles in the middle, the preview on the right ==== */
+.vc-swap:has(.ns-x) { display: grid !important; grid-template-columns: 215px minmax(0, 1fr) minmax(300px, 340px) !important; gap: 14px; align-items: start; }
+.vc-swap:has(.ns-x) > .vc-swap-list { display: contents; }
+.ns-x { position: sticky; top: calc(var(--vcx-head, 90px) + 8px); display: flex; flex-direction: column; gap: 5px; }
+.ns-x .vcx-xb { display: flex; align-items: center; gap: 8px; width: 100%; padding: 8px 10px; font-size: 13px; text-align: left; }
+.ns-x .vcx-xb > span:not(.ns-xn) { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ns-x .ns-xn { font-size: 11px; opacity: .6; font-variant-numeric: tabular-nums; }
+.ns-y { min-width: 0; }
+.ns-y .vc-search { position: sticky; top: calc(var(--vcx-head, 90px) + 4px); z-index: 5; background: var(--bg, #0b0b12); padding: 4px 0 8px; }
+.ns-yh { display: flex; align-items: baseline; gap: 10px; margin: 2px 0 10px; }
+.ns-yh h2 { margin: 0; font-size: 18px; }
+.ns-y .vc-grid { display: grid !important; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)) !important; gap: 10px; }
+.ns-y .vc-char { min-width: 0; padding: 8px 6px 10px; }
+.ns-y .vc-char .vc-char-n { font-size: 12px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 100%; display: block; }
+.ns-y .vc-grp-h { margin: 16px 0 8px; font-size: 12px; }
+.ns-y .vc-more { height: 1px; overflow: hidden; opacity: 0; margin: 0; }
+/* the preview: sticky, the picture a sensible size, the long parts tucked in */
+.vc-swap:has(.ns-x) > .vc-aside { position: sticky; top: calc(var(--vcx-head, 90px) + 8px); max-height: calc(100vh - var(--vcx-head, 90px) - 20px); overflow-y: auto; overscroll-behavior: contain; }
+.vc-swap:has(.ns-x) .vc-big { max-height: 36vh; margin: 0 auto; aspect-ratio: 3 / 4; }
+.vc-swap:has(.ns-x) .vc-big img { object-fit: contain; }
+.vc-swap:has(.ns-x) .vc-comes { display: flex; flex-wrap: wrap; gap: 4px; padding: 0; list-style: none; }
+.vc-swap:has(.ns-x) .vc-comes li { font-size: 11px; padding: 2px 8px; border-radius: 99px; background: rgba(255,255,255,.06); }
+.vc-swap:has(.ns-x) .vc-det-body { max-height: 260px; overflow-y: auto; }
+
+/* ==== Hair colour: small tiles, a box filled with the colour, the name under it ==== */
+.vcx-y ul:has(> li > .bb-col) { display: grid !important; grid-template-columns: repeat(auto-fill, minmax(66px, 1fr)) !important; gap: 6px !important; padding: 0; list-style: none; }
+.vcx-y li:has(> .bb-col) { min-width: 0; }
+.vcx-y .bb-col { position: relative; display: flex !important; flex-direction: column; align-items: stretch; gap: 5px; height: 100%; padding: 5px !important; border-radius: 10px; min-height: 0 !important; cursor: pointer; }
+.vcx-y .bb-col .sg-radio { position: absolute; opacity: 0; pointer-events: none; width: 1px; height: 1px; }
+.vcx-y .bb-col .bb-sw { display: block; width: 100% !important; height: auto !important; aspect-ratio: 1; border-radius: 7px !important; border: 1px solid rgba(255,255,255,.18); box-shadow: inset 0 0 0 1px rgba(0,0,0,.25); flex: none; }
+.vcx-y .bb-col .bb-sw.is-none { background: repeating-linear-gradient(45deg, rgba(255,255,255,.08) 0 6px, transparent 6px 12px); }
+.vcx-y .bb-col .bb-col-nm { font-size: 10.5px !important; line-height: 1.2; text-align: center; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.vcx-y .bb-col > :not(.sg-radio):not(.bb-sw):not(.bb-col-nm) { font-size: 9px; align-self: center; }
+.vcx-y .bb-col.on, .vcx-y .bb-col:has(.sg-radio:checked) { outline: 2px solid var(--vc-pink, #ff3fa4); outline-offset: -2px; background: rgba(255,63,164,.12); }
+.vcx-y .bb-col:hover .bb-sw { transform: scale(1.04); }
+.vcx-y .bb-col:has(.sg-radio:focus-visible) { outline: 2px solid #fff; }
+/* Hairstyle: no All / Barber / Story / Other characters switch inside (NPC hairstyles has its own button); the search stays */
+.vcx-y .bb-tools .wd-mode-bar { display: none !important; }
+.vcx-y .bb-tools { display: block !important; }
+.vcx-y .bb-tools .search, .vcx-y .bb-tools label:has(input[type=search]) { width: 100%; }
+.vcx-y .bb-npcnote { display: none !important; }
+
+/* NPC hair colours: Save Garage's named ones as small colour tiles, like Hair colour */
+.vcx-y .ll-hc-h { display: flex; align-items: baseline; gap: 8px; margin: 14px 0 8px; font-size: 14px; }
+.vcx-y .ll-hc-h .note { font-size: 11px; font-weight: 400; }
+.vcx-y .ll-hcs { display: grid; grid-template-columns: repeat(auto-fill, minmax(66px, 1fr)); gap: 6px; padding: 0; margin: 0 0 6px; list-style: none; }
+.vcx-y .ll-hc { display: flex; flex-direction: column; gap: 5px; width: 100%; height: 100%; padding: 5px; border-radius: 10px; border: 1px solid rgba(255,255,255,.10); background: rgba(255,255,255,.03); color: inherit; font: inherit; cursor: pointer; }
+.vcx-y .ll-hc i { display: block; width: 100%; aspect-ratio: 1; border-radius: 7px; border: 1px solid rgba(255,255,255,.18); box-shadow: inset 0 0 0 1px rgba(0,0,0,.25); }
+.vcx-y .ll-hc span { font-size: 10.5px; line-height: 1.2; text-align: center; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.vcx-y .ll-hc:hover { border-color: rgba(255,63,164,.6); }
+.vcx-y .ll-hc:hover i { transform: scale(1.04); }
+.vcx-y .ll-hc.is-on { outline: 2px solid var(--vc-pink, #ff3fa4); outline-offset: -2px; background: rgba(255,63,164,.12); }
+.vcx-y .ll-hc:disabled { opacity: .55; cursor: not-allowed; }
+
+/* Body piercings: one tile per version */
+.vcx-y .ll-bp-now { display: flex; align-items: center; gap: 8px; margin: 6px 0 10px; font-size: 13px; }
+.vcx-y .ll-bps { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; padding: 0; list-style: none; }
+.vcx-y .ll-bp { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; width: 100%; height: 100%; padding: 10px; border-radius: 12px; border: 1px solid rgba(255,255,255,.10); background: rgba(255,255,255,.03); color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.vcx-y .ll-bp b { font-size: 12px; line-height: 1.25; }
+.vcx-y .ll-bp code { font-size: 10px; opacity: .6; }
+.vcx-y .ll-bp-ic { opacity: .7; }
+.vcx-y .ll-bp:hover { border-color: rgba(255,63,164,.6); }
+.vcx-y .ll-bp.is-on { outline: 2px solid var(--vc-pink, #ff3fa4); outline-offset: -2px; background: rgba(255,63,164,.12); }
+
+/* LeonidaLabsSE: NPC make-up & skin tiles name the NPC in the picture; those names are long, so they wrap to two lines */
+.vcp-it:has(.vcp-pic-mk) .vcp-n b { white-space: normal; overflow: hidden; text-overflow: clip; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; line-height: 1.2; }
+/* LeonidaLabsSE: the Favourites search box sits in a .vcn-q row like the other menus' (the row is what sticks), so the input
+   itself keeps its normal padding for the search icon */
+.vcx-y .vcn-q input[data-fav-q] { position: static; padding: 0 2.3rem 0 2.6rem; box-shadow: none; }
+.vcx-y .vcn-q:has(> input[data-fav-q]) > svg { z-index: 1; }
+/* LeonidaLabsSE 0.3.6: NPC outfits by character (faces like NPC swap) */
+.ll-nl-chars { margin-top: 6px; }
+.ll-nl-chars .vc-char-c { font-size: 11px; opacity: .7; }
+.ll-nl-back { align-items: center; gap: 10px; margin: 4px 0 8px; }
+.ll-nl-back .vc-pic.ll-nl-face { width: 40px; height: 40px; }
+.vcx-x .vcx-xb.ll-grp { margin-top: 10px; }
+.vcx-keep .vcx-k.is-na { opacity: .5; cursor: help; }
+.vcx-of-pic.ll-of-pics { display: grid; gap: 2px; padding: 3px; place-items: center; }
+.vcx-of-pic.ll-of-pics.n2, .vcx-of-pic.ll-of-pics.n3, .vcx-of-pic.ll-of-pics.n4 { grid-template-columns: 1fr 1fr; }
+.vcx-of-pic.ll-of-pics img { width: 100%; height: 100%; object-fit: contain; min-height: 0; }
+.vcx-of-pic.ll-of-pics { height: 96px; }
+.vcp-pic.vcp-sw { display: block; aspect-ratio: 1; border-radius: 10px; border: 1px solid rgba(255,255,255,.15); }
+.vcp-it .vcp-rm { margin-left: 4px; }
+/* LeonidaLabsSE 0.3.6: 3D view tip and Hide clothes */
+.w3e-view .ll-3d-tip { position: absolute; left: 10px; top: 10px; margin: 0; padding: 3px 8px; border-radius: 8px; background: rgba(10,8,20,.6); font-size: 11px; color: #cfc8e6; pointer-events: none; z-index: 3; }
+.w3e-view .ll-3d-clothes { position: absolute; left: 10px; top: 36px; z-index: 3; }
+/* LeonidaLabsSE 0.3.6: the Simple background switch sat on top of the Body button: moved to the top left, under Hide clothes */
+.w3e-view .bd3-toggle { inset-block-end: auto; top: 70px; inset-inline-start: 10px; }
+.vct-3dparts { display: flex; flex-wrap: wrap; gap: 4px; width: 100%; margin-top: 4px; }
+.ll-mg-add { display: inline-flex; gap: 6px; margin-top: 8px; align-items: center; }
+.ll-mg-add input { width: 160px; }
+/* LeonidaLabsSE 0.3.6: the pieces total as one slim line; the save bar can be made small */
+.vcx-total.is-slim { flex-direction: row; align-items: center; flex-wrap: wrap; gap: 10px; padding: 6px 10px; margin-bottom: 4px; }
+.vcx-total.is-slim b { font-size: 13px; }
+.vcx-total.is-slim .vcx-total-bar { flex: 1 1 160px; height: 6px; }
+.vcx-total.is-slim .vcx-total-bar span { height: 6px; }
+.vcx-total.is-slim .vcx-total-parts { font-size: 12px; opacity: .85; }
+/* LeonidaLabsSE 0.3.6: Money & gear and World & progress with a left menu, like Clothes & looks */
+.ll-mw { display: grid; grid-template-columns: minmax(170px, 210px) minmax(0, 1fr); gap: 16px; align-items: start; }
+.ll-mw .ll-mw-x { position: sticky; top: calc(var(--vcx-head, 120px) + 8px); }
+.ll-mw .ll-mw-y { min-width: 0; }
+@media (max-width: 760px) { .ll-mw { grid-template-columns: 1fr; } .ll-mw .ll-mw-x { position: static; flex-direction: row; flex-wrap: wrap; } }
+/* LeonidaLabsSE 0.3.7: pick a save to edit (Xbox Operations cards, and Change save on the Edit page) */
+.sgxb-saves.ll-pick .ll-pick-save { text-align: left; cursor: pointer; display: flex; flex-direction: column; gap: 4px; font: inherit; color: inherit; }
+.sgxb-saves.ll-pick .ll-pick-save:hover:not(:disabled) { border-color: var(--accent, #ff4fa3); transform: translateY(-1px); }
+.sgxb-saves.ll-pick .ll-pick-save.is-on { border-color: #3ee6c4; box-shadow: 0 0 0 1px #3ee6c4 inset; }
+.ll-pick-go { margin-top: 6px; align-self: flex-start; padding: 4px 12px; border-radius: 999px; font-weight: 700; font-size: .85em; background: linear-gradient(90deg, #ff4fa3, #4fc3ff); color: #111; }
+.ll-pick-save.is-on .ll-pick-go { background: #3ee6c4; }
+.vcx-change-d { position: relative; }
+.vcx-change-d[open] > :not(summary) { position: absolute; right: 0; z-index: 60; min-width: 340px; }
+.vcx-change-d[open] > .saves { top: 28px; max-height: 60vh; overflow: auto; display: grid; gap: 6px; padding: 10px; border-radius: 14px; background: var(--panel, #17121f); border: 1px solid rgba(255,255,255,.14); box-shadow: 0 12px 30px rgba(0,0,0,.5); }
+.vcx-change-d[open] > p.note { position: static; min-width: 0; text-align: right; margin: 4px 0 0; }
+/* 0.3.7: the 3D tip sat over Hide clothes and the view's own hint: it goes low on the left, out of the way */
+.w3e-view .ll-3d-tip { top: auto; bottom: 64px; }
+.w3e-view .w3e-hint { top: 80px; }
+/* 0.3.7: Wearing now menu */
+.ll-wns { list-style: none; margin: 6px 0 16px; padding: 0; display: grid; gap: 6px; }
+.ll-wn { display: grid; grid-template-columns: 56px 1fr auto; gap: 10px; align-items: center; padding: 6px 10px; border-radius: 12px; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.08); }
+.ll-wn-pic .w3e-limg, .ll-wn-pic img { width: 56px; height: 56px; object-fit: contain; border-radius: 8px; background: rgba(255,255,255,.05); display: grid; place-items: center; }
+.ll-wn-t { display: flex; flex-direction: column; min-width: 0; } .ll-wn-t b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ll-wn-acts { display: flex; gap: 8px; flex-wrap: wrap; margin: 8px 0; }
+/* 0.3.7: Wearing badges on tiles */
+.ll-wear-b { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 999px; background: #3ee6c4; color: #0b1a16; font-size: 11px; font-weight: 800; }
+.ll-look { position: relative; } .ll-look > .ll-wear-b { position: absolute; top: 8px; left: 8px; z-index: 2; }
+.ll-look.is-wearing { outline: 2px solid #3ee6c4; outline-offset: -2px; border-radius: 14px; }
+.ll-bp { position: relative; } .ll-bp .ll-wear-b { position: absolute; top: 8px; right: 8px; }
+/* 0.3.7: Use this character stays at the top of the character panel while it scrolls; the panel ends above the save bar
+   so its last lines can be scrolled to */
+.vc-aside > .ll-use-sticky { order: -1; position: sticky; top: -18px; z-index: 6; margin: -18px -18px 0; padding: 12px 18px; background: #160d1c; border-bottom: 1px solid rgba(255,77,163,.35); border-radius: 16px 16px 0 0; }
+.vc-aside > .ll-use-sticky .vc-use-btn { width: 100%; }
+.vc-swap:has(.ns-x) > .vc-aside { max-height: calc(100vh - var(--vcx-head, 90px) - var(--ll-bar-h, 96px) - 20px); padding-bottom: 28px; }
+.vcx-keep { position: sticky; top: calc(var(--vcx-head, 90px) + 4px); z-index: 7; background: #120a18; }
+.tt-row .ll-tt-add { margin: 6px auto 0; display: flex; }
+/* 0.3.7: a tile with no picture keeps the same picture-sized box (an icon in it), so every tile is the same size */
+.vcx-y .vcp-it:not(.has-pic)::before, .vcx-y .vcp-it:has(.vcp-pic:not(:has(img)))::before { content: '?'; display: grid; place-items: center; width: 100%; aspect-ratio: 1; border-radius: 10px; background: #241a31 linear-gradient(135deg, rgba(255,77,163,.10), rgba(79,195,255,.08)); border: 1px dashed rgba(255,255,255,.14); color: rgba(255,255,255,.35); font-size: 28px; font-weight: 800; }
+.vcx-y .vcp-it:has(.vcp-pic img)::before { content: none; }
+/* 0.3.7: a small X on every message */
+.toast .ll-toast-x { margin-left: 8px; border: 0; background: rgba(255,255,255,.08); color: inherit; width: 24px; height: 24px; border-radius: 50%; cursor: pointer; flex: none; font-size: 12px; line-height: 1; }
+.toast .ll-toast-x:hover { background: rgba(255,255,255,.18); }
+.pb-card { position: relative; }
+.pb-card > .ll-pb-x { position: absolute; top: 8px; right: 8px; z-index: 3; border: 0; width: 26px; height: 26px; border-radius: 50%; background: rgba(255,255,255,.08); color: inherit; cursor: pointer; }
+.pb-card > .ll-pb-x:hover { background: rgba(255,255,255,.2); }
+/* 0.3.7: the save bar hidden is one thin line; the saved banner is tighter */
+#pending.ll-min { padding-top: 6px !important; padding-bottom: 6px !important; min-height: 0 !important; }
+#pending.ll-min .vcx-total, #pending.ll-min .sv3-msg ~ *, #pending.ll-min small, #pending.ll-min .chip, #pending.ll-min [class*="saved-pill"], #pending.ll-min .vcx-bar-sg { display: none !important; }
+#pending.ll-min .sum { flex-direction: row; align-items: center; gap: 10px; }
+.ll-saved-sum #pending-title { display: inline-flex; align-items: center; gap: 6px; }
+#pending .ll-saved-sum small { margin: 0; }
+#pending.ll-min > :not(.sum):not(.row) { display: none !important; }
+.vcx-y .ll-wns { width: 100%; max-width: 760px; }
+.vcx-y .ll-wns > li.ll-wn { width: 100%; box-sizing: border-box; display: grid !important; grid-template-columns: 56px minmax(0, 1fr) auto; justify-content: stretch; text-align: left; margin: 0; }
+.ll-wn-n { font-weight: 700; font-size: 14px; color: #f3eefb; text-transform: none; letter-spacing: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ll-wn-k { font-size: 12px; color: #a99fbd; text-transform: none; }
+/* LeonidaLabsSE 0.3.8: What's new */
+.ll-wn-btn{display:block;margin:.2rem 0;font-size:.85em}
+dialog.ll-cl{width:min(640px,92vw);max-height:85vh;padding:0;border:1px solid var(--line,#333);border-radius:14px;background:var(--panel,#16161d);color:inherit;display:flex;flex-direction:column}
+dialog.ll-cl:not([open]){display:none}
+dialog.ll-cl::backdrop{background:rgba(0,0,0,.55)}
+.ll-cl-head{display:flex;justify-content:space-between;align-items:center;padding:.8rem 1rem;border-bottom:1px solid var(--line,#333)}
+.ll-cl-head h2{margin:0;font-size:1.15rem}
+.ll-cl-x{background:none;border:0;color:inherit;font-size:1.1rem;cursor:pointer}
+.ll-cl-body{overflow:auto;padding:.4rem 1rem 1rem}
+.ll-cl-v h3{margin:1rem 0 .3rem;font-size:1rem}
+.ll-cl-v h3 span{opacity:.6;font-weight:400;font-size:.85em;margin-left:.4rem}
+.ll-cl-v.is-now h3{color:#39ff88}
+.ll-cl-v ul{margin:0;padding-left:1.2rem;line-height:1.45}
+.ll-cl-foot{margin:0;padding:.6rem 1rem;border-top:1px solid var(--line,#333);font-size:.8em;opacity:.75}
+
+/* LeonidaLabsSE 0.4.7: NPC clothes sections, Allow layering, the safe NPC dressing button */
+.vcn-sec { display: flex; align-items: center; gap: .45rem; margin: 1.1rem 0 .5rem; font-size: .95rem; font-weight: 700; color: var(--ink, inherit); border-bottom: 1px solid color-mix(in srgb, currentColor 18%, transparent); padding-bottom: .3rem; }
+.vcn-sec:first-of-type { margin-top: .4rem; }
+.vcn-tiles:empty { display: none; }
+.ll-layer { display: flex; align-items: flex-start; gap: .5rem; margin: .6rem 0; }
+.ll-layer .note { display: block; font-weight: 400; }
+.ll-safe { display: flex; flex-direction: column; gap: .35rem; margin: .8rem 0; }
+.ll-safe .btn { align-self: flex-start; }
+
+/* 0.5.44: full names on every tile, menu and Wearing now row; nothing cut off with dots */
+.vcx-y .vcp-it .vcp-n { padding-right: 0; }
+.vcx-y .vcp-it .vcp-n > *, .vcp-it:has(.vcp-pic-mk) .vcp-n b { white-space: normal; overflow: visible; text-overflow: clip; display: block; -webkit-line-clamp: none; overflow-wrap: anywhere; }
+.vcx-y .ll-hc span, .vcx-y .bb-col .bb-col-nm { display: block; -webkit-line-clamp: none; overflow: visible; overflow-wrap: anywhere; }
+.ll-wn-n, .ll-wn-t b { white-space: normal; overflow: visible; text-overflow: clip; overflow-wrap: anywhere; line-height: 1.25; }
+.ll-look-t { display: block; -webkit-line-clamp: none; overflow: visible; min-height: 0; }
+.ll-tn { white-space: normal; overflow: visible; text-overflow: clip; overflow-wrap: anywhere; text-align: center; line-height: 1.2; }
+.ns-y .vc-char .vc-char-n { white-space: normal; overflow: visible; }
+.ll-col > summary { overflow: visible; }
+.ll-cn { white-space: normal; overflow: visible; overflow-wrap: anywhere; }
+.ll-colo { white-space: normal; text-align: left; }
+.ll-colo > span:not(.ll-dot):not(.ll-ver):not(.ll-wn) { overflow: visible; overflow-wrap: anywhere; }
+.vcx-y .tt-row .tg-off-n { white-space: normal; overflow: visible; }
+/* the heart beside Add on every menu, never over the picture or the name */
+.ll-act { display: flex; align-items: center; gap: 6px; margin-top: auto; }
+.vcx-y .vcp-it .ll-act .btn { flex: 1; width: auto; min-width: 0; margin: 0; }
+.vcx-y .vcp-it .ll-act .vcp-ok { flex: 1; }
+.vcx-y .vcp-it .ll-act .vcx-heart { position: relative; top: auto; right: auto; transform: none; flex: none; margin: 0; }
+.vcx-y .vcn-tile { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 4px; row-gap: 4px; align-content: start; }
+.vcx-y .vcn-tile > * { grid-column: 1 / -1; }
+.vcx-y .vcn-tile > .vcn-tpic { grid-row: 1; }
+.vcx-y .vcn-tile > .vcn-nm { grid-column: 1; grid-row: 2; align-self: center; }
+.vcx-y .vcn-tile > .vcx-heart { position: relative; top: auto; inset-inline-end: auto; grid-column: 2; grid-row: 2; align-self: center; width: 30px; height: 30px; }
+.vcx-y .w3e-tile:has(> .vcx-heart) { grid-template-columns: minmax(0, 1fr) auto; }
+.vcx-y .w3e-tile:has(> .vcx-heart) > * { grid-column: 1 / -1; }
+.vcx-y .w3e-tile:has(> .vcx-heart) > .w3e-tpic { grid-row: 1; }
+.vcx-y .w3e-tile:has(> .vcx-heart) > .w3e-tnm { grid-column: 1; grid-row: 2; align-self: center; }
+.vcx-y .w3e-tile > .vcx-heart { position: relative; top: auto; inset-inline-end: auto; grid-column: 2; grid-row: 2; align-self: center; width: 30px; height: 30px; }
+/* a tattoo or decal with no picture yet: a red X in its box */
+.vcx-y .vcp-it .vcp-pic.ll-nopic, .vcp-pic.ll-nopic { display: flex !important; flex-direction: column; align-items: center; justify-content: center; gap: 4px; background: rgba(255, 50, 70, .08); border: 1px dashed rgba(255, 90, 106, .5); border-radius: 10px; }
+.ll-nopic i { font-style: normal; font-size: 40px; line-height: 1; font-weight: 800; color: #ff3b4e; }
+.ll-nopic small { font-size: 10.5px; color: #ff9aa5; }
+.ll-wn-pic .vcp-pic { display: block; width: 100%; height: 100%; }
+.ll-wn-pic .vcp-pic img { width: 100%; height: 100%; object-fit: cover; }
+.ll-wn-pic .ll-nopic i { font-size: 24px; } .ll-wn-pic .ll-nopic small { display: none; }
+.ll-wn-go { cursor: pointer; } .ll-wn-go:hover { border-color: #ff6ac6; }
+/* the 3D view on top, everything about it under it, and the panel scrolls */
+.ll3-z { overflow-y: auto; scrollbar-width: thin; }
+.ll3-zs, .ll3-zs > section { flex: none; }
+.ll3-zs > .w3e-view, .ll3-zs .w3e-view { flex-direction: row !important; }
+body:has(#pending:not([hidden])) :is(.ll3-z, .ll3-y) { padding-bottom: 120px; }
+.ll3-z .w3e-view { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; border: 0; border-radius: 0; background: none; overflow: visible; min-height: 0; }
+.ll3-z .w3e-view > * { flex: 0 0 auto; }
+.ll3-z .w3e-view > .opv-3d-slot, .ll3-z .w3e-view > .w3e-skel { flex: 0 0 100%; min-height: 0; border-radius: 14px; overflow: hidden; border: 1px solid var(--sg-line, #2e2563); background: var(--sg-surface-sunken); }
+.ll3-z .w3e-view .opv-3d-view, .ll3-z .w3e-skel { height: max(320px, min(calc(100vh - 470px), 44rem)); }
+.ll3-z .w3e-view > .w3e-cams { position: static; flex: 0 0 100%; justify-content: center; }
+.ll3-z .w3e-view > .w3e-cams { gap: 4px; flex-wrap: nowrap; }
+.ll3-z .w3e-view > .w3e-cams button { flex: 1 1 0; min-width: 0; min-height: 2.8rem; padding: .3rem .15rem; }
+.ll3-z .w3e-view > .ll-3d-tip { position: static; flex: 0 0 100%; background: none; padding: 0; text-align: center; }
+.ll3-z .w3e-view > .ll-3d-clothes, .ll3-z .w3e-view > .bd3-toggle { position: static; }
+/* LeonidaLabsSE 0.5.46-test5 (owner, fix 4): a small button's larger tap area (.btn.small::after, absolute) needs its button
+   positioned: static, it covered the whole 3D view, so dragging the model grabbed Hide clothes and hovering lit it up */
+.ll3-z .w3e-view > .ll-3d-clothes { position: relative; inset: auto; }
+.w3e-view .ll-3d-clothes { border-color: transparent; background: rgba(10,8,20,.45); color: #cfc8e6; opacity: .75; transition: opacity .15s, border-color .15s, background .15s; }
+.w3e-view .ll-3d-clothes:hover, .w3e-view .ll-3d-clothes:focus-visible { opacity: 1; border-color: rgba(255,255,255,.45); background: rgba(10,8,20,.75); color: #fff; }
+.w3e-view .ll-3d-clothes.is-on { opacity: 1; }
+.ll3-z .w3e-view > .w3e-viewset { position: static; max-width: none; } .ll3-z .w3e-view > .w3e-viewset[open] { flex: 0 0 100%; }
+.ll3-z .w3e-view > .w3e-viewset > summary { margin: 0; }
+.ll3-z .w3e-view > .opv-3d-msg { position: static; flex: 0 0 100%; max-width: none; } .ll3-z .w3e-view > .opv-3d-msg:empty { display: none; }
+.ll3-z .w3e-view > .w3e-hint { top: 160px; }
+.ll3-z .w3e-view > .w3e-look { position: static; flex: 0 0 100%; }
+.ll3-z .w3e-view .opv-3d-slot .bd3-toggle { top: 10px; }
+body:has(#pending:not([hidden])) .ll-load { bottom: 130px; }
+
+.vcx-y .vcp-it .vcp-n :is(span, a, code, small) { white-space: normal; overflow-wrap: anywhere; }
+
+/* 0.5.45: the notice and the model drop-down above the 3D view (NPC models, mannequin) */
+.ll-npcbar { display: grid; gap: 6px; padding: 8px 10px; border-bottom: 1px solid var(--line, rgba(255,255,255,.12)); }
+.ll-npcnote { margin: 0; padding: 7px 10px; border-radius: 8px; font-size: 13px; line-height: 1.35; background: rgba(255, 190, 70, .14); border: 1px solid rgba(255, 190, 70, .45); }
+.ll-npcpick { display: flex; align-items: center; gap: 8px; font-size: 13px; }
+.ll-npcpick > span { opacity: .75; white-space: nowrap; }
+.ll-npcpick select { flex: 1; min-width: 0; max-width: 100%; padding: 6px 8px; border-radius: 8px; }
+.ll-npcpick select:disabled { opacity: .6; cursor: not-allowed; }
+
+/* 0.5.46-test4: Body piercings tiles: picture, name, hash and version, Add button; all the same size */
+.vcx-y .ll-bps { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; }
+.vcx-y .ll-bpt { display: flex; flex-direction: column; gap: 6px; padding: 8px; border-radius: 12px; border: 1px solid rgba(255,255,255,.10); background: rgba(255,255,255,.03); }
+.vcx-y .ll-bpt.is-on { outline: 2px solid var(--vc-pink, #ff3fa4); outline-offset: -2px; background: rgba(255,63,164,.12); }
+.vcx-y .ll-bpt-pic { position: relative; display: grid; place-items: center; aspect-ratio: 1; border-radius: 8px; overflow: hidden; background: rgba(255,255,255,.04); }
+.vcx-y .ll-bpt-pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.vcx-y .ll-bpt-pic.is-blur img { filter: blur(14px); transform: scale(1.12); }
+.vcx-y .ll-bpt-pic .ll-wear-b { position: absolute; top: 6px; right: 6px; z-index: 1; }
+.vcx-y .ll-bpt b { font-size: 12px; line-height: 1.25; min-height: 3.75em; }
+.vcx-y .ll-bpt code { font-size: 10.5px; opacity: .7; }
+.vcx-y .ll-bpt .btn { margin-top: auto; justify-content: center; }
+.vcx-y .ll-18 { margin: 4px 0 8px; }
+.vcx-y .ll-bpt-pic img ~ .ll-bp-ic { display: none; }
+/* 0.5.46-test4.2 (job 2): the Make-up sub-menus' tiles (pictures on Mandy's face) */
+.vcx-y .ll-mks { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; }
+.vcx-y .ll-mkt b { min-height: 2.6em; }
+.vcx-y .ll-mkt .note { font-size: 11px; margin: 0; }
+.vcx-y .ll-mk-more { font-size: 11px; }
+.vcx-y .ll-mk-more summary { cursor: pointer; opacity: .8; }
+.vcx-y .ll-mk-more summary:hover { opacity: 1; }
+.vcx-y .ll-mk-more .note { display: block; margin-top: 4px; max-height: 120px; overflow: auto; }
+.vcx-y .ll-mk-kits { display: flex; flex-direction: column; gap: 2px; margin-top: 4px; }
+.vcx-y .ll-mk-kits code { font-size: 10px; opacity: .75; }
+.vcx-y .ll-mk-row { display: flex; align-items: center; gap: 6px; margin-top: auto; }
+.vcx-y .ll-mk-row > .btn, .vcx-y .ll-mk-acts { flex: 1; }
+.vcx-y .ll-mk-acts { display: flex; gap: 4px; }
+.vcx-y .ll-mk-acts .btn { flex: 1; padding-inline: 6px; }
+.vcx-y .ll-mk-no { opacity: .75; }
+.vcx-y .ll-mks .ll-bpt-pic { background: #1a1424; }
+
+/* LeonidaLabsSE 0.5.46-test2.5: body pose and face at the top of the 3D view */
+.w3e-view .ll-3d-pf { position: absolute; right: 10px; top: 10px; z-index: 3; display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
+.w3e-view .ll-3d-pf .ga-sel { margin: 0; }
+.ll3-z .w3e-view > .ll-3d-pf { position: static; order: -1; flex: 0 0 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.ll3-z .w3e-view > .ll-3d-pf select { width: 100%; }
+
+/* LeonidaLabsSE 0.5.46-test5 (owner, fix 6): Wearing now, layout B: picture left; name, details and slot in the middle; the
+   hash and its version at the bottom left and the buttons at the bottom right; text never wraps into a tall strip */
+.ll-wcats .ll-wns > li.ll-wn.ll-wn-b, .vcx-y .ll-wcats .ll-wns > li.ll-wn.ll-wn-b { display: grid !important; grid-template-columns: 56px minmax(0, 1fr); gap: 12px; align-items: start; padding: 10px 12px; border-radius: 12px; }
+.ll-wn-b .ll-wn-pic img, .ll-wn-b .ll-wn-pic .w3e-limg, .ll-wcats .ll-wn-b .ll-wn-pic img, .ll-wcats .ll-wn-b .ll-wn-pic .w3e-limg { width: 56px; height: 56px; border-radius: 10px; object-fit: cover; }
+.ll-wn-b .ll-wn-t { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.ll-wn-b .ll-wn-n { font-weight: 700; font-size: 14px; white-space: normal; overflow-wrap: break-word; }
+.ll-wn-b .ll-wn-k { color: #a59cbd; font-size: 12px; line-height: 1.3; text-transform: none; letter-spacing: 0; }
+.ll-wn-b .ll-dd { font-size: 11px; letter-spacing: .03em; }
+.ll-wn-f { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 6px; flex-wrap: wrap; }
+.ll-wn-ids { display: inline-flex; align-items: baseline; gap: 6px; min-width: 0; }
+.ll-wn-b .ll-wn-h { font: 600 11.5px/1.2 ui-monospace, Consolas, monospace; color: #36d6f0; background: none; padding: 0; letter-spacing: .02em; }
+.ll-wn-v { font: 600 11px/1.2 ui-monospace, Consolas, monospace; color: #a59cbd; } .ll-wn-v::before { content: '· '; }
+.ll-wn-b .ll-wn-btns { margin-left: auto; display: inline-flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
+.ll-wn-b .ll-wn-rm { color: #ff9db0; }
+.ll-wn-sw { display: grid !important; place-items: center; color: rgba(20,14,10,.55); }
+.ll-wn-sw.is-none { background: rgba(255,255,255,.05) !important; color: #8a80a6; }
+.ll-wn-sw svg { width: 24px; height: 24px; }
+.ll-wn-b .ll-tone-warn { margin-top: 2px; }
+.ll-wn-b .ll-wn-h, .ll-wn-v { text-transform: none !important; }
+/* 0.5.46-test5 (owner, fix 6): Change skin tone: a bar that stays at the top with Back to Wearing now, and Sort by */
+.ll-tone-bar { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding: 10px 12px; margin: 0 0 10px; border: 1px solid rgba(255,255,255,.1); border-radius: 12px; background: #120f1a; }
+.ll-tone-bar h2 { margin: 0; font-size: 17px; }
+.ll-tone-back svg { transform: scaleX(-1); }
+.ll-tone-now { margin-left: auto; display: inline-flex; align-items: center; gap: 8px; font-size: 12.5px; color: #a59cbd; }
+.ll-tone-now i { width: 26px; height: 26px; border-radius: 7px; display: inline-block; border: 1px solid rgba(255,255,255,.15); }
+.ll-tone-now b { color: #f2ecf7; }
+.ll-tone-tools { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin: 8px 0 4px; }
+.ll-tone-tools .search { flex: 1 1 260px; margin: 0; }
+.ll-tone-sort { display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+/* 0.5.46-test5 (owner, fix 6): the small "on" badge in a colour drop-down shares the class of a Wearing now row (.ll-wn),
+   so it took the row's grid (a 56px column, padding, background) and squeezed the colour name into a 0px-wide strip */
+span.ll-wn, .ll-col summary span.ll-wn, .ll-colo span.ll-wn, .vcx-y span.ll-wn { display: inline-block !important; grid-template-columns: none !important; width: auto !important; padding: 1px 6px !important; margin: 0 0 0 auto !important;
+  border-radius: 6px !important; background: rgba(57,255,20,.12) !important; border: 0 !important; font-size: 10px; font-weight: 700; color: #39ff14; text-transform: uppercase; flex: 0 0 auto; }
+.ll-col summary .ll-cn { hyphens: manual; overflow-wrap: normal; word-break: normal; min-width: 0; flex: 1 1 auto; }
+/* the tile already says Wearing: in the colour drop-down's closed line, "on" is the version number turning green, so the
+   colour name has the whole width (the open list still says on) */
+.ll-col > summary span.ll-wn { display: none !important; }
+.ll-col > summary:has(span.ll-wn) .ll-ver { background: #1f7a4a; color: #fff; box-shadow: 0 0 0 2px rgba(57,255,20,.35); }
+
+/* 28 Dec 2026: Show more under an NPC piece: the shown version's name, hash, game name, model, slot, colour code */
+.vcn-tile .ll-vmore { margin-top: 4px; font-size: 12px; }
+.vcn-tile .ll-vmore > summary { cursor: pointer; color: var(--muted, #9aa); list-style: none; }
+.vcn-tile .ll-vmore > summary::-webkit-details-marker { display: none; }
+.vcn-tile .ll-vmore > summary::before { content: '▸ '; }
+.vcn-tile .ll-vmore[open] > summary::before { content: '▾ '; }
+.vcn-tile .ll-vmore dl { display: grid; grid-template-columns: auto 1fr; gap: 2px 8px; margin: 4px 0 0; }
+.vcn-tile .ll-vmore dt { color: var(--muted, #9aa); }
+.vcn-tile .ll-vmore dd { margin: 0; overflow-wrap: anywhere; display: flex; align-items: center; gap: 6px; }
+.vcn-tile .ll-vsw { width: 12px; height: 12px; border-radius: 3px; border: 1px solid rgba(255,255,255,.3); flex: none; }

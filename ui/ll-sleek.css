@@ -1,0 +1,183 @@
+/* LeonidaLabsSE 0.69 sleek look (owner: "i thought you was going to make it look more sleek? with nice loading bars when
+   downloading sending and working when its reading my save"). The start pages to Send back only: every rule is under
+   body.llp-page (any page but Edit) or the top bar, which the Edit page hides. Nothing here adds or removes a control.
+   Based on Save Garage by NotHGM (GNU GPL v3; see LICENSE); LeonidaLabsSE features by Boyley1996. */
+
+:root {
+  --ll-glass: rgba(24, 18, 38, .62);
+  --ll-glass-2: rgba(34, 26, 54, .7);
+  --ll-edge: rgba(255, 255, 255, .09);
+  --ll-edge-2: rgba(255, 255, 255, .16);
+  --ll-pink: #ff3d9a; --ll-violet: #b45cff; --ll-cyan: #38d6f0; --ll-ok: #3ddc97;
+  --ll-grad: linear-gradient(100deg, #ff3d9a 0%, #b45cff 55%, #38d6f0 100%);
+  --ll-shadow: 0 18px 50px rgba(0, 0, 0, .45), inset 0 1px 0 rgba(255, 255, 255, .05);
+}
+
+/* ---- the backdrop: deep night with two soft neon glows */
+body.llp-page { background:
+  radial-gradient(900px 520px at 8% -8%, rgba(255, 61, 154, .16), transparent 60%),
+  radial-gradient(800px 600px at 105% 12%, rgba(56, 214, 240, .12), transparent 60%),
+  radial-gradient(700px 500px at 50% 110%, rgba(180, 92, 255, .10), transparent 60%),
+  #08060e !important; background-attachment: fixed !important; }
+body.llp-page .shell-main { background: none !important; }
+
+/* ---- the top bar: glass, a thin neon line under it */
+body.llp-page .mast { background: rgba(10, 7, 18, .72) !important; backdrop-filter: blur(16px) saturate(1.3); -webkit-backdrop-filter: blur(16px) saturate(1.3);
+  border-bottom: 0 !important; box-shadow: 0 1px 0 rgba(255,255,255,.06), 0 10px 30px rgba(0,0,0,.35); }
+body.llp-page .mast::before { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 1px; background: var(--ll-grad); opacity: .55; pointer-events: none; }
+body.llp-page .mast .mast-pill { border-radius: 10px; }
+body.llp-page .mast .mast-pill:hover { background: rgba(255,255,255,.06); }
+body.llp-page .route::after { display: none; }
+body.llp-page .steps { gap: 4px; background: rgba(255,255,255,.035); border: 1px solid var(--ll-edge); border-radius: 999px; padding: 3px; }
+body.llp-page .step { border-radius: 999px; padding: .32rem .8rem .32rem .38rem; }
+body.llp-page .step.current { background: var(--ll-grad) !important; color: #fff !important; box-shadow: 0 4px 18px rgba(255, 61, 154, .35); }
+body.llp-page .step.current .n { background: rgba(255,255,255,.22) !important; border-color: transparent !important; color: #fff !important; }
+body.llp-page .step.done .n { border-color: rgba(61, 220, 151, .55) !important; background: rgba(61, 220, 151, .12) !important; }
+body.llp-page .step.done .n::after { color: var(--ll-ok) !important; }
+body.llp-page .status .pill { background: rgba(255,255,255,.04); border-color: var(--ll-edge); border-radius: 999px; }
+
+/* ---- page width and rhythm */
+body.llp-page #main { padding-top: 22px !important; }
+body.llp-page .llp { gap: 26px; }
+body.llp-page .stack, body.llp-page .st3-body { gap: 18px !important; }
+
+/* ---- the page title: no box, big and bright */
+body.llp-page .title-card { background: none !important; border: 0 !important; box-shadow: none !important; padding: 4px 0 6px !important; margin: 0 0 14px !important; }
+body.llp-page .title-card::before, body.llp-page .title-card::after { display: none !important; }
+body.llp-page .title-card h1 { font-size: clamp(32px, 3.4vw, 46px) !important; line-height: 1.04 !important; letter-spacing: -.01em; margin: 10px 0 10px !important;
+  background: linear-gradient(92deg, #fff 0%, #ffd3ea 45%, #ff8fca 100%); -webkit-background-clip: text; background-clip: text; color: transparent !important; }
+body.llp-page .title-card > p { color: #bdb4d3 !important; font-size: 16px; max-width: 720px; }
+body.llp-page .st3-dots { display: none !important; }
+body.llp-page .step-chips .chip, body.llp-page .st3-xwhere .chip { background: rgba(255, 61, 154, .14) !important; color: #ff9fd0 !important; border: 1px solid rgba(255, 61, 154, .4) !important;
+  border-radius: 999px; font-size: 12px; letter-spacing: .04em; }
+body.llp-page .step-chips .chip-next { background: rgba(255,255,255,.04) !important; color: #cfc8e2 !important; border-color: var(--ll-edge) !important; }
+body.llp-page .st3-here { color: inherit !important; }
+
+/* ---- glass cards: the checklists, panels, steps, side cards */
+body.llp-page .st3-ready, body.llp-page .panel, body.llp-page .llp-card, body.llp-page .sgxb-download-content, body.llp-page .st3-other,
+body.llp-page .sgxb-about, body.llp-page details.caps {
+  background: var(--ll-glass) !important; border: 1px solid var(--ll-edge) !important; border-radius: 18px !important; box-shadow: var(--ll-shadow) !important;
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+body.llp-page .llp-card { padding: 16px 18px !important; position: relative; overflow: hidden; }
+body.llp-page .llp-card::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 2px; background: var(--ll-grad); opacity: .7; }
+body.llp-page .llp-card .panel, body.llp-page .llp-card .st3-other { background: none !important; border: 0 !important; box-shadow: none !important; padding: 0 !important; backdrop-filter: none; }
+body.llp-page .llp-card > .llp-h { color: #d9c2ff; }
+
+/* the "Before you start" checklist: ticks in soft round tiles */
+body.llp-page .st3-ready { padding: 20px 22px !important; }
+body.llp-page .st3-ready-h { font-size: 17px !important; margin: 0 0 4px !important; color: #fff; }
+body.llp-page .st3-ready li { padding-block: 6px; }
+body.llp-page .st3-ready li svg, body.llp-page .st3-ready li .icon { color: var(--ll-ok) !important; filter: drop-shadow(0 0 6px rgba(61,220,151,.5)); }
+
+/* the numbered steps: one timeline, a neon line joining the numbers */
+body.llp-page .st3-steps > .how { position: relative; display: grid; gap: 12px; }
+body.llp-page .st3-steps > .how::before { content: ""; position: absolute; left: 39px; top: 34px; bottom: 34px; width: 2px; border-radius: 2px;
+  background: linear-gradient(180deg, rgba(255,61,154,.7), rgba(180,92,255,.6), rgba(56,214,240,.5)); }
+body.llp-page .st3-steps > .how > li { background: var(--ll-glass) !important; border: 1px solid var(--ll-edge) !important; border-radius: 16px !important;
+  box-shadow: var(--ll-shadow) !important; position: relative; }
+body.llp-page .st3-steps > .how > li::before { background: #140f20 !important; border: 2px solid transparent !important;
+  background-image: linear-gradient(#140f20, #140f20), var(--ll-grad) !important; background-origin: border-box !important; background-clip: padding-box, border-box !important;
+  color: #fff !important; box-shadow: 0 0 16px rgba(255, 61, 154, .35); position: relative; z-index: 1; }
+
+/* ---- buttons: the main one glows, the rest are glass */
+body.llp-page .btn { border-radius: 12px !important; background: rgba(255,255,255,.05) !important; border: 1px solid var(--ll-edge-2) !important; color: #efeaf9 !important;
+  transition: transform .15s ease, box-shadow .2s ease, background .2s ease, border-color .2s ease; }
+body.llp-page .btn:hover:not(:disabled) { background: rgba(255,255,255,.09) !important; border-color: rgba(255,255,255,.28) !important; transform: translateY(-1px); }
+body.llp-page .btn.primary { background: var(--ll-grad) !important; border: 0 !important; color: #fff !important; font-weight: 700 !important;
+  box-shadow: 0 8px 26px rgba(255, 61, 154, .38), 0 2px 0 rgba(255,255,255,.15) inset; }
+body.llp-page .btn.primary:hover:not(:disabled) { box-shadow: 0 12px 34px rgba(255, 61, 154, .5), 0 2px 0 rgba(255,255,255,.18) inset; transform: translateY(-2px); }
+body.llp-page .btn:disabled { opacity: .45 !important; transform: none !important; box-shadow: none !important; }
+body.llp-page .btn.danger { border-color: rgba(255, 70, 100, .5) !important; color: #ffc3cf !important; }
+body.llp-page .llp-nav .btn.primary { min-height: 48px; font-size: 16px; padding-inline: 26px; }
+
+/* ---- warnings: soft red glass */
+body.llp-page .callout { border-radius: 16px !important; backdrop-filter: blur(8px); }
+body.llp-page .callout.danger { background: rgba(255, 45, 85, .09) !important; border: 1px solid rgba(255, 70, 100, .38) !important; }
+
+/* ---- folds */
+body.llp-page details.adv > summary, body.llp-page details.other-save > summary { color: #d9c2ff; }
+
+/* ---- the Xbox pages */
+body.llp-page .sgxb-saves .save { background: var(--ll-glass-2) !important; border: 1px solid var(--ll-edge) !important; border-radius: 16px !important; box-shadow: var(--ll-shadow); }
+body.llp-page .sgxb-saves .save.ll-pick-save:hover { border-color: rgba(255, 61, 154, .55) !important; box-shadow: 0 10px 30px rgba(255,61,154,.25); transform: translateY(-2px); }
+body.llp-page .sgxb-saves .save { transition: transform .15s ease, box-shadow .2s ease, border-color .2s ease; }
+body.llp-page .sgxb-send { border-color: rgba(255, 61, 154, .35) !important; }
+body.llp-page .llp-acct { background: rgba(255,255,255,.04) !important; border-color: var(--ll-edge) !important; backdrop-filter: blur(8px); }
+
+/* ---- Choose your console: two big glowing tiles */
+body.llp-choose .sgpm-choice:not(.sgpm-local) { background: var(--ll-glass) !important; border: 1px solid var(--ll-edge-2) !important; border-radius: 22px !important;
+  box-shadow: var(--ll-shadow) !important; transition: transform .2s ease, box-shadow .25s ease, border-color .25s ease; }
+body.llp-choose .sgpm-choice:not(.sgpm-local):hover { transform: translateY(-3px); border-color: rgba(255,61,154,.6) !important; box-shadow: 0 18px 46px rgba(255,61,154,.28) !important; }
+body.llp-choose .sgpm-name { font-size: 26px !important; }
+body.llp-choose .title-card h1 { font-size: clamp(34px, 3.6vw, 50px) !important; background: linear-gradient(92deg, #fff 0%, #ffd3ea 45%, #ff8fca 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent !important; }
+body.llp-choose .title-card { background: none !important; border: 0 !important; box-shadow: none !important; }
+body.llp-choose .sgpm-local { border-radius: 16px !important; background: rgba(255,255,255,.035) !important; border: 1px solid var(--ll-edge) !important; }
+
+/* ---- the footer: quieter */
+body.llp-page .foot { opacity: .8; border-top: 1px solid var(--ll-edge); }
+
+/* ================= the loading cards: downloading, sending, reading the save ================= */
+.ll-prog, body.llp-page .job.pl-job { position: relative; margin: 14px 0; padding: 18px 20px 16px !important; border-radius: 18px !important;
+  background: linear-gradient(180deg, rgba(36, 26, 58, .82), rgba(20, 15, 32, .82)) !important; border: 1px solid rgba(255, 61, 154, .35) !important;
+  box-shadow: 0 20px 60px rgba(0,0,0,.5), 0 0 0 1px rgba(255,255,255,.03) inset, 0 0 40px rgba(255, 61, 154, .12) !important; overflow: hidden; }
+.ll-prog::before, body.llp-page .job.pl-job::before { content: ""; position: absolute; inset: -40% -10% auto; height: 160px;
+  background: radial-gradient(closest-side, rgba(255, 61, 154, .22), transparent); filter: blur(10px); pointer-events: none; animation: ll-glow 4s ease-in-out infinite alternate; }
+@keyframes ll-glow { from { transform: translateX(-20%); } to { transform: translateX(20%); } }
+.ll-prog-h { position: relative; display: flex; align-items: center; gap: 14px; }
+.ll-prog-ring { width: 34px; height: 34px; flex: none; border-radius: 50%; border: 3px solid rgba(255,255,255,.12); border-top-color: var(--ll-pink); border-right-color: var(--ll-violet);
+  animation: ll-spin .9s linear infinite; box-shadow: 0 0 14px rgba(255, 61, 154, .4); }
+@keyframes ll-spin { to { transform: rotate(360deg); } }
+.ll-prog-t { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.ll-prog-t b { font-size: 18px; color: #fff; letter-spacing: .01em; }
+.ll-prog-t small { font-size: 13.5px; color: #c9bfe0; margin-top: 2px; }
+.ll-prog-pct { font: 800 34px/1 var(--sg-font-display, system-ui); color: #fff; font-variant-numeric: tabular-nums; text-shadow: 0 0 18px rgba(255, 61, 154, .55); }
+.ll-prog-pct small { font-size: 16px; opacity: .75; margin-left: 2px; }
+.ll-prog-bar, body.llp-page .job.pl-job .bar { position: relative; height: 14px !important; margin: 16px 0 14px !important; border-radius: 999px !important; overflow: hidden;
+  background: rgba(255,255,255,.07) !important; border: 1px solid rgba(255,255,255,.09) !important; }
+.ll-prog-bar > span, body.llp-page .job.pl-job .bar > span { position: relative; display: block; height: 100%; border-radius: inherit; background: var(--ll-grad) !important;
+  box-shadow: 0 0 18px rgba(255, 61, 154, .6); transition: width .7s cubic-bezier(.2,.8,.2,1); overflow: hidden; }
+.ll-prog-bar > span::after, body.llp-page .job.pl-job .bar > span::after { content: ""; position: absolute; inset: 0;
+  background: repeating-linear-gradient(115deg, rgba(255,255,255,.0) 0 14px, rgba(255,255,255,.22) 14px 28px); background-size: 200% 100%; animation: ll-stripe 1.1s linear infinite; }
+@keyframes ll-stripe { from { background-position: 0 0; } to { background-position: -56px 0; } }
+.ll-prog-bar.is-wait > span { animation: ll-sweep 1.5s ease-in-out infinite alternate; }
+@keyframes ll-sweep { from { margin-left: 0; } to { margin-left: 65%; } }
+.ll-prog-steps { position: relative; display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
+.ll-prog-steps li { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px 6px 6px; border-radius: 999px; font-size: 13px; color: #8f86a8;
+  background: rgba(255,255,255,.035); border: 1px solid rgba(255,255,255,.07); }
+.ll-prog-steps li i { width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; font: 700 11px/1 system-ui; font-style: normal;
+  background: rgba(255,255,255,.07); color: #a59fb8; }
+.ll-prog-steps li.is-done { color: #c8f5df; border-color: rgba(61,220,151,.3); }
+.ll-prog-steps li.is-done i { background: rgba(61,220,151,.2); color: var(--ll-ok); }
+.ll-prog-steps li.is-now { color: #fff; border-color: rgba(255,61,154,.55); background: rgba(255,61,154,.12); }
+.ll-prog-steps li.is-now i { background: var(--ll-grad); color: #fff; animation: ll-pulse 1.2s ease-in-out infinite; }
+@keyframes ll-pulse { 50% { box-shadow: 0 0 0 6px rgba(255,61,154,.18); } }
+.ll-prog-foot { position: relative; margin: 12px 0 0; font-size: 12.5px; color: #9b92b5; }
+
+/* the PS5's own job box, in the same card: its head, % line and steps */
+body.llp-page .job.pl-job .pl-head { position: relative; }
+body.llp-page .job.pl-job .pl-head .stage { font-size: 18px; font-weight: 700; color: #fff; }
+body.llp-page .job.pl-job .ll-pbar-h { position: relative; margin: 10px 0 0; }
+body.llp-page .job.pl-job .ll-pbar-h b { font: 800 30px/1 var(--sg-font-display, system-ui); text-shadow: 0 0 18px rgba(255, 61, 154, .55); }
+body.llp-page .job.pl-job .stages.pl-pipe { position: relative; display: flex; flex-wrap: wrap; gap: 8px; }
+body.llp-page .job.pl-job .stages.pl-pipe li { border-radius: 999px; padding: 6px 12px 6px 8px; background: rgba(255,255,255,.035); border: 1px solid rgba(255,255,255,.07); font-size: 13px; }
+body.llp-page .job.pl-job .stages.pl-pipe li.done { border-color: rgba(61,220,151,.3); color: #c8f5df; }
+body.llp-page .job.pl-job .stages.pl-pipe li[aria-current="step"] { border-color: rgba(255,61,154,.55); background: rgba(255,61,154,.12); color: #fff; }
+body.llp-page .job.pl-job .detail { position: relative; color: #c9bfe0; }
+
+/* "Reading the file…" / "Opening the save…" / "Starting the decryption…": a loading card with a sweeping bar */
+body.llp-page p.loading, body.llp-page .sgxb-status:has(.icon[class*="spin"]), body.llp-page .sgxb-status:has(use[href="#i-spinner"]) {
+  position: relative; display: block; margin: 12px 0; padding: 16px 18px 30px 58px !important; border-radius: 16px;
+  background: linear-gradient(180deg, rgba(36, 26, 58, .82), rgba(20, 15, 32, .82)); border: 1px solid rgba(255, 61, 154, .35);
+  box-shadow: 0 14px 40px rgba(0,0,0,.45), 0 0 30px rgba(255, 61, 154, .1); color: #fff; font-weight: 700; font-size: 16px; overflow: hidden; }
+body.llp-page p.loading::before { content: ""; position: absolute; left: 18px; top: 14px; width: 24px; height: 24px; border-radius: 50%;
+  border: 3px solid rgba(255,255,255,.12); border-top-color: var(--ll-pink); border-right-color: var(--ll-violet); animation: ll-spin .9s linear infinite; }
+body.llp-page p.loading::after, body.llp-page .sgxb-status:has(use[href="#i-spinner"])::after { content: ""; position: absolute; left: 18px; right: 18px; bottom: 12px; height: 6px; border-radius: 999px;
+  background: linear-gradient(90deg, transparent, #ff3d9a, #b45cff, #38d6f0, transparent) 0 0 / 40% 100% no-repeat, rgba(255,255,255,.07);
+  animation: ll-read 1.3s ease-in-out infinite; }
+@keyframes ll-read { from { background-position: -40% 0, 0 0; } to { background-position: 140% 0, 0 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .ll-prog-ring, .ll-prog-steps li.is-now i, .ll-prog::before, body.llp-page .job.pl-job::before, body.llp-page p.loading::before,
+  body.llp-page p.loading::after, .ll-prog-bar > span::after, body.llp-page .job.pl-job .bar > span::after, .ll-prog-bar.is-wait > span { animation: none !important; }
+}

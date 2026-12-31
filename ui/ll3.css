@@ -1,0 +1,420 @@
+/* LeonidaLabsSE (Alpha 0.5.0): the Edit page in three parts. X: the menu, left. Y: the page, middle. Z: the 3D view,
+   right. Save Garage's own pages go in Y unchanged; its section chips are hidden here because X does their job. */
+body:has(.ll3) main { width: min(100% - 24px, 2200px); padding-top: 12px; padding-bottom: 12px; }
+.ll3 { display: grid; grid-template-columns: 248px minmax(0, 1fr) minmax(320px, 400px); gap: 0; height: calc(100vh - 210px); min-height: 560px;
+  border: 1px solid var(--sg-line, #2e2563); border-radius: 16px; overflow: hidden; background: var(--sg-bg, #0d0a20); }
+.ll3-x { overflow-y: auto; padding: 10px 8px 16px; border-right: 1px solid var(--sg-line, #2e2563); background: color-mix(in srgb, var(--sg-bg, #0d0a20) 82%, #3b2f7a 18%); }
+.ll3-g { display: flex; flex-direction: column; gap: 1px; margin-bottom: 4px; }
+.ll3-gh { display: flex; align-items: center; gap: 6px; padding: 8px 10px 5px; border: 0; background: none; cursor: pointer; text-align: left;
+  font: inherit; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #b3acec; }
+.ll3-gh span:nth-child(2) { flex: 1; }
+.ll3-gh b { font-weight: 600; letter-spacing: 0; }
+.ll3-gh:hover { color: var(--sg-ink, #fff); }
+.ll3-mi { display: block; width: 100%; text-align: left; padding: 8px 10px 8px 26px; border: 0; border-radius: 8px; background: none; cursor: pointer;
+  font: inherit; font-size: 14px; font-weight: 500; color: #d6d1f5; }
+.ll3-mi:hover { background: color-mix(in srgb, var(--sg-accent, #e86ce0) 14%, transparent); color: var(--sg-ink, #fff); }
+.ll3-mi.is-on { background: color-mix(in srgb, var(--sg-accent, #e86ce0) 24%, transparent); color: #ffffff; box-shadow: inset 3px 0 0 var(--sg-accent, #e86ce0); }
+.ll3-y { overflow-y: auto; padding: 16px 22px 28px; min-width: 0; }
+.ll3-yh { display: flex; flex-direction: column; gap: 2px; margin-bottom: 10px; }
+.ll3-yg { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--sg-muted, #a59ee0); }
+.ll3-yt { margin: 0; font-size: 26px; }
+.ll3-y .edit-nav .sections, .ll3-y .edit-nav .en-back { display: none; }
+.ll3-y .edit-nav { position: static; margin: 0 0 8px; padding: 0; background: none; border: 0; box-shadow: none; }
+.ll3-y .hub, .ll3-y .ga-tabs.wd-tabs, .ll3-y .wd3-tabs { }
+.ll3-z { display: flex; flex-direction: column; gap: 10px; padding: 14px; border-left: 1px solid var(--sg-line, #2e2563); min-width: 0;
+  background: color-mix(in srgb, var(--sg-bg, #0d0a20) 82%, #3b2f7a 18%); }
+.ll3-zh { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.ll3-who { display: inline-flex; border: 1px solid var(--sg-line, #3b2f7a); border-radius: 999px; overflow: hidden; }
+.ll3-who button { border: 0; padding: 6px 14px; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; background: none; color: var(--sg-ink-2, #cfc9f2); }
+.ll3-who button[aria-pressed="true"] { background: var(--sg-accent, #e86ce0); color: #1a0b22; }
+.ll3-zs { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.ll3-zs > section { flex: 1; min-height: 0; display: flex; flex-direction: column; margin: 0; }
+.ll3-zs .opv-3d-slot { flex: 1; min-height: 360px; }
+.ll3-zwait { flex: 1; display: flex; align-items: center; justify-content: center; gap: 10px; color: var(--sg-muted, #a59ee0); border: 1px dashed var(--sg-line, #3b2f7a); border-radius: 14px; }
+@media (max-width: 1100px) {
+  .ll3 { grid-template-columns: 220px minmax(0, 1fr); height: auto; }
+  .ll3-z { grid-column: 1 / -1; border-left: 0; border-top: 1px solid var(--sg-line, #2e2563); min-height: 520px; }
+  .ll3-x, .ll3-y { max-height: none; }
+}
+@media (max-width: 700px) { .ll3 { grid-template-columns: 1fr; } .ll3-x { border-right: 0; border-bottom: 1px solid var(--sg-line, #2e2563); } }
+.ll3-savecard { display: flex; gap: 8px; align-items: flex-start; padding: 10px; margin: 0 2px 6px; border: 1px solid var(--sg-line, #3b2f7a); border-radius: 12px; }
+.ll3-savecard .dot { width: 8px; height: 8px; margin-top: 6px; border-radius: 50%; background: #4ade80; flex: none; }
+.ll3-sv { display: flex; flex-direction: column; gap: 1px; min-width: 0; font-size: 13px; color: #d6d1f5; }
+.ll3-sv b { color: #fff; }
+.ll3-plat { font-size: 11px; color: #b3acec; }
+.ll3-change { margin: 0 2px 8px; font-size: 13px; }
+.ll3-change summary { cursor: pointer; color: #7fe3f5; padding: 2px 8px; }
+.ll3-saves { display: flex; flex-direction: column; gap: 4px; margin-top: 6px; }
+.ll3-save { display: flex; flex-direction: column; text-align: left; gap: 1px; padding: 7px 9px; border-radius: 9px; border: 1px solid var(--sg-line, #3b2f7a); background: none; color: #d6d1f5; font: inherit; font-size: 12px; cursor: pointer; }
+.ll3-save.is-on { border-color: var(--sg-accent, #e86ce0); }
+.ll3-mi { display: flex; align-items: center; gap: 6px; }
+.ll3-mi span { flex: 1; }
+.ll3-sg { font-style: normal; font-size: 9px; font-weight: 700; color: #8f87c9; border: 1px solid #4b3f99; border-radius: 4px; padding: 0 4px; }
+/* our Clothes & looks pages inside the shell: their own left menu is the shell's job now */
+.ll3-y .vcx-x { display: none; }
+.ll3-y .vcx-xyz, .ll3-y .vcx-oe3 { grid-template-columns: minmax(0, 1fr) !important; }
+.ll3-z .vcx-oe3-3dh h3 { display: none; }
+/* NPC swap (0.5.0): Bring from the NPC, chips, and six characters to a row with Add and Look */
+.ll-bring { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 12px 0; }
+.ll-bring > b { font-size: 14px; margin-right: 4px; }
+.ll-bring-b { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 999px; border: 1px solid #3b2f7a; background: none; color: #d6d1f5; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+.ll-bring-b.is-on { border-color: var(--sg-accent, #e86ce0); background: color-mix(in srgb, var(--sg-accent, #e86ce0) 20%, transparent); color: #ffe3fb; }
+.ll-bring-b .icon { width: 14px; height: 14px; }
+.ll-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 10px; }
+.ll-chip { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; border: 1px solid #3b2f7a; background: none; color: #d6d1f5; font: inherit; font-size: 12px; font-weight: 600; cursor: pointer; }
+.ll-chip b { font-weight: 600; color: #a59ee0; }
+.ll-chip.is-on { border-color: #7fe3f5; background: #103a46; color: #bff3fb; }
+.ll-search { margin-bottom: 12px; }
+.ll-tiles { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; }
+@media (max-width: 1500px) { .ll-tiles { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+@media (max-width: 1250px) { .ll-tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.ll-tile { display: flex; flex-direction: column; align-items: center; gap: 5px; min-width: 0; padding: 10px 7px; border-radius: 12px; border: 2px solid #2e2563; background: color-mix(in srgb, var(--sg-bg, #0d0a20) 70%, #3b2f7a 30%); }
+.ll-tile.is-added { border-color: #4ade80; }
+.ll-tile .vc-pic.ll-face { width: 60px; height: 60px; border-radius: 50%; overflow: hidden; flex: none; }
+.ll-tile .vc-pic.ll-face img { width: 100%; height: 100%; object-fit: cover; }
+.ll-add { width: 100%; padding: 6px 0; border: 0; border-radius: 8px; font: inherit; font-size: 12px; font-weight: 700; color: #0d0a20; background: #7fe3f5; cursor: pointer; display: inline-flex; justify-content: center; align-items: center; gap: 4px; }
+.ll-add.is-added { background: #86efac; }
+.ll-add:disabled { opacity: .5; cursor: not-allowed; }
+.ll-add .icon { width: 12px; height: 12px; }
+.ll-tn { font-size: 13px; max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ll-tt { font-size: 10px; color: #a59ee0; }
+.ll-look { width: 100%; font: inherit; font-size: 11px; padding: 5px 3px; border-radius: 7px; border: 1px solid #3b2f7a; background: #0f0b26; color: #ece9ff; }
+/* inside the shell the middle column scrolls on its own: our pages' sticky bars stick to its top */
+.ll3-y { --vcx-head: -4px; }
+.ll3-z .vcx-z, .ll3-z > * { position: static; }
+.ll3-z { overflow-y: auto; }
+
+/* 0.5.1: the menu in the logo's colours: group titles pink-purple (#ff28ff, "SE"), the pages inside them blue (#34e9ff, "LeonidaLabs") */
+.ll3-gh, .ll3-gh b { color: #ff28ff; }
+.ll3-gh:hover { color: #ff7dff; }
+.ll3-mi { color: #34e9ff; }
+.ll3-mi:hover { color: #8ff4ff; }
+.ll3-mi.is-on { color: #34e9ff; font-weight: 700; }
+
+/* 0.5.2: Wearing now in groups */
+.ll-wsec { margin: 8px 0; border: 1px solid rgba(255,255,255,.09); border-radius: 14px; background: rgba(255,255,255,.025); max-width: 760px; }
+.ll-wsec > summary { display: flex; align-items: center; gap: 10px; padding: 12px 14px; cursor: pointer; list-style: none; font-weight: 700; color: #ff28ff; text-transform: uppercase; letter-spacing: .06em; font-size: 13px; }
+.ll-wsec > summary::-webkit-details-marker { display: none; }
+.ll-wsec > summary span { flex: 1; }
+.ll-wsec > summary b { color: #34e9ff; font-weight: 700; }
+.ll-wsec[open] > summary { border-bottom: 1px solid rgba(255,255,255,.08); }
+.ll-wsec > .ll-wns, .ll-wsec > .note { margin: 10px 12px; }
+.ll-wsec > .ll-wcopy { margin: 0 12px 12px; }
+.ll-wn-h { font-family: ui-monospace, Consolas, monospace; font-size: 12px; color: #34e9ff; user-select: all; }
+.ll-wn-k { font-size: 12px; color: var(--sg-smoke, #a9a3c9); }
+/* 0.5.5: drawing data note on each Wearing now piece */
+.ll-dd { display: inline-flex; align-items: center; gap: 4px; font-size: 11px; font-weight: 700; margin-top: 2px; }
+.ll-dd .icon { width: 12px; height: 12px; }
+.ll-dd.is-ok { color: #6be49c; } .ll-dd.is-bad { color: #ff6b6b; } .ll-dd.is-info { color: #34e9ff; }
+/* 0.5.10: slot cap */
+.ll-capwarn { display: flex; gap: 8px; align-items: flex-start; margin-top: 8px; font-size: 13px; }
+.ll-capwarn .icon { flex: none; margin-top: 2px; }
+.ll-wn-lock { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; color: var(--sg-smoke, #a9a3c9); }
+.ll-wn-cap { margin: 6px 0 10px; max-width: 760px; }
+/* 0.5.11: an NPC outfit's own picture over its pieces' pictures */
+.ll-look-pic { position: relative; }
+.ll-look-pic .ll-look-full { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #1a1430; z-index: 1; border-radius: inherit; }
+/* 0.5.13: the picked look's picture in its NPC swap tile */
+.ll-tile .ll-tile-look { width: 100%; height: 150px; object-fit: contain; background: #1a1430; border-radius: 12px; }
+.ll-tile .ll-face-sel { margin-top: 4px; }
+
+.ll-tile .ll-nd-note { display: flex; gap: 4px; margin-top: 4px; font-size: 11px; line-height: 1.3; color: #ffb3b3; text-align: left; }
+.ll-tile .ll-nd-note .icon { flex: none; width: 13px; height: 13px; margin-top: 1px; }
+.ll-wn-bothrow { display: flex; gap: 10px; flex-wrap: wrap; margin: 6px 0; }
+.ll-wn-both { padding: 4px 10px; border-radius: 999px; background: #1a1430; border: 1px solid #3a2f5a; font-size: 13px; }
+.ll-wn-both.is-on { border-color: #ff28ff; }
+.ll-wn-both em { color: #ff8a8a; font-style: normal; }
+/* 0.5.23: Save over the 23 limit: a warning with Save anyway */
+.ll-ask .dialog-box{max-width:560px}
+.ll-ask-h{display:flex;gap:.5rem;align-items:center;font-size:1.15rem;margin:0 0 .6rem}
+.ll-ask-h .icon{color:#ffb74d}
+.ll-ask-list{margin:.4rem 0 .6rem 1.1rem;padding:0;line-height:1.5}
+/* 0.5.23: Wearing now's categories side by side in the space beside the 3D view */
+.ll-wcats{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:12px;align-items:start}
+.ll-wcats .ll-wsec{margin:0}
+.ll-wsub{font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;opacity:.75;margin:.7rem 0 .3rem;display:flex;gap:.4rem;align-items:center}
+.ll-wsub b{opacity:.7;font-weight:600}
+.ll-wn-h{white-space:normal;word-break:break-word}
+.vcx-y .ll-wcats .ll-wns{width:auto;max-width:none;margin:8px 10px;box-sizing:border-box}
+.vcx-y .ll-wcats .ll-wns > li.ll-wn{grid-template-columns:44px minmax(0,1fr) auto;gap:8px;padding:6px 8px}
+.ll-wcats .ll-wn-pic img,.ll-wcats .ll-wn-pic .w3e-limg{width:44px;height:44px}
+.ll-wcats .ll-wn-t{min-width:0}
+.ll-wcats .ll-wsub{margin:.6rem 12px .2rem}
+.ll-wcats .ll-wcopy{margin:0 10px 10px}
+
+/* 0.5.32 (owner): the newest save's tile dark blue, the Autosave's dark red, and the two blended when the newest save is
+   the Autosave. The picked tile keeps its outline. */
+.saves .save.is-newest { background: linear-gradient(160deg, #0d2350, #0a1a3d); border-color: #1e3f86; }
+.saves .save.is-autosave { background: linear-gradient(160deg, #4a0f16, #360a10); border-color: #7a1c26; }
+.saves .save.is-newest.is-autosave { background: linear-gradient(135deg, #0d2350 0%, #0f2047 30%, #3a0f1a 70%, #4a0f16 100%); border-color: #5a2a55; }
+.saves .save.is-newest:hover { background: linear-gradient(160deg, #123069, #0d2350); }
+.saves .save.is-autosave:hover { background: linear-gradient(160deg, #5c1420, #4a0f16); }
+.saves .save.is-newest.is-autosave:hover { background: linear-gradient(135deg, #123069 0%, #13295a 30%, #4a1422 70%, #5c1420 100%); }
+
+/* 0.5.33: Hide (3D view only) next to Remove */
+.ll-wn-btns { display: inline-flex; gap: .3rem; align-items: center; }
+.ll-wn-hidebtn.is-on { color: var(--sg-text-1, #fff); background: rgb(255 255 255 / .12); }
+.ll-wn.is-hidden .ll-wn-n, .ll-wn.is-hidden .ll-wn-pic { opacity: .45; }
+
+/* 0.5.35: when each save was made, on the save card and the list of saves */
+.ll3-when { display: block; font-size: .78em; color: var(--sg-text-3, #9a96ad); }
+
+/* 0.5.37: the selected look's hashes under the 3D view */
+.ll-lh { margin-top: .6rem; padding: .6rem .7rem; border: 1px solid rgb(255 255 255 / .1); border-radius: 12px; background: rgb(255 255 255 / .03); font-size: .82rem; }
+.ll-lh-h { display: flex; align-items: center; justify-content: space-between; gap: .5rem; }
+.ll-lh h4 { margin: 0; font-size: .9rem; }
+.ll-lh-g { margin-top: .4rem; }
+.ll-lh-g summary { cursor: pointer; display: flex; align-items: center; gap: .4rem; }
+.ll-lh-g summary .btn { margin-left: auto; }
+.ll-lh-g ul { list-style: none; margin: .3rem 0 0; padding: 0; display: grid; gap: .15rem; }
+.ll-lh-g li { display: grid; grid-template-columns: 1fr auto; gap: .1rem .5rem; align-items: baseline; }
+.ll-lh-g li em { grid-column: 1 / -1; font-size: .72rem; color: var(--sg-text-3, #999); }
+.ll-lh-g code { font-size: .74rem; color: #7fd8ff; }
+/* LeonidaLabsSE 0.5.38: NPC swap's Faces menu */
+.ll-faces { display: grid; gap: 14px; }
+.ll-faces .vcp-ini, .ll-face .vcp-ini { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--vc-panel-2, #2a2440); color: var(--vc-cyan-soft, #9ee); font-weight: 700; flex: none; }
+.ll-face-npcs .vc-char { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.ll-face-cards h3 { margin: 4px 0 8px; }
+.ll-face-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.ll-face { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 8px 10px; border-radius: 10px; background: var(--vc-panel, rgba(255,255,255,.04)); }
+.ll-face.is-on { outline: 2px solid var(--vc-cyan-soft, #9ee); }
+.ll-face-n { font-weight: 700; min-width: 4.5em; }
+.ll-face code { font-size: 12px; }
+.ll-face-more { flex-basis: 100%; }
+.ll-face-g { margin: 6px 0 2px; font-weight: 700; font-size: 13px; }
+.ll-lh-acts { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0; }
+/* 0.5.43: Skin tones page, and the skin tone in Wearing now */
+.ll-tone-g { margin: 18px 0 6px; }
+.ll-tone-g h3 { margin: 0; font-size: 15px; }
+.ll-tone-g > .note { margin: 2px 0 8px; }
+.ll-tones { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; }
+.ll-tone { display: flex; flex-direction: column; gap: 8px; padding: 8px; border-radius: 12px; border: 1px solid #2c2438; background: #140f1c; min-width: 0; }
+.ll-tone.is-on { border-color: #39ff88; }
+.ll-tone > i { display: block; height: 64px; border-radius: 8px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.12); }
+.ll-tone-t { display: flex; flex-direction: column; gap: 2px; min-width: 0; overflow-wrap: anywhere; font-size: 12.5px; }
+.ll-tone-t code { font-size: 11.5px; color: #6fe3f5; }
+.ll-tone-t .note { font-size: 11.5px; margin: 0; }
+.ll-tone-b { display: flex; align-items: center; gap: 6px; margin-top: auto; }
+.ll-tone-b .btn { flex: 1; justify-content: center; }
+.ll-tone-b .vcp-ok { flex: 1; }
+.ll-tone-b .vcx-heart { position: static !important; transform: none !important; flex: none; }
+.ll-tone-sw { display: block; width: 100%; height: 100%; min-width: 40px; min-height: 40px; border-radius: 8px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.18); }
+.ll-tone-warn { display: flex; gap: 6px; align-items: flex-start; margin-top: 6px; font-size: 12px; line-height: 1.4; color: #ffd27a; }
+.ll-tone-warn svg { flex: none; width: 15px; height: 15px; margin-top: 1px; }
+.ll-wn-t .ll-tone-warn, .ll-wn-t .ll-tone-warn span { text-transform: none; font-weight: 500; letter-spacing: 0; font-family: inherit; }
+/* 0.5.43: Check my save's drawing data (Send step) */
+.ll-chk:empty { display: none; }
+.ll-chk { margin: 16px 0; padding: 14px 16px; border-radius: 14px; border: 1px solid #2c2438; background: #140f1c; }
+.ll-chk-h { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.ll-chk-h h3 { margin: 0; }
+.ll-chk .row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 10px 0; }
+.ll-chk-save { display: inline-flex; align-items: center; gap: 8px; }
+.ll-chk-sec { margin-top: 10px; border-top: 1px solid #2c2438; padding-top: 8px; }
+.ll-chk-sec summary { cursor: pointer; }
+.ll-chk-tw { overflow-x: auto; margin-top: 6px; }
+.ll-chk table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.ll-chk th { text-align: left; font-weight: 600; font-size: 12px; opacity: .75; padding: 4px 10px 4px 0; white-space: nowrap; }
+.ll-chk td { padding: 6px 10px 6px 0; border-top: 1px solid rgba(255,255,255,.06); vertical-align: top; overflow-wrap: anywhere; }
+.ll-chk td .note { margin: 0; font-size: 11.5px; }
+.ll-chk tr.is-copy td { background: rgba(255, 60, 80, .14); color: #ffb3bb; }
+.ll-chk-red { color: #ff5a6a; white-space: nowrap; }
+.ll-chk .callout.ok { border-color: rgba(57,255,136,.45); background: rgba(57,255,136,.07); }
+.ll-chk .callout.ok::before { content: '\2713'; color: #39ff88; background: none; -webkit-mask: none; mask: none; }
+
+/* 0.5.44: the first launch's loading bar */
+.ll-load { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 90; width: min(520px, calc(100vw - 32px)); padding: 14px 16px; border-radius: 14px;
+  border: 1px solid #4a3a63; background: #17111f; box-shadow: 0 14px 40px rgba(0,0,0,.55); }
+.ll-load-h { display: flex; align-items: center; gap: 10px; }
+.ll-load-h b { flex: 1; font-size: 15px; }
+.ll-load-h span { font-variant-numeric: tabular-nums; color: #6fe3f5; font-weight: 700; }
+.ll-load-x { display: inline-flex; padding: 4px; border: 0; background: none; color: inherit; opacity: .7; cursor: pointer; }
+.ll-load-x svg { width: 16px; height: 16px; }
+.ll-load-bar { height: 8px; margin: 10px 0 8px; border-radius: 99px; background: rgba(255,255,255,.1); overflow: hidden; }
+.ll-load-bar i { display: block; height: 100%; border-radius: 99px; background: linear-gradient(90deg, #ff4fa3, #6fe3f5); transition: width .2s; }
+.ll-load p { margin: 0; font-size: 13px; opacity: .85; }
+
+
+/* 0.5.46-test: red notice at the very top when the picture pack is missing */
+.ll-packnote { position: sticky; top: 0; z-index: 95; display: flex; align-items: center; justify-content: center; gap: 12px; padding: 8px 14px; background: #2a0d12; border-bottom: 1px solid #ff4d5e; color: #ff6b78; font-weight: 600; font-size: 14px; text-align: center; }
+.ll-packnote button { background: none; border: 0; color: inherit; cursor: pointer; padding: 2px; display: inline-flex; }
+
+/* 0.5.46-test3: the loading bar in the top bar, between the steps and the status pills */
+.ll-load.is-top { position: absolute; bottom: auto !important; transform: none; z-index: 5; padding: 6px 12px; border-radius: 10px; }
+.ll-load.is-top .ll-load-h b { font-size: 12.5px; }
+.ll-load.is-top .ll-load-h span { font-size: 12.5px; }
+.ll-load.is-top .ll-load-x { padding: 2px; }
+.ll-load.is-top .ll-load-x svg { width: 13px; height: 13px; }
+.ll-load.is-top .ll-load-bar { height: 5px; margin: 5px 0 4px; }
+.ll-load.is-top p { font-size: 11.5px; }
+.ll-load.is-found .ll-load-h span { color: #59e08a; }
+.ll-load.is-found .ll-load-bar i { background: #59e08a; }
+
+/* LeonidaLabsSE UI TEST 1: the icon rail (your menus), its sub-menu column, and the SG box for Save Garage's pages */
+.ll3.llr-on { grid-template-columns: 96px 228px minmax(0, 1fr) minmax(320px, 400px); }
+.llr { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 10px 6px; overflow-y: auto; background: #050507; border-right: 1px solid var(--sg-line, #24242e); }
+.llr-logo { height: 40px !important; width: auto; margin: 2px 0 10px; }
+.llr-b { width: 82px; min-height: 58px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; padding: 6px 2px; border: 0; border-radius: 12px; background: none; color: #c4c1d8; font: inherit; font-size: 11px; font-weight: 600; line-height: 1.15; text-align: center; cursor: pointer; }
+.llr-b .icon { width: 22px; height: 22px; }
+.llr-b:hover { background: color-mix(in srgb, var(--sg-accent, #fa2889) 12%, transparent); color: #fff; }
+.llr-b.is-on { background: color-mix(in srgb, var(--sg-accent, #fa2889) 20%, #0a0a0e); color: #ff93bc; box-shadow: inset 3px 0 0 var(--sg-accent, #fa2889); }
+.llr-fill { flex: 1; min-height: 10px; }
+.llr-sg { width: 82px; min-height: 64px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; border: 1px dashed #615e81; border-radius: 12px; background: #131319; color: #a29fbb; font: inherit; font-size: 10px; cursor: pointer; }
+.llr-sg b { font-size: 20px; font-weight: 900; color: #c4c1d8; font-family: "Archivo SG", sans-serif; }
+.llr-sg:hover, .llr-sg.is-on { border-style: solid; border-color: #c4c1d8; color: #fff; }
+.llr-sub { display: flex; flex-direction: column; gap: 2px; padding: 12px 10px 14px; overflow-y: auto; background: #0d0d12; border-right: 1px solid var(--sg-line, #24242e); min-width: 0; }
+.llr-sub .ll3-savecard { margin-bottom: 10px; }
+.llr-h { margin: 2px 0 8px 8px; font-size: 24px; font-family: "Archivo SG", sans-serif; font-stretch: 75%; font-weight: 900; }
+.llr-mi { display: block; width: 100%; text-align: left; padding: 9px 10px; border: 0; border-radius: 8px; background: none; color: #c4c1d8; font: inherit; font-size: 14px; cursor: pointer; }
+.llr-mi:hover { background: color-mix(in srgb, var(--sg-accent, #fa2889) 12%, transparent); color: #fff; }
+.llr-mi.is-on { background: #24242e; color: #fff; font-weight: 600; box-shadow: inset 3px 0 0 var(--sg-accent, #fa2889); }
+.llr-pair.is-on { background: #16161d; border-radius: 9px; padding-bottom: 6px; }
+.llr-sws { display: flex; gap: 3px; margin: 4px 8px 0; padding: 3px; border: 1px solid #3a3a46; border-radius: 9px; background: #0a0a0e; }
+.llr-sw { flex: 1; padding: 6px 4px; border: 0; border-radius: 7px; background: none; color: #c4c1d8; font: inherit; font-size: 12px; cursor: pointer; }
+.llr-sw.is-on { background: #24242e; color: #fff; font-weight: 600; }
+.llr-cats { display: flex; flex-direction: column; gap: 1px; margin-top: 8px; }
+.llr-cats:empty { display: none; }
+.llr-cats h4, .llr-g h4 { margin: 10px 8px 4px; font-size: 11px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: #ff93bc; }
+.llr-cat { display: flex; justify-content: space-between; gap: 6px; width: 100%; text-align: left; padding: 7px 10px; border: 0; border-radius: 8px; background: none; color: #c4c1d8; font: inherit; font-size: 13px; cursor: pointer; }
+.llr-cat b { font-weight: 400; color: #a29fbb; }
+.llr-cat:hover { background: color-mix(in srgb, var(--sg-accent, #fa2889) 12%, transparent); color: #fff; }
+.llr-cat.is-on { background: #24242e; color: #fff; font-weight: 600; box-shadow: inset 3px 0 0 var(--sg-accent, #fa2889); }
+.llr-cred { margin: auto 0 0; padding: 14px 8px 0; font-size: 10px; line-height: 1.5; color: #a29fbb; }
+.llr-sgh { display: flex; align-items: center; gap: 10px; margin: 0 4px 10px; }
+.llr-sgh b { font-family: "Archivo SG", sans-serif; font-weight: 900; font-size: 16px; border: 2px solid #c4c1d8; border-radius: 8px; padding: 2px 8px; }
+.llr-sgh span { display: flex; flex-direction: column; font-weight: 700; }
+.llr-sgh small { font-weight: 400; font-size: 11px; color: #a29fbb; }
+.llr-back { margin: 0 4px 6px; }
+.llr-sgsub .llr-mi { font-size: 13px; padding: 7px 10px; }
+@media (max-width: 1100px) { .ll3.llr-on { grid-template-columns: 82px 200px minmax(0, 1fr); } .ll3.llr-on .ll3-z { grid-column: 1 / -1; } .llr-b { width: 70px; } .llr-sg { width: 70px; } }
+@media (prefers-reduced-motion: reduce) { .llr-logo { animation: none; } }
+
+/* UI TEST 1: the drafts' layout. The old top bar stays in the page but hidden (the new one clicks its buttons), and the
+   Edit page fills the window: rail on the left the whole height, the new top bar, then sub-menu, page and 3D */
+body:has(.ll3.llr-on) #mast { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); opacity: 0; pointer-events: none; }
+body:has(.ll3.llr-on) .skip { display: none; }
+body:has(.ll3.llr-on) #main { width: 100% !important; max-width: none !important; padding: 0 !important; margin: 0 !important; }
+body:has(.ll3.llr-on) .ll3.llr-on { height: calc(100vh - var(--llr-top, 0px) - var(--llr-bot, 0px)); min-height: 600px; border: 0; border-radius: 0;
+  grid-template-columns: 104px 226px minmax(0, 1fr) minmax(320px, 380px); grid-template-rows: auto minmax(0, 1fr); grid-template-areas: "rail top top top" "rail sub y z"; }
+body:has(#ll-packnote:not([hidden])) { --llr-top: 39px; }
+body:has(#pending:not([hidden])) { --llr-bot: 62px; }
+.ll3.llr-on > .llr { grid-area: rail; } .ll3.llr-on > .llt { grid-area: top; } .ll3.llr-on > .llr-sub { grid-area: sub; } .ll3.llr-on > .ll3-y { grid-area: y; } .ll3.llr-on > .ll3-z { grid-area: z; }
+.llt { display: flex; align-items: center; gap: 12px; height: 70px; padding: 0 16px; background: #07070a; border-bottom: 1px solid #24242e; min-width: 0; }
+.llt-brand { display: flex; flex-direction: column; gap: 3px; flex: none; }
+.llt-brand .ll-word img { height: 26px !important; }
+.llt-ver { font-size: 10px; color: #a29fbb; white-space: nowrap; }
+.llt-ver .link { font-size: 10px; }
+.llt-steps, .llt-more { position: relative; flex: none; }
+.llt-steps > summary { list-style: none; display: flex; align-items: center; gap: 8px; height: 40px; padding: 0 12px; border: 1px solid #3a3a46; border-radius: 10px; background: #131319; color: #c4c1d8; font-size: 12px; cursor: pointer; white-space: nowrap; max-width: 260px; }
+.llt-steps > summary span:nth-child(2) { overflow: hidden; text-overflow: ellipsis; }
+.llt-steps > summary::-webkit-details-marker, .llt-more > summary::-webkit-details-marker { display: none; }
+.llt-steps .n, .llt-step .n { width: 20px; height: 20px; flex: none; border-radius: 50%; background: #fa2889; color: #29081a; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; font-size: 11px; }
+.llt-steps .icon { width: 14px; height: 14px; }
+.llt-pop { position: absolute; top: calc(100% + 6px); left: 0; z-index: 60; min-width: 220px; display: flex; flex-direction: column; gap: 2px; padding: 8px; border: 1px solid #3a3a46; border-radius: 12px; background: #131319; box-shadow: 0 18px 40px #000a; }
+.llt-pop-r { left: auto; right: 0; }
+.llt-step, .llt-mi { display: flex; align-items: center; gap: 10px; padding: 9px 10px; border: 0; border-radius: 8px; background: none; color: #c4c1d8; font: inherit; font-size: 13px; text-align: left; cursor: pointer; }
+.llt-step:not(.is-on) .n { background: #24242e; color: #c4c1d8; }
+.llt-step:hover:not(:disabled), .llt-mi:hover { background: #24242e; color: #fff; }
+.llt-step:disabled { opacity: .45; cursor: default; }
+.llt-mi .icon { width: 18px; height: 18px; }
+.llt-lang { display: flex; align-items: center; gap: 8px; padding: 6px 10px; color: #c4c1d8; font-size: 13px; }
+.llt-lang select { flex: 1; background: #0a0a0e; color: #f8f0e8; border: 1px solid #3a3a46; border-radius: 8px; padding: 6px; }
+.llt-cred { margin: 6px 10px 2px; font-size: 10px; color: #a29fbb; }
+.llt-fill { flex: 1; min-width: 6px; }
+.llt-whos { display: flex; padding: 4px; background: #131319; border: 1px solid #3a3a46; border-radius: 12px; flex: none; }
+.llt-who { height: 42px; padding: 0 16px; border: 0; border-radius: 9px; background: none; color: #46ded6; font: inherit; display: flex; flex-direction: column; justify-content: center; line-height: 1.1; cursor: pointer; }
+.llt-who b { font-size: 14px; } .llt-who small { font-size: 10px; color: #a29fbb; }
+.llt-who.is-lucia { color: #c797fd; }
+.llt-who.is-on.is-lucia { background: #c797fd; color: #1f1c3f; } .llt-who.is-on.is-jason { background: #46ded6; color: #04232a; }
+.llt-who.is-on small { color: inherit; opacity: .8; }
+.llt .llt-tog { flex: none; margin: 0; font-size: 12px; white-space: nowrap; }
+.llt .vcx-exp.llt-tog span:last-child { max-width: 90px; overflow: hidden; text-overflow: ellipsis; }
+.llt-ib { width: 40px; height: 40px; flex: none; border-radius: 10px; border: 1px solid #3a3a46; background: #131319; color: #c4c1d8; font: inherit; font-size: 17px; font-weight: 700; display: flex; align-items: center; justify-content: center; cursor: pointer; list-style: none; }
+.llt-save { height: 42px; padding: 0 16px; border: 0; border-radius: 10px; background: #3a3a46; color: #c4c1d8; font: inherit; font-weight: 800; font-size: 14px; display: flex; align-items: center; gap: 8px; cursor: pointer; flex: none; }
+.llt-save b { background: #0a0a0e; border-radius: 999px; padding: 2px 8px; font-size: 12px; }
+.llt-save.is-dirty { background: #fa2889; color: #29081a; } .llt-save.is-dirty b { background: #29081a; color: #ff93bc; }
+/* the page: the character cards and Changes on now live in the top bar */
+.ll3.llr-on .ll3-y > .vcx-slim { display: none; }
+.ll3.llr-on .ll3-y { padding: 16px 18px 24px; }
+.llr-moved, .ll3.llr-on .ll3-y .llr-moved, .ll3.llr-on .ll3-y button.llr-moved { display: none !important; }
+/* the 3D panel: Pose and Facial expression on top, the camera on the picture, Wearing now under it */
+.ll3.llr-on .ll3-z { padding: 10px 12px 12px; gap: 8px; overflow-y: auto; background: #0d0d12; }
+.ll3.llr-on .ll3-zh { display: none; }
+.ll3.llr-on .ll-zacts { order: 5; }
+.ll3.llr-on .vcx-oe3-3dh h3 { display: none; }
+.ll3.llr-on .w3e-view.opv-3d { display: grid; grid-template-columns: 1fr; position: relative; }
+.ll3.llr-on .ll-3d-pf { order: -2; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.ll3.llr-on .ll-3d-pf label.ga-sel:nth-child(2) > span { font-size: 0; } .ll3.llr-on .ll-3d-pf label.ga-sel:nth-child(2) > span::after { content: "Facial expression"; font-size: 12px; }
+.ll3.llr-on .w3e-cams { order: -1; display: flex; flex-wrap: wrap; gap: 5px; }
+.ll3.llr-on .w3e-cams button { min-height: 0 !important; height: 30px; padding: 0 9px !important; flex-direction: row !important; gap: 5px; font-size: 12px; border-radius: 8px; }
+.ll3.llr-on .w3e-cams button .icon { width: 14px; height: 14px; }
+.ll3.llr-on .ll-3d-tip { display: none; }
+/* Wearing now bar */
+.llw { display: flex; flex-direction: column; gap: 8px; padding: 12px; border: 1px solid #24242e; border-radius: 12px; background: #131319; }
+.llw-h { display: flex; justify-content: space-between; align-items: baseline; } .llw-h b { font-size: 15px; } .llw-h span { font-size: 12px; color: #c4c1d8; }
+.llw-bar { height: 7px; border-radius: 99px; background: #24242e; overflow: hidden; } .llw-bar span { display: block; height: 100%; background: #fbd26b; }
+.llw-chips { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; }
+.llw-chip { display: inline-flex; align-items: center; gap: 6px; height: 30px; padding: 0 4px 0 3px; border-radius: 8px; background: #1b1b23; font-size: 12px; max-width: 100%; }
+.llw-chip img { width: 24px; height: 24px; border-radius: 6px; object-fit: contain; background: #1d1530; flex: none; }
+.llw-chip span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 120px; }
+.llw-chip button { width: 20px; height: 20px; border: 0; border-radius: 6px; background: #24242e; color: #c4c1d8; cursor: pointer; flex: none; }
+.llw-save { border-color: #fa2889 !important; color: #ff93bc !important; justify-content: center; }
+/* the colour drop-down on a clothes tile, drawn as a drop-down */
+.ll3.llr-on .ll-col > summary { display: flex; align-items: center; gap: 6px; padding: 6px 8px; border: 1px solid #3a3a46; border-radius: 8px; background: #0a0a0e; font-size: 12px; cursor: pointer; }
+.ll3.llr-on .ll-col > summary::after { content: "▾"; margin-left: auto; color: #a29fbb; }
+.ll3.llr-on .ll-col > summary::before { content: "Colour"; font-size: 10px; color: #a29fbb; margin-right: 2px; }
+/* the bottom bar (the same Save, Discard and list of changes) across the page, under the rail's edge */
+body:has(.ll3.llr-on) #pending:not([hidden]) { left: 104px !important; right: 0 !important; inset-inline: 104px 0 !important; width: auto !important; max-width: none !important; border-radius: 0; padding: 10px 20px; }
+.ll3.llr-on .ll3-z, .ll3.llr-on .ll3-z * { min-width: 0; box-sizing: border-box; }
+.ll3.llr-on .ll3-z select { width: 100%; max-width: 100%; }
+.ll3.llr-on .ll3-zs, .ll3.llr-on .vcx-oe-3d, .ll3.llr-on .w3e-view { width: 100%; max-width: 100%; }
+/* Wearing now, as the draft: the groups in two columns, each piece one compact row with its picture or swatch */
+/* 0.67-1: only the groups' own box (.ll-wcats) is 2 columns: a bare :has() also caught the page around it once "Removed when you save" showed, and squeezed every group */
+.ll3.llr-on .ll3-y .ll-wcats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; align-items: start; }
+.ll3.llr-on .ll3-y details.ll-wsec[data-wsec="drop"] { margin-top: 10px !important; max-width: none; }
+.ll3.llr-on details.ll-wsec { margin: 0 !important; border-radius: 12px; }
+.ll3.llr-on .ll-wns { display: flex; flex-direction: column; gap: 4px; }
+.ll3.llr-on li.ll-wn { display: flex !important; align-items: center; gap: 10px; padding: 4px 8px 4px 4px !important; border-radius: 8px; background: #1b1b23; min-height: 0 !important; }
+.ll3.llr-on .ll-wn-pic { flex: none; width: 40px !important; height: 40px !important; }
+.ll3.llr-on .ll-wn-pic > *, .ll3.llr-on .ll-wn-pic img { width: 40px !important; height: 40px !important; border-radius: 8px; object-fit: contain; }
+.ll3.llr-on .ll-wn-t { flex: 1; display: grid !important; grid-template-columns: minmax(0, 1fr) auto; column-gap: 8px; row-gap: 1px; align-items: center; }
+.ll3.llr-on .ll-wn-n { grid-column: 1; font-size: 13px; font-weight: 600; line-height: 1.25; }
+.ll3.llr-on .ll-wn-k, .ll3.llr-on .ll-dd, .ll3.llr-on .ll-tone-warn { grid-column: 1; font-size: 10.5px !important; line-height: 1.3; letter-spacing: 0 !important; text-transform: none !important; color: #a29fbb; }
+.ll3.llr-on .ll-dd .icon, .ll3.llr-on .ll-tone-warn .icon { width: 11px; height: 11px; }
+.ll3.llr-on .ll-wn-f { display: contents !important; }
+.ll3.llr-on .ll-wn-ids { grid-column: 1; font-size: 10px; display: flex; gap: 6px; }
+.ll3.llr-on .ll-wn-ids code { font-size: 10px; }
+.ll3.llr-on .ll-wn-btns { grid-column: 2; grid-row: 1 / span 5; display: flex; gap: 4px; align-items: center; flex-wrap: nowrap; }
+.ll3.llr-on .ll-wn-btns .btn { min-height: 0; height: 28px; padding: 0 10px; font-size: 12px; border: 1px solid #3a3a46; border-radius: 7px; }
+.ll3.llr-on .ll-wn-lock { font-size: 10px; }
+@media (max-width: 1500px) { .ll3.llr-on .ll3-y .ll-wcats { grid-template-columns: 1fr; } }
+/* the 3D panel's parts in the drafts' order: Pose and expression, camera, the model, Wearing now, then the rest */
+.ll3.llr-on .w3e-view.opv-3d > * { order: 5; }
+.ll3.llr-on .w3e-view.opv-3d > .ll-3d-pf { order: 1; } .ll3.llr-on .w3e-view.opv-3d > .w3e-cams { order: 2; } .ll3.llr-on .w3e-view.opv-3d > .opv-3d-slot { order: 3; }
+.ll3.llr-on .w3e-view.opv-3d > .llw { order: 4; margin-top: 6px; }
+.ll3.llr-on .w3e-cams { gap: 4px !important; }
+.ll3.llr-on .w3e-cams button { flex: 1 1 auto; padding: 0 6px !important; font-size: 11px !important; }
+.ll3.llr-on .w3e-cams button .icon { display: none; }
+.ll3.llr-on .w3e-cams button.is-turn { flex: 0 0 30px; }
+.ll3.llr-on .ll3-z .ll-3d-clothes, .ll3.llr-on .ll3-z .vcx-popb, .ll3.llr-on .ll3-z .w3e-viewset > summary { min-height: 0; height: 32px; font-size: 12px; }
+.ll3.llr-on .ll3-z .opv-3d-msg { font-size: 11px; color: #a29fbb; margin: 0; }
+.llw-noimg { width: 24px; height: 24px; border-radius: 6px; background: #1d1530; flex: none; }
+/* NPC swap: its Lucia/Jason pills and Changes on are in the top bar now */
+.ll3.llr-on .ll3-y .vcx-who, .ll3.llr-on .ll3-y > * > .vcx-exp, .ll3.llr-on .ll3-y > .vcx-exp { display: none; }
+/* NPC swap cards as the draft: what she has on now (or just added) first, picture, name, Look and Face, then the button */
+.ll3.llr-on .ll-tiles > .is-now, .ll3.llr-on .ll-tiles > .is-added { order: -1; }
+.ll3.llr-on .ll-tiles > .is-now { border-color: #fbd26b !important; }
+.ll3.llr-on .ll-tile { display: flex !important; flex-direction: column; gap: 6px; }
+.ll3.llr-on .ll-tile > .ll-add { order: 9; margin-top: auto; }
+.ll3.llr-on .ll-tile > .ll-face, .ll3.llr-on .ll-tile > .vcp-pic { align-self: stretch; width: auto !important; height: 112px !important; border-radius: 10px !important; overflow: hidden; }
+.ll3.llr-on .ll-tile > .ll-face img, .ll3.llr-on .ll-tile > .vcp-pic img { width: 100% !important; height: 100% !important; object-fit: cover; object-position: 50% 25%; border-radius: 10px; }
+.ll3.llr-on .ll-tile .ll-tn { text-align: left; } .ll3.llr-on .ll-tile .ll-tt { text-align: left; }
+
+/* UI TEST 1-1: Clothes sub-menu as in the draft: the Shop | NPC switch as one wide control, categories under it */
+.llr-clothes .llr-seg { margin: 0 4px 6px; }
+.llr-clothes .llr-seg .llr-sw { padding: 8px 4px; font-size: 13px; }
+.llr-clothes .llr-cats { margin-top: 2px; }
+.llr-clothes .llr-cats h4 { display: none; }
+.llr-more { margin-top: 10px; }
+/* UI TEST 1-1: Quit, to the left of Changes on */
+.llt-quit { padding: 6px 12px; border: 1px solid #3a3a46; border-radius: 8px; background: #14141a; color: #c4c1d8; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+.llt-quit:hover { border-color: #ff5a7a; color: #fff; background: color-mix(in srgb, #ff5a7a 18%, #14141a); }

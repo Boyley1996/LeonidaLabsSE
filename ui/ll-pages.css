@@ -1,0 +1,123 @@
+/* LeonidaLabsSE 0.69: the start pages to Send back in the drafts' layout (ll-pages.js). The Edit page is not touched:
+   every rule here is under body.llp-page (a page that isn't Edit) or the top bar's ⋯ menu.
+   Based on Save Garage by NotHGM (GNU GPL v3; see LICENSE); LeonidaLabsSE features by Boyley1996. */
+
+/* ---- the top bar: logo + credits, Find, Help, Discord, Support, ⋯, Quit on one row; the steps and chips under it */
+body.llp-on .mast .nav-links { gap: .15rem; }
+body.llp-on .mast #quit:not([hidden]) { display: inline-flex; align-items: center; min-height: 2.1rem; padding: .3rem .75rem; margin-inline-start: .3rem;
+  border: 1px solid rgba(255,90,140,.45); border-radius: var(--sg-radius-md, 10px); color: #ffc0d4; text-decoration: none; font-weight: 600; }
+body.llp-on .mast #quit:not([hidden]):hover { background: rgba(255,90,140,.12); }
+.llp-more { position: relative; }
+.llp-more > summary { list-style: none; cursor: pointer; font-size: 18px; font-weight: 800; letter-spacing: .05em; padding-inline: .75rem; }
+.llp-more > summary::-webkit-details-marker { display: none; }
+.llp-more[open] > summary { background: var(--sg-surface-2, #221b30); }
+.llp-pop { position: absolute; right: 0; top: calc(100% + 6px); z-index: 60; min-width: 270px; display: flex; flex-direction: column; align-items: stretch; gap: 2px;
+  padding: 8px; border-radius: 12px; background: #17121f; border: 1px solid rgba(255,255,255,.12); box-shadow: 0 14px 40px rgba(0,0,0,.55); }
+.llp-pop .mast-pill { justify-content: flex-start; width: 100%; }
+.llp-pop .lang { display: flex; align-items: center; gap: .45rem; padding: .3rem .6rem; }
+.llp-pop .lang select { flex: 1; }
+.llp-ver { border-top: 1px solid rgba(255,255,255,.1); margin-top: 4px; padding: 8px 8px 2px; font-size: 12px; color: #a59fb8; display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; }
+.llp-ver #version { display: block !important; }
+.llp-pop .llp-switch[hidden] { display: none; }
+
+/* ---- the page: main column + side column */
+body.llp-page .llp { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 22px; align-items: start; }
+body.llp-page .llp.llp-one { grid-template-columns: minmax(0, 1fr); }
+body.llp-page .llp-main { min-width: 0; }
+body.llp-page .llp-side { display: flex; flex-direction: column; gap: 14px; position: sticky; top: 140px; }
+.llp-card { background: #15111f; border: 1px solid rgba(255,255,255,.1); border-radius: 14px; padding: 14px 16px; min-width: 0; }
+.llp-card > .llp-h { margin: 0 0 10px; font-size: 12.5px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: #a59fb8; }
+.llp-card > * + * { margin-top: 8px; }
+.llp-card .st3-other-h { display: none; }
+.llp-card .row { flex-wrap: wrap; }
+.llp-card .btn, .llp-btns .btn { width: 100%; justify-content: flex-start; margin: 0 0 6px; }
+.llp-card .olp-d, .llp-card .note { display: block; font-size: 13px; }
+.llp-card .st3-trap, .llp-card .st3-guide, .llp-card .st3-got { margin: 0 0 8px; font-size: 13.5px; }
+.llp-card > details > summary { cursor: pointer; }
+.llp-card.llp-open > details > summary { display: none; }     /* the card's title says it; the options show straight away */
+.llp-card.llp-open > details > .adv-body { display: block !important; }
+.llp-card .sgxb-path { word-break: break-all; font-size: 12px; color: #a59fb8; }
+.llp-card .panel { padding: 0; border: 0; background: none; margin: 0; }
+.llp-card.llp-wide .sgxb-kept-list { padding-left: 16px; }
+.llp-card > .caps, .llp-card > details.caps { margin: 0; }
+/* the PS5 send page's loose buttons and Xbox's restore buttons */
+.llp-btns { display: flex; flex-direction: column; }
+
+/* the Xbox account line: a chip at the top of the page (it was the slim row with Previous / Next) */
+body.llp-page .llp-acct { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 4px 0 12px; padding: 5px 12px; border-radius: 999px;
+  background: #15111f; border: 1px solid rgba(255,255,255,.1); font-size: 13px; color: #cfc8e2; }
+body.llp-page .llp-acct .dot { width: 8px; height: 8px; border-radius: 50%; background: #3ddc84; display: inline-block; }
+body.llp-page .llp-acct .dot.is-off { background: #ffcc4d; }
+
+/* Previous / Next at the bottom of the page */
+body.llp-page .llp-nav { display: flex !important; justify-content: space-between; align-items: center; gap: 10px; margin: 26px 0 6px; padding-top: 16px;
+  border-top: 1px solid rgba(255,255,255,.08); position: static !important; background: none !important; }
+body.llp-page .llp-nav .btn { min-width: 150px; justify-content: center; }
+body.llp-page .llp-nav .btn.primary { min-width: 190px; }
+
+/* the main actions a bit bigger, and the Xbox step 4 saves first, as big buttons */
+body.llp-page .llp-main .st3-go .btn.primary, body.llp-page .llp-main [data-xbox-action="upload"], body.llp-page .llp-main [data-act="upload"] { min-height: 46px; padding-inline: 22px; font-size: 16px; }
+body.llp-page .llp-main .sgxb-saves.ll-pick { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+
+/* the Save Garage links in the footer, on every page (they left the Xbox top row) */
+.llp-sglinks { font-size: 12.5px; color: #a59fb8; margin: 6px 0 0; }
+.llp-sglinks a, .llp-sglinks .link { color: #7cc8ff; }
+
+@media (max-width: 980px) {
+  body.llp-page .llp { grid-template-columns: minmax(0, 1fr); }
+  body.llp-page .llp-side { position: static; }
+}
+
+/* the top row fits one line: the credit links a touch smaller (still both lines, always shown), Find as a short box */
+body.llp-on .mast .vcx-credits a { font-size: 11px; line-height: 1.4; }
+body.llp-on .mast .vcx-credits { padding-inline-start: .6rem; margin-inline-start: 2px; }
+body.llp-on .mast .find-pill .mast-pill-label { max-width: 90px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+body.llp-on .mast .mast-pill { padding-inline: .5rem; }
+body.llp-on .mast #quit:not([hidden]) { padding-inline: .6rem; font-size: 13px; }
+@media (max-width: 1440px) {
+  body.llp-on .mast .find-pill .mast-pill-label, body.llp-on .mast .find-pill .find-kbd { display: none; }
+}
+@media (max-width: 1320px) { body.llp-on .mast .brand img { height: 22px; } }
+/* a card whose content is its own fold (What you can change): the fold's own title is the card's */
+.llp-card:has(> details.caps) > .llp-h { display: none; }
+.llp-card > details.caps > summary { font-size: 15px; }
+
+/* the Send back note (owner: "add a note in red to send screen LOAD UR SAVE TWICE!") */
+.ll-twice { margin: 12px 0; padding: 12px 16px; border-radius: 12px; border: 2px solid #ff3b4e; background: rgba(255,40,60,.12);
+  color: #ff3b4e; font-size: 20px; font-weight: 900; letter-spacing: .04em; text-align: center; text-shadow: 0 0 10px rgba(255,40,60,.45); }
+
+/* the download / send bars (owner: "loading bars for downloading saves and sending saves") */
+.ll-pbar { margin: 12px 0 4px; }
+.ll-pbar-h { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; font-size: 13.5px; color: #cfc8e2; margin: 6px 0; }
+.ll-pbar-h b { font-size: 15px; color: #fff; font-variant-numeric: tabular-nums; }
+.ll-pbar-t { height: 12px; border-radius: 999px; background: rgba(255,255,255,.08); overflow: hidden; border: 1px solid rgba(255,255,255,.1); }
+.ll-pbar-t > span { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #ff3d9a, #b45cff 60%, #38d6f0); transition: width .6s ease; }
+.ll-pbar-t.is-wait > span { animation: ll-pbar-w 1.4s ease-in-out infinite alternate; }
+@keyframes ll-pbar-w { from { margin-left: 0; } to { margin-left: 65%; } }
+@media (prefers-reduced-motion: reduce) { .ll-pbar-t > span { transition: none; } .ll-pbar-t.is-wait > span { animation: none; } }
+/* the PS5's own job bar, a little thicker, in the same colours */
+body.vcse .job .bar.fixed { height: 12px; border-radius: 999px; }
+body.vcse .job .bar.fixed > span { background: linear-gradient(90deg, #ff3d9a, #b45cff 60%, #38d6f0); }
+/* 0.69-1: Switch console near the top: in the bar, and on the Xbox pages beside the account chip */
+body.llp-on .mast .llp-switch { border: 1px solid rgba(56,214,240,.4); color: #bff3fb; }
+body.llp-on .mast .llp-switch[hidden] { display: none; }
+body.llp-page .llp-acct-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 4px 0 12px; }
+body.llp-page .llp-acct-row .llp-acct { margin: 0; }
+body.llp-page .llp-acct-row .llp-sw-top { min-height: 32px; padding: 4px 14px; font-size: 13px; border-radius: 999px !important; border-color: rgba(56,214,240,.45) !important; color: #bff3fb !important; }
+/* the bar on one line with Switch console in it: Quit shows as "Quit" (its full name stays for screen readers) */
+body.llp-on .mast #quit:not([hidden]) { font-size: 0 !important; }
+body.llp-on .mast #quit:not([hidden])::after { content: "Quit"; font-size: 13px; }
+/* 0.69-1: Previous / account + Switch console / Next, at the top of the page */
+body.llp-page .llp-toprow { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 12px; margin: 0 0 14px; }
+body.llp-page .llp-toprow > .btn, body.llp-page .llp-toprow > span { justify-self: start; }
+body.llp-page .llp-toprow > :last-child { justify-self: end; }
+body.llp-page .llp-toprow .btn { min-height: 40px; margin: 0; }
+body.llp-page .llp-toprow .btn.primary { min-width: 150px; justify-content: center; }
+body.llp-page .llp-toprow-mid { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; }
+body.llp-page .llp-toprow-mid .llp-acct { margin: 0; }
+body.llp-page .llp-toprow .llp-sw-top { min-height: 34px; padding: 4px 14px; font-size: 13px; border-radius: 999px !important; border-color: rgba(56,214,240,.45) !important; color: #bff3fb !important; }
+/* Restore an older save: in the page, its backups as tiles side by side, each one's saves in a small grid */
+body.llp-page .sgxb-kept .sgxb-kept-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; padding: 0 !important; list-style: none; }
+body.llp-page .sgxb-kept .sgxb-kept-item { margin: 0 !important; padding: 12px 14px; border-radius: 14px; background: rgba(255,255,255,.035); border: 1px solid rgba(255,255,255,.09); }
+body.llp-page .sgxb-kept .sgxb-kept-saves { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 8px; padding: 0 !important; list-style: none; }
+body.llp-page .sgxb-kept .sgxb-kept-save { padding: 8px; border-radius: 10px; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.07); height: 100%; }

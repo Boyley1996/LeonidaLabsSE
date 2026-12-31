@@ -1,0 +1,68 @@
+{
+ "format": "ll-faces/1",
+ "default": "rest_natural",
+ "note": "Face expressions: amounts of each face shape (by name, * = both sides). Shapes named a_x_b are corrective and get the product of their parts.",
+ "faces": [
+  {
+   "id": "none",
+   "name": "None",
+   "weights": {}
+  },
+  {
+   "id": "smile_soft",
+   "name": "Smile - soft",
+   "weights": {
+    "*lipcorner_puller": 0.6,
+    "*cheek_raiser": 0.6,
+    "*eye_squint": 0.45,
+    "*innerbrow_raise": 0.25,
+    "*outerbrow_raiser": 0.15,
+    "*eyelid_close": 0.12
+   }
+  },
+  {
+   "id": "rest_natural",
+   "name": "Rest - natural",
+   "weights": {
+    "*eyelid_close": 0.25,
+    "*upperlip_part": 0.25,
+    "*lowerlip_part": 0.25,
+    "jaw_open_mid": 0.25,
+    "*innerbrow_raise": 0.12
+   }
+  },
+  {
+   "id": "rest_serious",
+   "name": "Rest - serious",
+   "weights": {
+    "*brow_in": 0.6,
+    "*innerbrow_lower": 0.55,
+    "*eye_squint": 0.45,
+    "*lowerlip_press": 0.35,
+    "*upperlip_press": 0.25
+   }
+  },
+  {
+   "id": "rest_curious",
+   "name": "Rest - curious",
+   "weights": {
+    "*innerbrow_raise": 0.7,
+    "*outerbrow_raiser": 0.7,
+    "*eyelid_wide": 0.4,
+    "*lowerlip_part": 0.25,
+    "*upperlip_part": 0.2
+   }
+  },
+  {
+   "id": "rest_calm",
+   "name": "Rest - calm, confident",
+   "weights": {
+    "*eyelid_close": 0.3,
+    "*lipcorner_puller": 0.3,
+    "*eye_squint": 0.3,
+    "*cheek_raiser": 0.25,
+    "*brow_in": 0.15
+   }
+  }
+ ]
+}

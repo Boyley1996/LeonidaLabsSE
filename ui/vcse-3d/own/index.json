@@ -1,0 +1,26 @@
+{
+ "format": "vcse-own/1",
+ "note": "Lucia's and Jason's own bodies, SixNG full detail (LeonidaLabsSE 85-full-detail-bodies.py)",
+ "lucia": {
+  "file": "lucia.glb",
+  "bytes": 5065888,
+  "layers": {
+   "feet_fr1_000_nude_cull": "e0622b84",
+   "hand_fr1_000_nude_cull": "b4d9d470",
+   "player_story000_00_head_fr1_lat_000_m": "c31870ed",
+   "player_story000_00_head_fr1_lat_000_m_eyes": "c31870ed",
+   "teethmodular_fr1_000_regular_ws00_full": "c31870ed"
+  }
+ },
+ "jason": {
+  "file": "jason.glb",
+  "bytes": 5840432,
+  "layers": {
+   "feet_mr1_000_nude_cull": "e0622b84",
+   "hand_mr1_000_nude_cull": "b4d9d470",
+   "player_story000_01_head_mr1_cau_000_m": "c31870ed",
+   "player_story000_01_head_mr1_cau_000_m_eyes": "c31870ed",
+   "teethmodular_mr1_000_regular_ws00_full": "c31870ed"
+  }
+ }
+}

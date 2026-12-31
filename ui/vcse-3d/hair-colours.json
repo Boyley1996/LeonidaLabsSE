@@ -1,0 +1,4112 @@
+{
+ "format": "vcse-haircolours/1",
+ "note": "NPC hair colours (kit -> colour), LeonidaLabsSE 86-hair-colour-list.py",
+ "lucia": {
+  "776b20b8": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.11,
+   "npcs": 201
+  },
+  "72c83830": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.09,
+   "npcs": 426
+  },
+  "fe407d9c": {
+   "rgb": "#37261c",
+   "set": "7d94103b",
+   "share": 1.0,
+   "npcs": 2
+  },
+  "25931df4": {
+   "rgb": "#402013",
+   "set": "5f5f7a51",
+   "share": 0.08,
+   "npcs": 20
+  },
+  "31726cd6": {
+   "rgb": "#402013",
+   "set": "5f5f7a51",
+   "share": 0.46,
+   "npcs": 11
+  },
+  "0a2d00a2": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.09,
+   "npcs": 22
+  },
+  "b607cbc5": {
+   "rgb": "#4d1817",
+   "set": "ea420001",
+   "share": 0.52,
+   "npcs": 5
+  },
+  "eb762d2b": {
+   "rgb": "#826349",
+   "set": "12f4d85b",
+   "share": 0.28,
+   "npcs": 11
+  },
+  "1cdcc9f7": {
+   "rgb": "#ab8763",
+   "set": "d84b0c3b",
+   "share": 0.7,
+   "npcs": 3
+  },
+  "103632d5": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.08,
+   "npcs": 45
+  },
+  "70592e5f": {
+   "rgb": "#4e2510",
+   "set": "7a27d354",
+   "share": 0.54,
+   "npcs": 2
+  },
+  "3048bd70": {
+   "rgb": "#a25f2c",
+   "set": "f94f27cc",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "dc928f64": {
+   "rgb": "#5d4937",
+   "set": "f50f1c94",
+   "share": 0.21,
+   "npcs": 11
+  },
+  "076fa456": {
+   "rgb": "#402013",
+   "set": "5f5f7a51",
+   "share": 0.11,
+   "npcs": 30
+  },
+  "5d788b10": {
+   "rgb": "#937862",
+   "set": "24517bfb",
+   "share": 0.48,
+   "npcs": 9
+  },
+  "534012c7": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.12,
+   "npcs": 22
+  },
+  "75fadfc4": {
+   "rgb": "#54402c",
+   "set": "5347be28",
+   "share": 0.34,
+   "npcs": 3
+  },
+  "5d43dcd8": {
+   "rgb": "#54402c",
+   "set": "5347be28",
+   "share": 0.18,
+   "npcs": 9
+  },
+  "2e140e62": {
+   "rgb": "#86705d",
+   "set": "e3ea2605",
+   "share": 0.39,
+   "npcs": 3
+  },
+  "8b8a0134": {
+   "rgb": "#86705d",
+   "set": "e3ea2605",
+   "share": 0.34,
+   "npcs": 3
+  },
+  "4ad582bc": {
+   "rgb": "#261e1a",
+   "set": "cbd47bdb",
+   "share": 0.3,
+   "npcs": 15
+  },
+  "981acecb": {
+   "rgb": "#73553e",
+   "set": "7af72876",
+   "share": 0.7,
+   "npcs": 3
+  },
+  "5be8261b": {
+   "rgb": "#73553e",
+   "set": "7af72876",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "49958176": {
+   "rgb": "#937f67",
+   "set": "09864665",
+   "share": 0.34,
+   "npcs": 3
+  },
+  "6fb62f8b": {
+   "rgb": "#937f67",
+   "set": "09864665",
+   "share": 0.38,
+   "npcs": 3
+  },
+  "027fd085": {
+   "rgb": "#523828",
+   "set": "65c0596d",
+   "share": 0.26,
+   "npcs": 7
+  },
+  "2a47de63": {
+   "rgb": "#31261d",
+   "set": "334a2af8",
+   "share": 0.4,
+   "npcs": 5
+  },
+  "8975fffc": {
+   "rgb": "#291b17",
+   "set": "54ac0d8c",
+   "share": 0.23,
+   "npcs": 13
+  },
+  "d7a20425": {
+   "rgb": "#c2ab91",
+   "set": "9b357440",
+   "share": 0.33,
+   "npcs": 8
+  },
+  "9d70208c": {
+   "rgb": "#55392b",
+   "set": "d08c7b6f",
+   "share": 0.21,
+   "npcs": 13
+  },
+  "391fc25f": {
+   "rgb": "#a88e74",
+   "set": "ffc3b2e0",
+   "share": 0.36,
+   "npcs": 10
+  },
+  "07f67d0d": {
+   "rgb": "#a88e74",
+   "set": "ffc3b2e0",
+   "share": 0.4,
+   "npcs": 3
+  },
+  "8b126dd9": {
+   "rgb": "#432517",
+   "set": "45efe827",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "018ec847": {
+   "rgb": "#402013",
+   "set": "5f5f7a51",
+   "share": 0.34,
+   "npcs": 3
+  },
+  "1c74c008": {
+   "rgb": "#bfa998",
+   "set": "d5c4ece4",
+   "share": 0.5,
+   "npcs": 2
+  },
+  "7cf7e4d7": {
+   "rgb": "#bfa998",
+   "set": "d5c4ece4",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "62cf44c4": {
+   "rgb": "#e5e5e5",
+   "set": "c3d8f03f",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "11f89115": {
+   "rgb": "#977856",
+   "set": "d17a60c9",
+   "share": 0.35,
+   "npcs": 3
+  },
+  "308d35fe": {
+   "rgb": "#977856",
+   "set": "d17a60c9",
+   "share": 0.39,
+   "npcs": 3
+  },
+  "4e3472a2": {
+   "rgb": "#725944",
+   "set": "58a8e3c2",
+   "share": 0.2,
+   "npcs": 9
+  },
+  "01ea0af3": {
+   "rgb": "#be5b16",
+   "set": "3a29262a",
+   "share": 0.26,
+   "npcs": 4
+  },
+  "3e226ee9": {
+   "rgb": "#be5b16",
+   "set": "3a29262a",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "7d421a7b": {
+   "rgb": "#9b8978",
+   "set": "25d4fd66",
+   "share": 0.55,
+   "npcs": 2
+  },
+  "213712d7": {
+   "rgb": "#a28877",
+   "set": "b3fc5281",
+   "share": 0.34,
+   "npcs": 6
+  },
+  "87642d5e": {
+   "rgb": "#7f5d49",
+   "set": "6150f526",
+   "share": 0.64,
+   "npcs": 7
+  },
+  "663d49e2": {
+   "rgb": "#9b8a7c",
+   "set": "e5a51d09",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "ab69479f": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.37,
+   "npcs": 37
+  },
+  "e064abca": {
+   "rgb": "#937862",
+   "set": "24517bfb",
+   "share": 0.31,
+   "npcs": 3
+  },
+  "b698f2b5": {
+   "rgb": "#753125",
+   "set": "387a6d1d",
+   "share": 0.57,
+   "npcs": 2
+  },
+  "c0ac8cfa": {
+   "rgb": "#774342",
+   "set": "a2d35024",
+   "share": 0.15,
+   "npcs": 7
+  },
+  "7b8e3ec7": {
+   "rgb": "#774342",
+   "set": "a2d35024",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "5fa32a4d": {
+   "rgb": "#795f49",
+   "set": "b45f481e",
+   "share": 0.42,
+   "npcs": 3
+  },
+  "74aa0218": {
+   "rgb": "#9e8767",
+   "set": "80880ac3",
+   "share": 0.66,
+   "npcs": 3
+  },
+  "c658913f": {
+   "rgb": "#3e2b22",
+   "set": "0627ec50",
+   "share": 0.23,
+   "npcs": 8
+  },
+  "a6326b8a": {
+   "rgb": "#3a281f",
+   "set": "7dd92cf7",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "928cc706": {
+   "rgb": "#a88e74",
+   "set": "ffc3b2e0",
+   "share": 0.24,
+   "npcs": 5
+  },
+  "c439a869": {
+   "rgb": "#9d8c7b",
+   "set": "c8f7c3ad",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "2380ea17": {
+   "rgb": "#3c3630",
+   "set": "97d361f3",
+   "share": 0.78,
+   "npcs": 1
+  },
+  "afe324f1": {
+   "rgb": "#7f5d49",
+   "set": "6150f526",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "b0bb1a7c": {
+   "rgb": "#c62c06",
+   "set": "7d48737a",
+   "share": 0.92,
+   "npcs": 1
+  },
+  "b49a5d2b": {
+   "rgb": "#402013",
+   "set": "5f5f7a51",
+   "share": 0.3,
+   "npcs": 3
+  },
+  "6450ef5d": {
+   "rgb": "#573f2f",
+   "set": "39e6ba7f",
+   "share": 0.27,
+   "npcs": 4
+  },
+  "e763a3a8": {
+   "rgb": "#bca288",
+   "set": "fdff39d6",
+   "share": 0.36,
+   "npcs": 7
+  },
+  "55404439": {
+   "rgb": "#c5b3a6",
+   "set": "ff98ea27",
+   "share": 0.88,
+   "npcs": 1
+  },
+  "72220026": {
+   "rgb": "#568b43",
+   "set": "65b6be83",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "9c03deee": {
+   "rgb": "#568b43",
+   "set": "65b6be83",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "70640fe9": {
+   "rgb": "#7b7b7b",
+   "set": "cce7e2b1",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "58605294": {
+   "rgb": "#c2ab91",
+   "set": "9b357440",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "170454a3": {
+   "rgb": "#39261c",
+   "set": "4196479c",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "38667aa0": {
+   "rgb": "#39261c",
+   "set": "4196479c",
+   "share": 0.25,
+   "npcs": 6
+  },
+  "e45f6f64": {
+   "rgb": "#6e543a",
+   "set": "882d570b",
+   "share": 0.17,
+   "npcs": 7
+  },
+  "e75593d5": {
+   "rgb": "#7f5d49",
+   "set": "6150f526",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "a5a47d2a": {
+   "rgb": "#48341e",
+   "set": "e187230f",
+   "share": 0.15,
+   "npcs": 7
+  },
+  "e9cb5824": {
+   "rgb": "#48341e",
+   "set": "e187230f",
+   "share": 0.54,
+   "npcs": 2
+  },
+  "9c2908bd": {
+   "rgb": "#ab917b",
+   "set": "5fbeaa77",
+   "share": 1.0,
+   "npcs": 2
+  },
+  "91aa6ca1": {
+   "rgb": "#957858",
+   "set": "9aa614ac",
+   "share": 0.17,
+   "npcs": 3
+  },
+  "873b7657": {
+   "rgb": "#ccbeb7",
+   "set": "2cea4222",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "00a135ef": {
+   "rgb": "#71503a",
+   "set": "60bd5913",
+   "share": 0.11,
+   "npcs": 2
+  },
+  "ef374419": {
+   "rgb": "#553a2c",
+   "set": "feb6d7c3",
+   "share": 0.09,
+   "npcs": 8
+  },
+  "6afda650": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.15,
+   "npcs": 3
+  },
+  "dfbb0f94": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.14,
+   "npcs": 4
+  },
+  "e57251c0": {
+   "rgb": "#bca288",
+   "set": "fdff39d6",
+   "share": 0.11,
+   "npcs": 3
+  },
+  "9e10814c": {
+   "rgb": "#a28877",
+   "set": "b3fc5281",
+   "share": 0.15,
+   "npcs": 1
+  },
+  "34978b80": {
+   "rgb": "#5d1712",
+   "set": "8c24ff97",
+   "share": 0.07,
+   "npcs": 2
+  },
+  "223e94e7": {
+   "rgb": "#2f2825",
+   "set": "babff20a",
+   "share": 0.15,
+   "npcs": 12
+  },
+  "f6e5e7de": {
+   "rgb": "#28211c",
+   "set": "3f54fb32",
+   "share": 0.19,
+   "npcs": 3
+  },
+  "ea945c27": {
+   "rgb": "#603a28",
+   "set": "747b76e3",
+   "share": 0.12,
+   "npcs": 1
+  },
+  "d8813590": {
+   "rgb": "#7f5336",
+   "set": "f345c68c",
+   "share": 0.1,
+   "npcs": 6
+  },
+  "30784b52": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.28,
+   "npcs": 2
+  },
+  "e4cdca7d": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.25,
+   "npcs": 1
+  },
+  "0e9aabbe": {
+   "rgb": "#341f1e",
+   "set": "487b01e0",
+   "share": 0.19,
+   "npcs": 3
+  },
+  "ee0c5860": {
+   "rgb": "#2f2825",
+   "set": "babff20a",
+   "share": 0.18,
+   "npcs": 3
+  },
+  "f9bfc9be": {
+   "rgb": "#4f392a",
+   "set": "4d2fccd0",
+   "share": 0.08,
+   "npcs": 7
+  },
+  "ef4eaee8": {
+   "rgb": "#4f392a",
+   "set": "4d2fccd0",
+   "share": 0.07,
+   "npcs": 5
+  },
+  "d23b0f77": {
+   "rgb": "#2f2825",
+   "set": "babff20a",
+   "share": 0.2,
+   "npcs": 2
+  },
+  "a879c4c1": {
+   "rgb": "#4b3c2d",
+   "set": "17cf8fa7",
+   "share": 0.12,
+   "npcs": 2
+  },
+  "b5256ed9": {
+   "rgb": "#4b3c2d",
+   "set": "17cf8fa7",
+   "share": 0.19,
+   "npcs": 6
+  },
+  "36d28c41": {
+   "rgb": "#00193d",
+   "set": "cdc594c2",
+   "share": 0.11,
+   "npcs": 1
+  },
+  "0499ff16": {
+   "rgb": "#402013",
+   "set": "5f5f7a51",
+   "share": 0.22,
+   "npcs": 1
+  },
+  "f34625b2": {
+   "rgb": "#00193d",
+   "set": "cdc594c2",
+   "share": 0.12,
+   "npcs": 3
+  },
+  "a0230adc": {
+   "rgb": "#4a3729",
+   "set": "067696a2",
+   "share": 0.07,
+   "npcs": 4
+  },
+  "4b5696b8": {
+   "rgb": "#5d4937",
+   "set": "f50f1c94",
+   "share": 0.09,
+   "npcs": 3
+  },
+  "6eb6a199": {
+   "rgb": "#a88e74",
+   "set": "ffc3b2e0",
+   "share": 0.3,
+   "npcs": 1
+  },
+  "23713406": {
+   "rgb": "#55392b",
+   "set": "d08c7b6f",
+   "share": 0.08,
+   "npcs": 2
+  },
+  "9b3f4a48": {
+   "rgb": "#422e20",
+   "set": "ce38b410",
+   "share": 0.07,
+   "npcs": 3
+  },
+  "6701f054": {
+   "rgb": "#826349",
+   "set": "12f4d85b",
+   "share": 0.14,
+   "npcs": 1
+  },
+  "0f5a6f23": {
+   "rgb": "#28211c",
+   "set": "3f54fb32",
+   "share": 0.19,
+   "npcs": 12
+  },
+  "f1aa142b": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.13,
+   "npcs": 2
+  },
+  "45225f28": {
+   "rgb": "#977e61",
+   "set": "c0bb3f4b",
+   "share": 0.34,
+   "npcs": 4
+  },
+  "1632e175": {
+   "rgb": "#28211c",
+   "set": "3f54fb32",
+   "share": 0.09,
+   "npcs": 6
+  },
+  "8d081316": {
+   "rgb": "#6a4735",
+   "set": "197d80fc",
+   "share": 0.11,
+   "npcs": 6
+  },
+  "9a1ed62c": {
+   "rgb": "#5d4937",
+   "set": "f50f1c94",
+   "share": 0.12,
+   "npcs": 1
+  },
+  "5f9c6128": {
+   "rgb": "#51443b",
+   "set": "4c5cedd0",
+   "share": 0.11,
+   "npcs": 5
+  },
+  "e6fd66bd": {
+   "rgb": "#476470",
+   "set": "8f6da88e",
+   "share": 0.5,
+   "npcs": 1
+  },
+  "51d3c597": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.16,
+   "npcs": 7
+  },
+  "e5065dd5": {
+   "rgb": "#a88e74",
+   "set": "ffc3b2e0",
+   "share": 0.1,
+   "npcs": 1
+  },
+  "a1f52c14": {
+   "rgb": "#ae8a70",
+   "set": "46884379",
+   "share": 0.1,
+   "npcs": 2
+  },
+  "cf62d2dc": {
+   "rgb": "#613121",
+   "set": "98275927",
+   "share": 0.45,
+   "npcs": 2
+  },
+  "9d80c5a5": {
+   "rgb": "#422e20",
+   "set": "ce38b410",
+   "share": 0.17,
+   "npcs": 1
+  },
+  "ef9e8f90": {
+   "rgb": "#422e20",
+   "set": "ce38b410",
+   "share": 0.1,
+   "npcs": 2
+  },
+  "e45faf93": {
+   "rgb": "#7f5336",
+   "set": "f345c68c",
+   "share": 0.19,
+   "npcs": 1
+  },
+  "22d3d80e": {
+   "rgb": "#937862",
+   "set": "24517bfb",
+   "share": 0.09,
+   "npcs": 2
+  },
+  "5ebecc80": {
+   "rgb": "#937862",
+   "set": "24517bfb",
+   "share": 0.18,
+   "npcs": 1
+  },
+  "dcca27f9": {
+   "rgb": "#523828",
+   "set": "65c0596d",
+   "share": 0.11,
+   "npcs": 2
+  },
+  "a5c56a20": {
+   "rgb": "#624737",
+   "set": "46bc3ffd",
+   "share": 0.12,
+   "npcs": 3
+  },
+  "465e2f0d": {
+   "rgb": "#422e20",
+   "set": "ce38b410",
+   "share": 0.13,
+   "npcs": 5
+  },
+  "e6c4820c": {
+   "rgb": "#613121",
+   "set": "98275927",
+   "share": 0.11,
+   "npcs": 2
+  },
+  "d66b4ccc": {
+   "rgb": "#9a8c7a",
+   "set": "9f90f0dc",
+   "share": 0.08,
+   "npcs": 3
+  },
+  "d8d1b8a2": {
+   "rgb": "#725944",
+   "set": "58a8e3c2",
+   "share": 0.09,
+   "npcs": 1
+  },
+  "1a3985c4": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.08,
+   "npcs": 6
+  },
+  "65a78aeb": {
+   "rgb": "#562915",
+   "set": "19ceac88",
+   "share": 0.1,
+   "npcs": 1
+  },
+  "3479ac62": {
+   "rgb": "#ab3f3d",
+   "set": "1b0aaadc",
+   "share": 0.09,
+   "npcs": 2
+  },
+  "1da64227": {
+   "rgb": "#3c3732",
+   "set": "b22829fe",
+   "share": 0.12,
+   "npcs": 1
+  },
+  "2df8576d": {
+   "rgb": "#353032",
+   "set": "725c6ca9",
+   "share": 0.2,
+   "npcs": 1
+  },
+  "92101286": {
+   "rgb": "#603a28",
+   "set": "747b76e3",
+   "share": 0.12,
+   "npcs": 2
+  },
+  "38e0f1cd": {
+   "rgb": "#e8dace",
+   "set": "7a15dc78",
+   "share": 0.11,
+   "npcs": 2
+  },
+  "920371d7": {
+   "rgb": "#82756a",
+   "set": "03ce4d49",
+   "share": 0.1,
+   "npcs": 1
+  },
+  "25a6a478": {
+   "rgb": "#71706a",
+   "set": "f10b4e6a",
+   "share": 0.16,
+   "npcs": 1
+  },
+  "88d51887": {
+   "rgb": "#82756a",
+   "set": "03ce4d49",
+   "share": 0.11,
+   "npcs": 4
+  },
+  "b2320621": {
+   "rgb": "#48341e",
+   "set": "e187230f",
+   "share": 0.15,
+   "npcs": 1
+  },
+  "0df39a5b": {
+   "rgb": "#85847f",
+   "set": "2861d94e",
+   "share": 0.22,
+   "npcs": 1
+  },
+  "94f06db8": {
+   "rgb": "#9e8767",
+   "set": "80880ac3",
+   "share": 0.16,
+   "npcs": 1
+  },
+  "abbca85f": {
+   "rgb": "#9e8767",
+   "set": "80880ac3",
+   "share": 0.16,
+   "npcs": 1
+  },
+  "4df17c18": {
+   "rgb": "#7b6546",
+   "set": "d65af1cc",
+   "share": 0.2,
+   "npcs": 1
+  },
+  "b894d7ad": {
+   "rgb": "#644830",
+   "set": "a45ceec0",
+   "share": 0.34,
+   "npcs": 4
+  },
+  "d757b433": {
+   "rgb": "#644830",
+   "set": "a45ceec0",
+   "share": 0.26,
+   "npcs": 6
+  },
+  "93262aa5": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.22,
+   "npcs": 2
+  },
+  "c981a6cc": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.09,
+   "npcs": 2
+  },
+  "db61a55a": {
+   "rgb": "#5d4937",
+   "set": "f50f1c94",
+   "share": 0.08,
+   "npcs": 1
+  },
+  "5cfdba06": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.11,
+   "npcs": 2
+  },
+  "d04280bc": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.1,
+   "npcs": 1
+  },
+  "b43fb402": {
+   "rgb": "#4f392a",
+   "set": "4d2fccd0",
+   "share": 0.17,
+   "npcs": 1
+  },
+  "b729b424": {
+   "rgb": "#28211c",
+   "set": "3f54fb32",
+   "share": 0.06,
+   "npcs": 4
+  },
+  "2610cc2d": {
+   "rgb": "#ccbeb7",
+   "set": "2cea4222",
+   "share": 0.18,
+   "npcs": 2
+  },
+  "1589d1b8": {
+   "rgb": "#261e1a",
+   "set": "cbd47bdb",
+   "share": 0.2,
+   "npcs": 1
+  },
+  "afa8b4c2": {
+   "rgb": "#423326",
+   "set": "0e79beff",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "d9d2d589": {
+   "rgb": "#261e1a",
+   "set": "cbd47bdb",
+   "share": 0.13,
+   "npcs": 2
+  },
+  "4b81ed1d": {
+   "rgb": "#6a5c4d",
+   "set": "29bd05eb",
+   "share": 0.6,
+   "npcs": 2
+  },
+  "1d56e8f0": {
+   "rgb": "#74634f",
+   "set": "7d59e3dd",
+   "share": 0.11,
+   "npcs": 1
+  },
+  "0edb6130": {
+   "rgb": "#74634f",
+   "set": "7d59e3dd",
+   "share": 0.11,
+   "npcs": 1
+  },
+  "bd591c96": {
+   "rgb": "#c2ab91",
+   "set": "9b357440",
+   "share": 0.24,
+   "npcs": 1
+  },
+  "0cd3e9f2": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.24,
+   "npcs": 1
+  },
+  "65e69be0": {
+   "rgb": "#c2a384",
+   "set": "286f043a",
+   "share": 0.36,
+   "npcs": 3
+  },
+  "4a6641bf": {
+   "rgb": "#bca288",
+   "set": "fdff39d6",
+   "share": 0.15,
+   "npcs": 1
+  },
+  "a8f64e35": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.08,
+   "npcs": 3
+  },
+  "cbd25c0e": {
+   "rgb": "#897969",
+   "set": "13e7598b",
+   "share": 0.14,
+   "npcs": 1
+  },
+  "7d4943df": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.1,
+   "npcs": 2
+  },
+  "f75036af": {
+   "rgb": "#c2ab91",
+   "set": "9b357440",
+   "share": 0.11,
+   "npcs": 1
+  },
+  "5ca9cc17": {
+   "rgb": "#c2ab91",
+   "set": "9b357440",
+   "share": 0.11,
+   "npcs": 1
+  },
+  "6222ad47": {
+   "rgb": "#7f5336",
+   "set": "f345c68c",
+   "share": 0.15,
+   "npcs": 1
+  },
+  "369f70d3": {
+   "rgb": "#c2ab91",
+   "set": "9b357440",
+   "share": 0.09,
+   "npcs": 1
+  },
+  "55d37bfc": {
+   "rgb": "#5d4937",
+   "set": "f50f1c94",
+   "share": 0.15,
+   "npcs": 4
+  },
+  "1f161e46": {
+   "rgb": "#e5e5e5",
+   "set": "c3d8f03f",
+   "share": 0.08,
+   "npcs": 1
+  },
+  "c7db88bc": {
+   "rgb": "#977e61",
+   "set": "c0bb3f4b",
+   "share": 0.22,
+   "npcs": 1
+  },
+  "96102634": {
+   "rgb": "#2f2825",
+   "set": "babff20a",
+   "share": 0.13,
+   "npcs": 2
+  },
+  "ca713fce": {
+   "rgb": "#169ba1",
+   "set": "5e352377",
+   "share": 0.17,
+   "npcs": 2
+  },
+  "a8faa208": {
+   "rgb": "#826349",
+   "set": "12f4d85b",
+   "share": 0.07,
+   "npcs": 3
+  },
+  "7cb02d78": {
+   "rgb": "#291b17",
+   "set": "54ac0d8c",
+   "share": 0.16,
+   "npcs": 2
+  },
+  "5e3feadc": {
+   "rgb": "#2f2825",
+   "set": "babff20a",
+   "share": 0.09,
+   "npcs": 4
+  },
+  "9a4ebb7a": {
+   "rgb": "#261e1a",
+   "set": "cbd47bdb",
+   "share": 0.07,
+   "npcs": 2
+  },
+  "76463c9f": {
+   "rgb": "#947f67",
+   "set": "432c39b4",
+   "share": 0.14,
+   "npcs": 1
+  },
+  "dca48b1a": {
+   "rgb": "#67564d",
+   "set": "6e56f47b",
+   "share": 0.1,
+   "npcs": 1
+  },
+  "52e0faa5": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.21,
+   "npcs": 1
+  },
+  "e70bde7e": {
+   "rgb": "#5c4e41",
+   "set": "e7c1a49b",
+   "share": 0.2,
+   "npcs": 1
+  },
+  "cb53c6fb": {
+   "rgb": "#e8dace",
+   "set": "7a15dc78",
+   "share": 0.17,
+   "npcs": 1
+  },
+  "7f1708d2": {
+   "rgb": "#e8dace",
+   "set": "7a15dc78",
+   "share": 0.17,
+   "npcs": 1
+  },
+  "c91115e6": {
+   "rgb": "#3c5763",
+   "set": "64593023",
+   "share": 0.13,
+   "npcs": 3
+  },
+  "dfc13f8f": {
+   "rgb": "#dac7b9",
+   "set": "556e174a",
+   "share": 0.16,
+   "npcs": 2
+  },
+  "f91a95a3": {
+   "rgb": "#dac7b9",
+   "set": "556e174a",
+   "share": 0.16,
+   "npcs": 2
+  },
+  "ee5e63bb": {
+   "rgb": "#e8dace",
+   "set": "7a15dc78",
+   "share": 0.17,
+   "npcs": 1
+  },
+  "b564389c": {
+   "rgb": "#e8dace",
+   "set": "7a15dc78",
+   "share": 0.17,
+   "npcs": 1
+  },
+  "1941b0f1": {
+   "rgb": "#e8dace",
+   "set": "7a15dc78",
+   "share": 0.14,
+   "npcs": 2
+  },
+  "2e1280d4": {
+   "rgb": "#dac7b9",
+   "set": "556e174a",
+   "share": 0.16,
+   "npcs": 2
+  },
+  "20c79673": {
+   "rgb": "#9d7c5b",
+   "set": "559c690f",
+   "share": 0.11,
+   "npcs": 3
+  },
+  "91c471b2": {
+   "rgb": "#9d7c5b",
+   "set": "559c690f",
+   "share": 0.2,
+   "npcs": 1
+  },
+  "7d779edb": {
+   "rgb": "#9d7c5b",
+   "set": "559c690f",
+   "share": 0.2,
+   "npcs": 1
+  },
+  "33b76c1a": {
+   "rgb": "#7e053c",
+   "set": "2f4132a8",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "2dffdc9b": {
+   "rgb": "#725e48",
+   "set": "2c191ee4",
+   "share": 0.08,
+   "npcs": 1
+  },
+  "c18dbc21": {
+   "rgb": "#2f2825",
+   "set": "babff20a",
+   "share": 0.24,
+   "npcs": 1
+  },
+  "b2ee85d3": {
+   "rgb": "#9d8c7b",
+   "set": "c8f7c3ad",
+   "share": 0.2,
+   "npcs": 1
+  },
+  "6fba6947": {
+   "rgb": "#665548",
+   "set": "4f91e387",
+   "share": 0.17,
+   "npcs": 1
+  },
+  "10beeacc": {
+   "rgb": "#3f2c21",
+   "set": "e44a9c72",
+   "share": 0.12,
+   "npcs": 1
+  },
+  "f1b28a0a": {
+   "rgb": "#725e48",
+   "set": "2c191ee4",
+   "share": 0.09,
+   "npcs": 3
+  },
+  "b76f02a7": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.17,
+   "npcs": 1
+  },
+  "9a9e055a": {
+   "rgb": "#5d4937",
+   "set": "f50f1c94",
+   "share": 0.1,
+   "npcs": 1
+  },
+  "8ddad513": {
+   "rgb": "#2f2825",
+   "set": "babff20a",
+   "share": 0.2,
+   "npcs": 1
+  },
+  "58ee7555": {
+   "rgb": "#341f1e",
+   "set": "487b01e0",
+   "share": 0.22,
+   "npcs": 1
+  },
+  "6c826435": {
+   "rgb": "#a0bfc9",
+   "set": "aa2021fa",
+   "share": 0.25,
+   "npcs": 1
+  },
+  "768dc4ac": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.43,
+   "npcs": 1
+  },
+  "a7469c61": {
+   "rgb": "#4c6381",
+   "set": "f64eb9e9",
+   "share": 0.12,
+   "npcs": 1
+  },
+  "f0a2b554": {
+   "rgb": "#ae8a70",
+   "set": "46884379",
+   "share": 0.11,
+   "npcs": 1
+  },
+  "b5db584b": {
+   "rgb": "#544e4b",
+   "set": "3a397cfd",
+   "share": 0.2,
+   "npcs": 1
+  },
+  "465593c9": {
+   "rgb": "#4a3729",
+   "set": "067696a2",
+   "share": 0.13,
+   "npcs": 1
+  },
+  "42f5a770": {
+   "rgb": "#937862",
+   "set": "24517bfb",
+   "share": 0.1,
+   "npcs": 1
+  },
+  "f668d9f2": {
+   "rgb": "#2f2825",
+   "set": "babff20a",
+   "share": 0.1,
+   "npcs": 1
+  },
+  "6f07b827": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.25,
+   "npcs": 1
+  },
+  "1cc75f67": {
+   "rgb": "#e8dace",
+   "set": "7a15dc78",
+   "share": 0.11,
+   "npcs": 1
+  },
+  "58013b10": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.19,
+   "npcs": 1
+  },
+  "a660ad78": {
+   "rgb": "#624737",
+   "set": "46bc3ffd",
+   "share": 0.1,
+   "npcs": 1
+  },
+  "c45d0502": {
+   "rgb": "#402013",
+   "set": "5f5f7a51",
+   "share": 0.17,
+   "npcs": 1
+  },
+  "ca8e05c5": {
+   "rgb": "#851d1b",
+   "set": "5d2a7089",
+   "share": 0.14,
+   "npcs": 1
+  },
+  "349aefe7": {
+   "rgb": "#71503a",
+   "set": "60bd5913",
+   "share": 0.22,
+   "npcs": 1
+  }
+ },
+ "jason": {
+  "776b20b8": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.15,
+   "npcs": 276
+  },
+  "72c83830": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.15,
+   "npcs": 665
+  },
+  "df818bb1": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.41,
+   "npcs": 101
+  },
+  "ab69479f": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.61,
+   "npcs": 89
+  },
+  "876cb516": {
+   "rgb": "#9e8767",
+   "set": "80880ac3",
+   "share": 0.5,
+   "npcs": 2
+  },
+  "b2a35a53": {
+   "rgb": "#9e8767",
+   "set": "80880ac3",
+   "share": 0.5,
+   "npcs": 2
+  },
+  "74aa0218": {
+   "rgb": "#9e8767",
+   "set": "80880ac3",
+   "share": 0.82,
+   "npcs": 9
+  },
+  "d0520e29": {
+   "rgb": "#222221",
+   "set": "65a45396",
+   "share": 0.07,
+   "npcs": 31
+  },
+  "050f3a99": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.16,
+   "npcs": 25
+  },
+  "eb762d2b": {
+   "rgb": "#826349",
+   "set": "12f4d85b",
+   "share": 1.0,
+   "npcs": 4
+  },
+  "d070f933": {
+   "rgb": "#826349",
+   "set": "12f4d85b",
+   "share": 0.2,
+   "npcs": 5
+  },
+  "8975fffc": {
+   "rgb": "#291b17",
+   "set": "54ac0d8c",
+   "share": 0.55,
+   "npcs": 20
+  },
+  "28ebd56c": {
+   "rgb": "#261e1a",
+   "set": "cbd47bdb",
+   "share": 0.13,
+   "npcs": 42
+  },
+  "58ee7555": {
+   "rgb": "#451c0e",
+   "set": "16af14ad",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "103632d5": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.37,
+   "npcs": 79
+  },
+  "4f9d2c83": {
+   "rgb": "#353032",
+   "set": "725c6ca9",
+   "share": 0.75,
+   "npcs": 1
+  },
+  "78854c11": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.17,
+   "npcs": 15
+  },
+  "5e3feadc": {
+   "rgb": "#353032",
+   "set": "725c6ca9",
+   "share": 0.23,
+   "npcs": 9
+  },
+  "d9586304": {
+   "rgb": "#9b8978",
+   "set": "25d4fd66",
+   "share": 0.13,
+   "npcs": 10
+  },
+  "7d421a7b": {
+   "rgb": "#9b8978",
+   "set": "25d4fd66",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "b5e47121": {
+   "rgb": "#9b8978",
+   "set": "25d4fd66",
+   "share": 0.2,
+   "npcs": 5
+  },
+  "1aa4451f": {
+   "rgb": "#2f2825",
+   "set": "babff20a",
+   "share": 0.33,
+   "npcs": 10
+  },
+  "62ee0203": {
+   "rgb": "#4b3c2d",
+   "set": "17cf8fa7",
+   "share": 0.15,
+   "npcs": 7
+  },
+  "223e94e7": {
+   "rgb": "#2f2825",
+   "set": "babff20a",
+   "share": 0.36,
+   "npcs": 14
+  },
+  "9d88deea": {
+   "rgb": "#6f5d55",
+   "set": "864eea79",
+   "share": 0.33,
+   "npcs": 3
+  },
+  "c45d0502": {
+   "rgb": "#6f5d55",
+   "set": "864eea79",
+   "share": 1.0,
+   "npcs": 3
+  },
+  "5a41fc0c": {
+   "rgb": "#5c4e41",
+   "set": "e7c1a49b",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "0df7094d": {
+   "rgb": "#5c4e41",
+   "set": "e7c1a49b",
+   "share": 0.5,
+   "npcs": 3
+  },
+  "9a1ed62c": {
+   "rgb": "#5c4e41",
+   "set": "e7c1a49b",
+   "share": 0.39,
+   "npcs": 7
+  },
+  "c38d5f6c": {
+   "rgb": "#5d4937",
+   "set": "f50f1c94",
+   "share": 0.42,
+   "npcs": 5
+  },
+  "5f9c6128": {
+   "rgb": "#51443b",
+   "set": "4c5cedd0",
+   "share": 0.29,
+   "npcs": 25
+  },
+  "6afda650": {
+   "rgb": "#51443b",
+   "set": "4c5cedd0",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "5a7512d7": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.24,
+   "npcs": 13
+  },
+  "f97bb107": {
+   "rgb": "#5d4937",
+   "set": "f50f1c94",
+   "share": 0.16,
+   "npcs": 7
+  },
+  "ef374419": {
+   "rgb": "#553a2c",
+   "set": "feb6d7c3",
+   "share": 0.3,
+   "npcs": 8
+  },
+  "38c92bd2": {
+   "rgb": "#d8bd97",
+   "set": "56ade087",
+   "share": 1.0,
+   "npcs": 7
+  },
+  "bdbfef4d": {
+   "rgb": "#28211c",
+   "set": "3f54fb32",
+   "share": 0.35,
+   "npcs": 7
+  },
+  "7f54f0a2": {
+   "rgb": "#573f2f",
+   "set": "39e6ba7f",
+   "share": 0.11,
+   "npcs": 9
+  },
+  "6450ef5d": {
+   "rgb": "#573f2f",
+   "set": "39e6ba7f",
+   "share": 1.0,
+   "npcs": 5
+  },
+  "6b7d18f7": {
+   "rgb": "#242322",
+   "set": "1cf8c592",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "0e4734dc": {
+   "rgb": "#242322",
+   "set": "1cf8c592",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "bb3ddf58": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.31,
+   "npcs": 42
+  },
+  "fd024a4f": {
+   "rgb": "#7f5d49",
+   "set": "6150f526",
+   "share": 0.95,
+   "npcs": 1
+  },
+  "ac1013aa": {
+   "rgb": "#7f5d49",
+   "set": "6150f526",
+   "share": 0.95,
+   "npcs": 1
+  },
+  "8bbd4049": {
+   "rgb": "#7f5d49",
+   "set": "6150f526",
+   "share": 0.95,
+   "npcs": 1
+  },
+  "c0bafbc4": {
+   "rgb": "#7f5d49",
+   "set": "6150f526",
+   "share": 0.95,
+   "npcs": 1
+  },
+  "5962bdbf": {
+   "rgb": "#7f5d49",
+   "set": "6150f526",
+   "share": 0.48,
+   "npcs": 2
+  },
+  "87642d5e": {
+   "rgb": "#7f5d49",
+   "set": "6150f526",
+   "share": 0.49,
+   "npcs": 7
+  },
+  "47229802": {
+   "rgb": "#988a7e",
+   "set": "cb278abf",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "0461e5d9": {
+   "rgb": "#988a7e",
+   "set": "cb278abf",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "b39234fb": {
+   "rgb": "#988a7e",
+   "set": "cb278abf",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "1e6a9422": {
+   "rgb": "#988a7e",
+   "set": "cb278abf",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "18dae6d3": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.26,
+   "npcs": 4
+  },
+  "b76f02a7": {
+   "rgb": "#71503a",
+   "set": "60bd5913",
+   "share": 0.19,
+   "npcs": 7
+  },
+  "92b45210": {
+   "rgb": "#644830",
+   "set": "a45ceec0",
+   "share": 0.41,
+   "npcs": 3
+  },
+  "b894d7ad": {
+   "rgb": "#644830",
+   "set": "a45ceec0",
+   "share": 0.39,
+   "npcs": 4
+  },
+  "e2390cb8": {
+   "rgb": "#644830",
+   "set": "a45ceec0",
+   "share": 0.2,
+   "npcs": 5
+  },
+  "18828ac8": {
+   "rgb": "#644830",
+   "set": "a45ceec0",
+   "share": 0.5,
+   "npcs": 2
+  },
+  "2df8576d": {
+   "rgb": "#9a918a",
+   "set": "5792396f",
+   "share": 0.34,
+   "npcs": 11
+  },
+  "90fbea5e": {
+   "rgb": "#9a918a",
+   "set": "5792396f",
+   "share": 0.36,
+   "npcs": 6
+  },
+  "f747aead": {
+   "rgb": "#46332c",
+   "set": "110b4422",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "25931df4": {
+   "rgb": "#291b17",
+   "set": "54ac0d8c",
+   "share": 0.14,
+   "npcs": 13
+  },
+  "4ad582bc": {
+   "rgb": "#261e1a",
+   "set": "cbd47bdb",
+   "share": 0.36,
+   "npcs": 40
+  },
+  "1d9859d7": {
+   "rgb": "#51443b",
+   "set": "4c5cedd0",
+   "share": 0.11,
+   "npcs": 13
+  },
+  "591fea78": {
+   "rgb": "#724f39",
+   "set": "61b50a1f",
+   "share": 0.25,
+   "npcs": 4
+  },
+  "ec706d15": {
+   "rgb": "#724f39",
+   "set": "61b50a1f",
+   "share": 0.21,
+   "npcs": 5
+  },
+  "1589d1b8": {
+   "rgb": "#724f39",
+   "set": "61b50a1f",
+   "share": 0.83,
+   "npcs": 3
+  },
+  "23713406": {
+   "rgb": "#6f492e",
+   "set": "789d310f",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "b5617cb0": {
+   "rgb": "#6f492e",
+   "set": "789d310f",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "22d3d80e": {
+   "rgb": "#6f492e",
+   "set": "789d310f",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "e3e57682": {
+   "rgb": "#291b17",
+   "set": "54ac0d8c",
+   "share": 0.16,
+   "npcs": 9
+  },
+  "ec1cd8a7": {
+   "rgb": "#957858",
+   "set": "9aa614ac",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "e064abca": {
+   "rgb": "#957858",
+   "set": "9aa614ac",
+   "share": 0.34,
+   "npcs": 4
+  },
+  "f2be73b4": {
+   "rgb": "#51443b",
+   "set": "4c5cedd0",
+   "share": 0.14,
+   "npcs": 20
+  },
+  "8f9dac59": {
+   "rgb": "#5d4937",
+   "set": "f50f1c94",
+   "share": 0.17,
+   "npcs": 9
+  },
+  "dc928f64": {
+   "rgb": "#5d4937",
+   "set": "f50f1c94",
+   "share": 0.45,
+   "npcs": 18
+  },
+  "4165d6b0": {
+   "rgb": "#5d4937",
+   "set": "f50f1c94",
+   "share": 0.38,
+   "npcs": 3
+  },
+  "363521fc": {
+   "rgb": "#5d4937",
+   "set": "f50f1c94",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "a8f64e35": {
+   "rgb": "#362f28",
+   "set": "f74ecc63",
+   "share": 0.21,
+   "npcs": 26
+  },
+  "91440f9c": {
+   "rgb": "#362f28",
+   "set": "f74ecc63",
+   "share": 0.31,
+   "npcs": 5
+  },
+  "673d53a3": {
+   "rgb": "#725b47",
+   "set": "75df9171",
+   "share": 0.55,
+   "npcs": 4
+  },
+  "31df6fc8": {
+   "rgb": "#77685b",
+   "set": "ea2699fa",
+   "share": 0.19,
+   "npcs": 6
+  },
+  "fdb02bb3": {
+   "rgb": "#82756a",
+   "set": "03ce4d49",
+   "share": 0.18,
+   "npcs": 9
+  },
+  "51093fd5": {
+   "rgb": "#e8dace",
+   "set": "7a15dc78",
+   "share": 0.33,
+   "npcs": 3
+  },
+  "4ba1da43": {
+   "rgb": "#e8dace",
+   "set": "7a15dc78",
+   "share": 0.5,
+   "npcs": 2
+  },
+  "38e0f1cd": {
+   "rgb": "#e8dace",
+   "set": "7a15dc78",
+   "share": 0.62,
+   "npcs": 4
+  },
+  "e19e46dd": {
+   "rgb": "#e8dace",
+   "set": "7a15dc78",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "465e2f0d": {
+   "rgb": "#422e20",
+   "set": "ce38b410",
+   "share": 0.38,
+   "npcs": 4
+  },
+  "97986d28": {
+   "rgb": "#422e20",
+   "set": "ce38b410",
+   "share": 0.54,
+   "npcs": 2
+  },
+  "5d6fa9ce": {
+   "rgb": "#bc9471",
+   "set": "2b56ebc3",
+   "share": 1.0,
+   "npcs": 2
+  },
+  "357be307": {
+   "rgb": "#261e1a",
+   "set": "cbd47bdb",
+   "share": 0.15,
+   "npcs": 39
+  },
+  "149c94e2": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.46,
+   "npcs": 9
+  },
+  "a28c33ff": {
+   "rgb": "#28211c",
+   "set": "3f54fb32",
+   "share": 0.15,
+   "npcs": 23
+  },
+  "4e3472a2": {
+   "rgb": "#725944",
+   "set": "58a8e3c2",
+   "share": 0.31,
+   "npcs": 10
+  },
+  "0a2d00a2": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.17,
+   "npcs": 48
+  },
+  "1da64227": {
+   "rgb": "#3c3732",
+   "set": "b22829fe",
+   "share": 0.3,
+   "npcs": 10
+  },
+  "4ade7de9": {
+   "rgb": "#3c3732",
+   "set": "b22829fe",
+   "share": 0.42,
+   "npcs": 5
+  },
+  "98230ca2": {
+   "rgb": "#3c3732",
+   "set": "b22829fe",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "8674f995": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.15,
+   "npcs": 20
+  },
+  "d7b4e0e3": {
+   "rgb": "#6a5c4d",
+   "set": "29bd05eb",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "4b81ed1d": {
+   "rgb": "#6a5c4d",
+   "set": "29bd05eb",
+   "share": 0.66,
+   "npcs": 5
+  },
+  "1b8faf37": {
+   "rgb": "#291b17",
+   "set": "54ac0d8c",
+   "share": 0.13,
+   "npcs": 18
+  },
+  "a5a47d2a": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.1,
+   "npcs": 15
+  },
+  "3b586fb0": {
+   "rgb": "#261e1a",
+   "set": "cbd47bdb",
+   "share": 0.25,
+   "npcs": 5
+  },
+  "1d123324": {
+   "rgb": "#362f28",
+   "set": "f74ecc63",
+   "share": 0.14,
+   "npcs": 10
+  },
+  "fe93eaac": {
+   "rgb": "#5d4937",
+   "set": "f50f1c94",
+   "share": 0.34,
+   "npcs": 3
+  },
+  "8500784b": {
+   "rgb": "#724f39",
+   "set": "61b50a1f",
+   "share": 0.25,
+   "npcs": 4
+  },
+  "bf66e44a": {
+   "rgb": "#7f766f",
+   "set": "04b62112",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "534012c7": {
+   "rgb": "#2f2825",
+   "set": "babff20a",
+   "share": 0.09,
+   "npcs": 19
+  },
+  "5c92b3ba": {
+   "rgb": "#5d4937",
+   "set": "f50f1c94",
+   "share": 0.16,
+   "npcs": 7
+  },
+  "b2320621": {
+   "rgb": "#9e8767",
+   "set": "80880ac3",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "cbc0aa27": {
+   "rgb": "#9e8767",
+   "set": "80880ac3",
+   "share": 0.5,
+   "npcs": 2
+  },
+  "c956173f": {
+   "rgb": "#9e8767",
+   "set": "80880ac3",
+   "share": 0.52,
+   "npcs": 2
+  },
+  "60093346": {
+   "rgb": "#5f513d",
+   "set": "926162cb",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "502ea6a1": {
+   "rgb": "#222221",
+   "set": "65a45396",
+   "share": 1.0,
+   "npcs": 4
+  },
+  "f6e83af8": {
+   "rgb": "#222221",
+   "set": "65a45396",
+   "share": 1.0,
+   "npcs": 2
+  },
+  "23d3427e": {
+   "rgb": "#222221",
+   "set": "65a45396",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "9140d9c9": {
+   "rgb": "#e5e5e5",
+   "set": "c3d8f03f",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "95f0986f": {
+   "rgb": "#e5e5e5",
+   "set": "c3d8f03f",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "e231d913": {
+   "rgb": "#e5e5e5",
+   "set": "c3d8f03f",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "62cf44c4": {
+   "rgb": "#e5e5e5",
+   "set": "c3d8f03f",
+   "share": 0.56,
+   "npcs": 4
+  },
+  "dab963cb": {
+   "rgb": "#e5e5e5",
+   "set": "c3d8f03f",
+   "share": 0.37,
+   "npcs": 3
+  },
+  "ff1eeb7f": {
+   "rgb": "#82756a",
+   "set": "03ce4d49",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "076fa456": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.2,
+   "npcs": 29
+  },
+  "88d51887": {
+   "rgb": "#82756a",
+   "set": "03ce4d49",
+   "share": 0.23,
+   "npcs": 15
+  },
+  "0f5a6f23": {
+   "rgb": "#28211c",
+   "set": "3f54fb32",
+   "share": 0.37,
+   "npcs": 47
+  },
+  "c658913f": {
+   "rgb": "#3e2b22",
+   "set": "0627ec50",
+   "share": 0.55,
+   "npcs": 4
+  },
+  "17d9d975": {
+   "rgb": "#3e2b22",
+   "set": "0627ec50",
+   "share": 0.42,
+   "npcs": 5
+  },
+  "6c826435": {
+   "rgb": "#a0bfc9",
+   "set": "aa2021fa",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "170d3f15": {
+   "rgb": "#a0bfc9",
+   "set": "aa2021fa",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "207f6731": {
+   "rgb": "#977e61",
+   "set": "c0bb3f4b",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "5dc0b0f3": {
+   "rgb": "#977e61",
+   "set": "c0bb3f4b",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "45225f28": {
+   "rgb": "#977e61",
+   "set": "c0bb3f4b",
+   "share": 0.76,
+   "npcs": 4
+  },
+  "dca48b1a": {
+   "rgb": "#67564d",
+   "set": "6e56f47b",
+   "share": 0.74,
+   "npcs": 3
+  },
+  "b0d52151": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.37,
+   "npcs": 6
+  },
+  "6fb62f8b": {
+   "rgb": "#937f67",
+   "set": "09864665",
+   "share": 0.61,
+   "npcs": 3
+  },
+  "86a7188e": {
+   "rgb": "#937f67",
+   "set": "09864665",
+   "share": 0.35,
+   "npcs": 3
+  },
+  "72dbc7ba": {
+   "rgb": "#e5e5e5",
+   "set": "c3d8f03f",
+   "share": 0.5,
+   "npcs": 1
+  },
+  "7cf7e4d7": {
+   "rgb": "#bfa998",
+   "set": "d5c4ece4",
+   "share": 0.3,
+   "npcs": 2
+  },
+  "6c3f1c5e": {
+   "rgb": "#e5e5e5",
+   "set": "c3d8f03f",
+   "share": 0.5,
+   "npcs": 1
+  },
+  "89551808": {
+   "rgb": "#e5e5e5",
+   "set": "c3d8f03f",
+   "share": 0.5,
+   "npcs": 1
+  },
+  "b5256ed9": {
+   "rgb": "#4b3c2d",
+   "set": "17cf8fa7",
+   "share": 0.67,
+   "npcs": 9
+  },
+  "589b1de2": {
+   "rgb": "#28211c",
+   "set": "3f54fb32",
+   "share": 0.19,
+   "npcs": 39
+  },
+  "73377389": {
+   "rgb": "#55392b",
+   "set": "d08c7b6f",
+   "share": 0.5,
+   "npcs": 2
+  },
+  "5652400b": {
+   "rgb": "#55392b",
+   "set": "d08c7b6f",
+   "share": 0.5,
+   "npcs": 2
+  },
+  "9d70208c": {
+   "rgb": "#55392b",
+   "set": "d08c7b6f",
+   "share": 0.42,
+   "npcs": 15
+  },
+  "4e2e16f1": {
+   "rgb": "#55392b",
+   "set": "d08c7b6f",
+   "share": 0.25,
+   "npcs": 11
+  },
+  "ab416126": {
+   "rgb": "#7b746f",
+   "set": "7f276abc",
+   "share": 0.26,
+   "npcs": 6
+  },
+  "a0f8c74e": {
+   "rgb": "#7b746f",
+   "set": "7f276abc",
+   "share": 0.51,
+   "npcs": 2
+  },
+  "51d3c597": {
+   "rgb": "#655143",
+   "set": "39fc490f",
+   "share": 0.25,
+   "npcs": 8
+  },
+  "e408d649": {
+   "rgb": "#725b47",
+   "set": "75df9171",
+   "share": 0.14,
+   "npcs": 8
+  },
+  "e70bde7e": {
+   "rgb": "#725b42",
+   "set": "40a86a77",
+   "share": 0.95,
+   "npcs": 1
+  },
+  "ad532c3b": {
+   "rgb": "#725b42",
+   "set": "40a86a77",
+   "share": 0.19,
+   "npcs": 5
+  },
+  "7ba530fa": {
+   "rgb": "#725b42",
+   "set": "40a86a77",
+   "share": 0.25,
+   "npcs": 4
+  },
+  "e6303cba": {
+   "rgb": "#725b42",
+   "set": "40a86a77",
+   "share": 0.48,
+   "npcs": 2
+  },
+  "77754091": {
+   "rgb": "#67564d",
+   "set": "6e56f47b",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "c0ac8cfa": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.16,
+   "npcs": 20
+  },
+  "afe324f1": {
+   "rgb": "#77685b",
+   "set": "ea2699fa",
+   "share": 0.18,
+   "npcs": 8
+  },
+  "251f4a05": {
+   "rgb": "#77685b",
+   "set": "ea2699fa",
+   "share": 0.18,
+   "npcs": 8
+  },
+  "9a4ebb7a": {
+   "rgb": "#77685b",
+   "set": "ea2699fa",
+   "share": 0.37,
+   "npcs": 8
+  },
+  "ee6d4508": {
+   "rgb": "#77685b",
+   "set": "ea2699fa",
+   "share": 0.18,
+   "npcs": 8
+  },
+  "66246e1c": {
+   "rgb": "#b39664",
+   "set": "ed21697a",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "6ca588c4": {
+   "rgb": "#b39664",
+   "set": "ed21697a",
+   "share": 0.5,
+   "npcs": 2
+  },
+  "69e79daa": {
+   "rgb": "#b39664",
+   "set": "ed21697a",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "574c8d92": {
+   "rgb": "#977e61",
+   "set": "c0bb3f4b",
+   "share": 0.25,
+   "npcs": 4
+  },
+  "1c74c008": {
+   "rgb": "#9d8c7b",
+   "set": "c8f7c3ad",
+   "share": 0.25,
+   "npcs": 3
+  },
+  "1d6997e8": {
+   "rgb": "#9d8c7b",
+   "set": "c8f7c3ad",
+   "share": 0.19,
+   "npcs": 4
+  },
+  "d66b4ccc": {
+   "rgb": "#9d8c7b",
+   "set": "c8f7c3ad",
+   "share": 0.25,
+   "npcs": 3
+  },
+  "74d2eeff": {
+   "rgb": "#9d8c7b",
+   "set": "c8f7c3ad",
+   "share": 0.38,
+   "npcs": 2
+  },
+  "52e0faa5": {
+   "rgb": "#61503e",
+   "set": "8dfb59cc",
+   "share": 0.94,
+   "npcs": 3
+  },
+  "19fd08ee": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "94693412": {
+   "rgb": "#553a2c",
+   "set": "feb6d7c3",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "b4bec5d9": {
+   "rgb": "#ab917b",
+   "set": "5fbeaa77",
+   "share": 0.35,
+   "npcs": 3
+  },
+  "f887f43c": {
+   "rgb": "#ab917b",
+   "set": "5fbeaa77",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "9c2908bd": {
+   "rgb": "#ab917b",
+   "set": "5fbeaa77",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "dba8f0c3": {
+   "rgb": "#ab917b",
+   "set": "5fbeaa77",
+   "share": 0.5,
+   "npcs": 2
+  },
+  "b729b424": {
+   "rgb": "#6f5d55",
+   "set": "864eea79",
+   "share": 0.13,
+   "npcs": 8
+  },
+  "a4803d21": {
+   "rgb": "#ab917b",
+   "set": "5fbeaa77",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "c7c55c52": {
+   "rgb": "#291b17",
+   "set": "54ac0d8c",
+   "share": 1.0,
+   "npcs": 2
+  },
+  "1baf0481": {
+   "rgb": "#222221",
+   "set": "65a45396",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "38667aa0": {
+   "rgb": "#39261c",
+   "set": "4196479c",
+   "share": 0.23,
+   "npcs": 10
+  },
+  "8b9291f9": {
+   "rgb": "#604b39",
+   "set": "4326a858",
+   "share": 0.26,
+   "npcs": 3
+  },
+  "54fb890d": {
+   "rgb": "#604b39",
+   "set": "4326a858",
+   "share": 0.73,
+   "npcs": 1
+  },
+  "02f45b60": {
+   "rgb": "#604b39",
+   "set": "4326a858",
+   "share": 0.62,
+   "npcs": 3
+  },
+  "f3efd839": {
+   "rgb": "#604b39",
+   "set": "4326a858",
+   "share": 0.38,
+   "npcs": 2
+  },
+  "3a06ad94": {
+   "rgb": "#6a5c4d",
+   "set": "29bd05eb",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "c9e18e11": {
+   "rgb": "#6a5c4d",
+   "set": "29bd05eb",
+   "share": 0.55,
+   "npcs": 2
+  },
+  "0350f771": {
+   "rgb": "#6a5c4d",
+   "set": "29bd05eb",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "1359dc9b": {
+   "rgb": "#483931",
+   "set": "caf0a87c",
+   "share": 0.21,
+   "npcs": 5
+  },
+  "336b0bed": {
+   "rgb": "#483931",
+   "set": "caf0a87c",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "c67859d7": {
+   "rgb": "#483931",
+   "set": "caf0a87c",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "391fc25f": {
+   "rgb": "#a88e74",
+   "set": "ffc3b2e0",
+   "share": 0.7,
+   "npcs": 3
+  },
+  "53b24afb": {
+   "rgb": "#4b3c2d",
+   "set": "17cf8fa7",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "a8faa208": {
+   "rgb": "#51443b",
+   "set": "4c5cedd0",
+   "share": 0.13,
+   "npcs": 22
+  },
+  "e761aee4": {
+   "rgb": "#4a2d1e",
+   "set": "2d578d2d",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "0a792bdf": {
+   "rgb": "#4a2d1e",
+   "set": "2d578d2d",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "dbeee6ed": {
+   "rgb": "#4a2d1e",
+   "set": "2d578d2d",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "213712d7": {
+   "rgb": "#a28877",
+   "set": "b3fc5281",
+   "share": 0.43,
+   "npcs": 3
+  },
+  "4c31d634": {
+   "rgb": "#676760",
+   "set": "cccddf76",
+   "share": 0.5,
+   "npcs": 2
+  },
+  "57bf890b": {
+   "rgb": "#676760",
+   "set": "cccddf76",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "4a6641bf": {
+   "rgb": "#676760",
+   "set": "cccddf76",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "6378c162": {
+   "rgb": "#77685b",
+   "set": "ea2699fa",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "0b1f610d": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.18,
+   "npcs": 16
+  },
+  "6beb4346": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.28,
+   "npcs": 8
+  },
+  "722a3c53": {
+   "rgb": "#e5e5e5",
+   "set": "c3d8f03f",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "0b0f99bf": {
+   "rgb": "#9a918a",
+   "set": "5792396f",
+   "share": 0.35,
+   "npcs": 3
+  },
+  "cb53c6fb": {
+   "rgb": "#9a918a",
+   "set": "5792396f",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "9b3f4a48": {
+   "rgb": "#604b39",
+   "set": "4326a858",
+   "share": 0.25,
+   "npcs": 4
+  },
+  "e2017db1": {
+   "rgb": "#604b39",
+   "set": "4326a858",
+   "share": 0.34,
+   "npcs": 3
+  },
+  "4f5713bc": {
+   "rgb": "#604b39",
+   "set": "4326a858",
+   "share": 0.5,
+   "npcs": 2
+  },
+  "ba455f95": {
+   "rgb": "#9a7352",
+   "set": "c7a0b70b",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "805defa3": {
+   "rgb": "#28211c",
+   "set": "3f54fb32",
+   "share": 0.15,
+   "npcs": 11
+  },
+  "e272209f": {
+   "rgb": "#71503a",
+   "set": "60bd5913",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "6701f054": {
+   "rgb": "#71503a",
+   "set": "60bd5913",
+   "share": 0.36,
+   "npcs": 8
+  },
+  "d109b648": {
+   "rgb": "#71503a",
+   "set": "60bd5913",
+   "share": 0.22,
+   "npcs": 6
+  },
+  "567b2746": {
+   "rgb": "#4a3729",
+   "set": "067696a2",
+   "share": 0.34,
+   "npcs": 3
+  },
+  "a0230adc": {
+   "rgb": "#4a3729",
+   "set": "067696a2",
+   "share": 0.39,
+   "npcs": 3
+  },
+  "7cab28cf": {
+   "rgb": "#422e20",
+   "set": "ce38b410",
+   "share": 0.75,
+   "npcs": 1
+  },
+  "928cc706": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.1,
+   "npcs": 11
+  },
+  "8514baa2": {
+   "rgb": "#291b17",
+   "set": "54ac0d8c",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "87d44a2f": {
+   "rgb": "#5d4937",
+   "set": "f50f1c94",
+   "share": 0.34,
+   "npcs": 3
+  },
+  "304eff48": {
+   "rgb": "#513a2b",
+   "set": "c000179f",
+   "share": 0.17,
+   "npcs": 4
+  },
+  "09df3d80": {
+   "rgb": "#4b3c2d",
+   "set": "17cf8fa7",
+   "share": 0.33,
+   "npcs": 4
+  },
+  "91aa6ca1": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.1,
+   "npcs": 6
+  },
+  "5d43dcd8": {
+   "rgb": "#54402c",
+   "set": "5347be28",
+   "share": 0.19,
+   "npcs": 2
+  },
+  "eb2c1468": {
+   "rgb": "#573f2f",
+   "set": "39e6ba7f",
+   "share": 0.25,
+   "npcs": 4
+  },
+  "0e871524": {
+   "rgb": "#dac7b9",
+   "set": "556e174a",
+   "share": 0.55,
+   "npcs": 2
+  },
+  "7f1708d2": {
+   "rgb": "#dac7b9",
+   "set": "556e174a",
+   "share": 0.4,
+   "npcs": 3
+  },
+  "f4777d9e": {
+   "rgb": "#e8dace",
+   "set": "7a15dc78",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "465593c9": {
+   "rgb": "#e8dace",
+   "set": "7a15dc78",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "f0c8e532": {
+   "rgb": "#e8dace",
+   "set": "7a15dc78",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "87ffd12c": {
+   "rgb": "#5d4b3a",
+   "set": "9d42e912",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "c0b9c835": {
+   "rgb": "#5d4b3a",
+   "set": "9d42e912",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "c49c034b": {
+   "rgb": "#71503a",
+   "set": "60bd5913",
+   "share": 0.4,
+   "npcs": 3
+  },
+  "e6fd66bd": {
+   "rgb": "#476470",
+   "set": "8f6da88e",
+   "share": 0.56,
+   "npcs": 2
+  },
+  "4db229af": {
+   "rgb": "#563c30",
+   "set": "647c39f2",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "bd591c96": {
+   "rgb": "#4b3c2d",
+   "set": "17cf8fa7",
+   "share": 0.27,
+   "npcs": 4
+  },
+  "0a3f3267": {
+   "rgb": "#8d744e",
+   "set": "adb95399",
+   "share": 0.83,
+   "npcs": 1
+  },
+  "256ce3f8": {
+   "rgb": "#8d744e",
+   "set": "adb95399",
+   "share": 0.83,
+   "npcs": 1
+  },
+  "366e8549": {
+   "rgb": "#8d744e",
+   "set": "adb95399",
+   "share": 0.42,
+   "npcs": 2
+  },
+  "539cfb1e": {
+   "rgb": "#804f37",
+   "set": "42803290",
+   "share": 0.4,
+   "npcs": 2
+  },
+  "b431271b": {
+   "rgb": "#804f37",
+   "set": "42803290",
+   "share": 0.8,
+   "npcs": 1
+  },
+  "94f06db8": {
+   "rgb": "#804f37",
+   "set": "42803290",
+   "share": 0.64,
+   "npcs": 3
+  },
+  "2a47de63": {
+   "rgb": "#31261d",
+   "set": "334a2af8",
+   "share": 0.32,
+   "npcs": 13
+  },
+  "69142930": {
+   "rgb": "#46403c",
+   "set": "7c44fe73",
+   "share": 0.67,
+   "npcs": 1
+  },
+  "9697ae25": {
+   "rgb": "#46403c",
+   "set": "7c44fe73",
+   "share": 0.67,
+   "npcs": 1
+  },
+  "3a302ee8": {
+   "rgb": "#51443b",
+   "set": "4c5cedd0",
+   "share": 0.5,
+   "npcs": 2
+  },
+  "e9cb5824": {
+   "rgb": "#48341e",
+   "set": "e187230f",
+   "share": 0.75,
+   "npcs": 2
+  },
+  "079dd781": {
+   "rgb": "#7f5d49",
+   "set": "6150f526",
+   "share": 0.52,
+   "npcs": 2
+  },
+  "52e8ff94": {
+   "rgb": "#7f5d49",
+   "set": "6150f526",
+   "share": 0.9,
+   "npcs": 1
+  },
+  "8fe8fc76": {
+   "rgb": "#71706a",
+   "set": "f10b4e6a",
+   "share": 0.12,
+   "npcs": 7
+  },
+  "58493b33": {
+   "rgb": "#71706a",
+   "set": "f10b4e6a",
+   "share": 0.33,
+   "npcs": 10
+  },
+  "92d599cc": {
+   "rgb": "#9a918a",
+   "set": "5792396f",
+   "share": 0.15,
+   "npcs": 5
+  },
+  "b5db584b": {
+   "rgb": "#544e4b",
+   "set": "3a397cfd",
+   "share": 0.15,
+   "npcs": 4
+  },
+  "253b45b4": {
+   "rgb": "#71706a",
+   "set": "f10b4e6a",
+   "share": 0.12,
+   "npcs": 1
+  },
+  "88bc34bb": {
+   "rgb": "#624737",
+   "set": "46bc3ffd",
+   "share": 0.09,
+   "npcs": 2
+  },
+  "d6d0a8e0": {
+   "rgb": "#261e1a",
+   "set": "cbd47bdb",
+   "share": 0.17,
+   "npcs": 6
+  },
+  "dfbb0f94": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.14,
+   "npcs": 5
+  },
+  "8b8a0134": {
+   "rgb": "#55392b",
+   "set": "d08c7b6f",
+   "share": 0.12,
+   "npcs": 7
+  },
+  "f792f3b8": {
+   "rgb": "#55392b",
+   "set": "d08c7b6f",
+   "share": 0.09,
+   "npcs": 3
+  },
+  "9d80c5a5": {
+   "rgb": "#555450",
+   "set": "00d1edf7",
+   "share": 0.13,
+   "npcs": 5
+  },
+  "0a6b8cf1": {
+   "rgb": "#261e1a",
+   "set": "cbd47bdb",
+   "share": 0.15,
+   "npcs": 4
+  },
+  "0dd7d3d0": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.33,
+   "npcs": 1
+  },
+  "018ec847": {
+   "rgb": "#82756a",
+   "set": "03ce4d49",
+   "share": 0.12,
+   "npcs": 8
+  },
+  "5c55e5c7": {
+   "rgb": "#827469",
+   "set": "fbd23d51",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "9cbf4241": {
+   "rgb": "#827469",
+   "set": "fbd23d51",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "e57251c0": {
+   "rgb": "#827469",
+   "set": "fbd23d51",
+   "share": 0.41,
+   "npcs": 4
+  },
+  "c045066d": {
+   "rgb": "#827469",
+   "set": "fbd23d51",
+   "share": 0.41,
+   "npcs": 3
+  },
+  "ee0c5860": {
+   "rgb": "#261e1a",
+   "set": "cbd47bdb",
+   "share": 0.15,
+   "npcs": 2
+  },
+  "728ed22e": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.11,
+   "npcs": 5
+  },
+  "dcca27f9": {
+   "rgb": "#2f2825",
+   "set": "babff20a",
+   "share": 0.08,
+   "npcs": 2
+  },
+  "1a3985c4": {
+   "rgb": "#8c725f",
+   "set": "d38f6249",
+   "share": 0.14,
+   "npcs": 3
+  },
+  "d68dbb53": {
+   "rgb": "#261e1a",
+   "set": "cbd47bdb",
+   "share": 0.29,
+   "npcs": 3
+  },
+  "cde06bd3": {
+   "rgb": "#31261d",
+   "set": "334a2af8",
+   "share": 0.26,
+   "npcs": 4
+  },
+  "c7db88bc": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.11,
+   "npcs": 2
+  },
+  "5fa32a4d": {
+   "rgb": "#8c725f",
+   "set": "d38f6249",
+   "share": 0.15,
+   "npcs": 3
+  },
+  "96102634": {
+   "rgb": "#28211c",
+   "set": "3f54fb32",
+   "share": 0.25,
+   "npcs": 1
+  },
+  "92b7a51e": {
+   "rgb": "#28211c",
+   "set": "3f54fb32",
+   "share": 0.25,
+   "npcs": 1
+  },
+  "369f70d3": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.16,
+   "npcs": 6
+  },
+  "1cb92e5f": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.17,
+   "npcs": 1
+  },
+  "9ceefe09": {
+   "rgb": "#28211c",
+   "set": "3f54fb32",
+   "share": 0.54,
+   "npcs": 1
+  },
+  "c421bd5e": {
+   "rgb": "#82756a",
+   "set": "03ce4d49",
+   "share": 0.09,
+   "npcs": 7
+  },
+  "1849ac10": {
+   "rgb": "#b8a699",
+   "set": "ba6dff29",
+   "share": 0.12,
+   "npcs": 5
+  },
+  "f071da50": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.17,
+   "npcs": 2
+  },
+  "bdc5e48c": {
+   "rgb": "#4b3c2d",
+   "set": "17cf8fa7",
+   "share": 0.29,
+   "npcs": 1
+  },
+  "91cc472e": {
+   "rgb": "#422e20",
+   "set": "ce38b410",
+   "share": 0.25,
+   "npcs": 1
+  },
+  "c47d7538": {
+   "rgb": "#701e46",
+   "set": "a04bd40e",
+   "share": 0.14,
+   "npcs": 1
+  },
+  "88e74b7e": {
+   "rgb": "#2f2825",
+   "set": "babff20a",
+   "share": 0.14,
+   "npcs": 3
+  },
+  "7d4943df": {
+   "rgb": "#2f2825",
+   "set": "babff20a",
+   "share": 0.15,
+   "npcs": 3
+  },
+  "b43fb402": {
+   "rgb": "#28211c",
+   "set": "3f54fb32",
+   "share": 0.17,
+   "npcs": 1
+  },
+  "ad5d8095": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.27,
+   "npcs": 1
+  },
+  "23f90b61": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.23,
+   "npcs": 1
+  },
+  "b49a5d2b": {
+   "rgb": "#28211c",
+   "set": "3f54fb32",
+   "share": 0.2,
+   "npcs": 4
+  },
+  "1c3fb099": {
+   "rgb": "#28211c",
+   "set": "3f54fb32",
+   "share": 0.08,
+   "npcs": 7
+  },
+  "80428c99": {
+   "rgb": "#8c725f",
+   "set": "d38f6249",
+   "share": 0.16,
+   "npcs": 3
+  },
+  "a5c56a20": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.16,
+   "npcs": 8
+  },
+  "8e80cc7a": {
+   "rgb": "#725b47",
+   "set": "75df9171",
+   "share": 0.25,
+   "npcs": 1
+  },
+  "f6e5e7de": {
+   "rgb": "#261e1a",
+   "set": "cbd47bdb",
+   "share": 0.08,
+   "npcs": 4
+  },
+  "59f34c52": {
+   "rgb": "#261e1a",
+   "set": "cbd47bdb",
+   "share": 0.11,
+   "npcs": 3
+  },
+  "4b7c1460": {
+   "rgb": "#c2ab91",
+   "set": "9b357440",
+   "share": 0.15,
+   "npcs": 1
+  },
+  "34978b80": {
+   "rgb": "#513a2b",
+   "set": "c000179f",
+   "share": 0.17,
+   "npcs": 2
+  },
+  "9e10814c": {
+   "rgb": "#2f2825",
+   "set": "babff20a",
+   "share": 0.17,
+   "npcs": 2
+  },
+  "75fadfc4": {
+   "rgb": "#9b8978",
+   "set": "25d4fd66",
+   "share": 0.14,
+   "npcs": 1
+  },
+  "6222ad47": {
+   "rgb": "#9b8978",
+   "set": "25d4fd66",
+   "share": 0.14,
+   "npcs": 1
+  },
+  "d8813590": {
+   "rgb": "#7f5336",
+   "set": "f345c68c",
+   "share": 0.23,
+   "npcs": 3
+  },
+  "2bef0d70": {
+   "rgb": "#9b8978",
+   "set": "25d4fd66",
+   "share": 0.14,
+   "npcs": 1
+  },
+  "00236874": {
+   "rgb": "#82756a",
+   "set": "03ce4d49",
+   "share": 0.13,
+   "npcs": 11
+  },
+  "135d2681": {
+   "rgb": "#82756a",
+   "set": "03ce4d49",
+   "share": 0.13,
+   "npcs": 5
+  },
+  "9b1b5979": {
+   "rgb": "#353032",
+   "set": "725c6ca9",
+   "share": 0.12,
+   "npcs": 1
+  },
+  "55d37bfc": {
+   "rgb": "#5d4937",
+   "set": "f50f1c94",
+   "share": 0.53,
+   "npcs": 2
+  },
+  "a147389e": {
+   "rgb": "#804f37",
+   "set": "42803290",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "f81e24bf": {
+   "rgb": "#804f37",
+   "set": "42803290",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "e75593d5": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.36,
+   "npcs": 2
+  },
+  "2610cc2d": {
+   "rgb": "#e5e5e5",
+   "set": "c3d8f03f",
+   "share": 0.22,
+   "npcs": 2
+  },
+  "5b204000": {
+   "rgb": "#28211c",
+   "set": "3f54fb32",
+   "share": 0.18,
+   "npcs": 1
+  },
+  "09e06c7a": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.16,
+   "npcs": 2
+  },
+  "dd9aa7cd": {
+   "rgb": "#85847f",
+   "set": "2861d94e",
+   "share": 0.18,
+   "npcs": 6
+  },
+  "cffc053e": {
+   "rgb": "#6f5d55",
+   "set": "864eea79",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "49958176": {
+   "rgb": "#957858",
+   "set": "9aa614ac",
+   "share": 0.14,
+   "npcs": 1
+  },
+  "ad40fdc4": {
+   "rgb": "#28211c",
+   "set": "3f54fb32",
+   "share": 0.13,
+   "npcs": 2
+  },
+  "f1b28a0a": {
+   "rgb": "#725e48",
+   "set": "2c191ee4",
+   "share": 0.14,
+   "npcs": 3
+  },
+  "365bec7e": {
+   "rgb": "#82756a",
+   "set": "03ce4d49",
+   "share": 0.11,
+   "npcs": 5
+  },
+  "e5065dd5": {
+   "rgb": "#3c3732",
+   "set": "b22829fe",
+   "share": 0.2,
+   "npcs": 2
+  },
+  "f3166c0f": {
+   "rgb": "#9a918a",
+   "set": "5792396f",
+   "share": 0.14,
+   "npcs": 3
+  },
+  "30784b52": {
+   "rgb": "#28211c",
+   "set": "3f54fb32",
+   "share": 0.15,
+   "npcs": 2
+  },
+  "ce86a2f0": {
+   "rgb": "#82756a",
+   "set": "03ce4d49",
+   "share": 0.15,
+   "npcs": 3
+  },
+  "ef9e8f90": {
+   "rgb": "#827469",
+   "set": "fbd23d51",
+   "share": 0.18,
+   "npcs": 1
+  },
+  "10beeacc": {
+   "rgb": "#71706a",
+   "set": "f10b4e6a",
+   "share": 0.22,
+   "npcs": 1
+  },
+  "e763a3a8": {
+   "rgb": "#bca288",
+   "set": "fdff39d6",
+   "share": 0.18,
+   "npcs": 6
+  },
+  "505cbd0d": {
+   "rgb": "#261e1a",
+   "set": "cbd47bdb",
+   "share": 0.09,
+   "npcs": 1
+  },
+  "87fcf01e": {
+   "rgb": "#261e1a",
+   "set": "cbd47bdb",
+   "share": 0.09,
+   "npcs": 1
+  },
+  "def71a49": {
+   "rgb": "#553a2c",
+   "set": "feb6d7c3",
+   "share": 0.13,
+   "npcs": 1
+  },
+  "1a0cd2c4": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.12,
+   "npcs": 2
+  },
+  "027fd085": {
+   "rgb": "#9a918a",
+   "set": "5792396f",
+   "share": 0.14,
+   "npcs": 1
+  },
+  "eb197c50": {
+   "rgb": "#9a918a",
+   "set": "5792396f",
+   "share": 0.14,
+   "npcs": 1
+  },
+  "dc2633ca": {
+   "rgb": "#b8a699",
+   "set": "ba6dff29",
+   "share": 0.09,
+   "npcs": 3
+  },
+  "63376431": {
+   "rgb": "#9a918a",
+   "set": "5792396f",
+   "share": 0.14,
+   "npcs": 2
+  },
+  "5ddf7ebe": {
+   "rgb": "#9a918a",
+   "set": "5792396f",
+   "share": 0.2,
+   "npcs": 1
+  },
+  "ed52dff1": {
+   "rgb": "#3c3732",
+   "set": "b22829fe",
+   "share": 0.17,
+   "npcs": 1
+  },
+  "bf0d2cd2": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.21,
+   "npcs": 2
+  },
+  "f1739e53": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.29,
+   "npcs": 1
+  },
+  "79d2f8eb": {
+   "rgb": "#9e8767",
+   "set": "80880ac3",
+   "share": 0.16,
+   "npcs": 3
+  },
+  "8d081316": {
+   "rgb": "#31261d",
+   "set": "334a2af8",
+   "share": 0.12,
+   "npcs": 5
+  },
+  "bf271283": {
+   "rgb": "#724f39",
+   "set": "61b50a1f",
+   "share": 0.5,
+   "npcs": 1
+  },
+  "430a865c": {
+   "rgb": "#bbb4c9",
+   "set": "7724acb2",
+   "share": 0.08,
+   "npcs": 1
+  },
+  "74e4a3a6": {
+   "rgb": "#31261d",
+   "set": "334a2af8",
+   "share": 0.12,
+   "npcs": 2
+  },
+  "2d2652eb": {
+   "rgb": "#353032",
+   "set": "725c6ca9",
+   "share": 0.14,
+   "npcs": 1
+  },
+  "170454a3": {
+   "rgb": "#291b17",
+   "set": "54ac0d8c",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "11f89115": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.15,
+   "npcs": 1
+  },
+  "308d35fe": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.29,
+   "npcs": 2
+  },
+  "66072461": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.26,
+   "npcs": 1
+  },
+  "5e39e634": {
+   "rgb": "#291b17",
+   "set": "54ac0d8c",
+   "share": 1.0,
+   "npcs": 2
+  },
+  "01ea0af3": {
+   "rgb": "#bca288",
+   "set": "fdff39d6",
+   "share": 0.1,
+   "npcs": 1
+  },
+  "aaea8551": {
+   "rgb": "#9b8978",
+   "set": "25d4fd66",
+   "share": 0.09,
+   "npcs": 1
+  },
+  "20c79673": {
+   "rgb": "#55392b",
+   "set": "d08c7b6f",
+   "share": 0.06,
+   "npcs": 2
+  },
+  "d885f99f": {
+   "rgb": "#9b8978",
+   "set": "25d4fd66",
+   "share": 0.09,
+   "npcs": 1
+  },
+  "ee5e63bb": {
+   "rgb": "#9b8978",
+   "set": "25d4fd66",
+   "share": 0.09,
+   "npcs": 1
+  },
+  "42770a48": {
+   "rgb": "#9b8978",
+   "set": "25d4fd66",
+   "share": 0.08,
+   "npcs": 1
+  },
+  "91daa37a": {
+   "rgb": "#897969",
+   "set": "13e7598b",
+   "share": 0.16,
+   "npcs": 2
+  },
+  "38a56e04": {
+   "rgb": "#897969",
+   "set": "13e7598b",
+   "share": 0.16,
+   "npcs": 2
+  },
+  "0cd3e9f2": {
+   "rgb": "#bca288",
+   "set": "fdff39d6",
+   "share": 0.06,
+   "npcs": 1
+  },
+  "9f0d9679": {
+   "rgb": "#bca288",
+   "set": "fdff39d6",
+   "share": 0.06,
+   "npcs": 1
+  },
+  "236e0164": {
+   "rgb": "#937f67",
+   "set": "09864665",
+   "share": 0.17,
+   "npcs": 3
+  },
+  "6b376f70": {
+   "rgb": "#937f67",
+   "set": "09864665",
+   "share": 0.5,
+   "npcs": 1
+  },
+  "52a81682": {
+   "rgb": "#5d4937",
+   "set": "f50f1c94",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "866c6b56": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.32,
+   "npcs": 5
+  },
+  "449d21a6": {
+   "rgb": "#55392b",
+   "set": "d08c7b6f",
+   "share": 0.12,
+   "npcs": 1
+  },
+  "d23b0f77": {
+   "rgb": "#71503a",
+   "set": "60bd5913",
+   "share": 0.11,
+   "npcs": 1
+  },
+  "25a6a478": {
+   "rgb": "#353032",
+   "set": "725c6ca9",
+   "share": 0.17,
+   "npcs": 1
+  },
+  "ef4eaee8": {
+   "rgb": "#51443b",
+   "set": "4c5cedd0",
+   "share": 0.12,
+   "npcs": 2
+  },
+  "6fba6947": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.1,
+   "npcs": 3
+  },
+  "df1cb73a": {
+   "rgb": "#28211c",
+   "set": "3f54fb32",
+   "share": 0.12,
+   "npcs": 1
+  },
+  "d9d2d589": {
+   "rgb": "#28211c",
+   "set": "3f54fb32",
+   "share": 0.12,
+   "npcs": 1
+  },
+  "e4b0bb5c": {
+   "rgb": "#28211c",
+   "set": "3f54fb32",
+   "share": 0.12,
+   "npcs": 1
+  },
+  "65e69be0": {
+   "rgb": "#28211c",
+   "set": "3f54fb32",
+   "share": 0.15,
+   "npcs": 2
+  },
+  "07f67d0d": {
+   "rgb": "#555450",
+   "set": "00d1edf7",
+   "share": 0.21,
+   "npcs": 1
+  },
+  "5bc1efd2": {
+   "rgb": "#555450",
+   "set": "00d1edf7",
+   "share": 0.21,
+   "npcs": 1
+  },
+  "3acc1af4": {
+   "rgb": "#655143",
+   "set": "39fc490f",
+   "share": 0.18,
+   "npcs": 1
+  },
+  "0df39a5b": {
+   "rgb": "#544e4b",
+   "set": "3a397cfd",
+   "share": 0.22,
+   "npcs": 1
+  },
+  "f77f3b40": {
+   "rgb": "#291b17",
+   "set": "54ac0d8c",
+   "share": 0.17,
+   "npcs": 1
+  },
+  "4f842a45": {
+   "rgb": "#28211c",
+   "set": "3f54fb32",
+   "share": 0.3,
+   "npcs": 1
+  },
+  "1632e175": {
+   "rgb": "#261e1a",
+   "set": "cbd47bdb",
+   "share": 0.26,
+   "npcs": 2
+  },
+  "4b5696b8": {
+   "rgb": "#261e1a",
+   "set": "cbd47bdb",
+   "share": 0.38,
+   "npcs": 1
+  },
+  "6d1fd9ef": {
+   "rgb": "#261e1a",
+   "set": "cbd47bdb",
+   "share": 0.3,
+   "npcs": 1
+  },
+  "478dee15": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.13,
+   "npcs": 2
+  },
+  "b564389c": {
+   "rgb": "#362f28",
+   "set": "f74ecc63",
+   "share": 0.18,
+   "npcs": 1
+  },
+  "5cfdba06": {
+   "rgb": "#362f28",
+   "set": "f74ecc63",
+   "share": 0.18,
+   "npcs": 1
+  },
+  "cffcb4a9": {
+   "rgb": "#362f28",
+   "set": "f74ecc63",
+   "share": 0.09,
+   "npcs": 2
+  },
+  "20fdbba2": {
+   "rgb": "#d8bd97",
+   "set": "56ade087",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "ea3bc69c": {
+   "rgb": "#d8bd97",
+   "set": "56ade087",
+   "share": 0.33,
+   "npcs": 3
+  },
+  "6e9317ad": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.19,
+   "npcs": 1
+  },
+  "258cf4db": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.25,
+   "npcs": 1
+  },
+  "b2ee85d3": {
+   "rgb": "#82756a",
+   "set": "03ce4d49",
+   "share": 0.2,
+   "npcs": 1
+  },
+  "31b2ff14": {
+   "rgb": "#261e1a",
+   "set": "cbd47bdb",
+   "share": 0.17,
+   "npcs": 2
+  },
+  "6d7f2365": {
+   "rgb": "#82756a",
+   "set": "03ce4d49",
+   "share": 0.11,
+   "npcs": 2
+  },
+  "dab2c99a": {
+   "rgb": "#28211c",
+   "set": "3f54fb32",
+   "share": 0.18,
+   "npcs": 2
+  },
+  "de61ef6a": {
+   "rgb": "#85847f",
+   "set": "2861d94e",
+   "share": 0.25,
+   "npcs": 2
+  },
+  "76463c9f": {
+   "rgb": "#624737",
+   "set": "46bc3ffd",
+   "share": 0.12,
+   "npcs": 1
+  },
+  "993de1f4": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.29,
+   "npcs": 1
+  },
+  "ea945c27": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.29,
+   "npcs": 1
+  },
+  "6a5c9d4a": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.29,
+   "npcs": 1
+  },
+  "1093610a": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.29,
+   "npcs": 1
+  },
+  "d9c8b562": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.29,
+   "npcs": 1
+  },
+  "b67c3648": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.12,
+   "npcs": 2
+  },
+  "f9bfc9be": {
+   "rgb": "#4f392a",
+   "set": "4d2fccd0",
+   "share": 0.35,
+   "npcs": 3
+  },
+  "e45f6f64": {
+   "rgb": "#261e1a",
+   "set": "cbd47bdb",
+   "share": 0.11,
+   "npcs": 6
+  },
+  "00bd7c4d": {
+   "rgb": "#77685b",
+   "set": "ea2699fa",
+   "share": 0.12,
+   "npcs": 1
+  },
+  "c439a869": {
+   "rgb": "#82756a",
+   "set": "03ce4d49",
+   "share": 0.12,
+   "npcs": 2
+  },
+  "05e2853f": {
+   "rgb": "#573f2f",
+   "set": "39e6ba7f",
+   "share": 0.29,
+   "npcs": 1
+  },
+  "e45faf93": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.58,
+   "npcs": 3
+  },
+  "20ec32a7": {
+   "rgb": "#362f28",
+   "set": "f74ecc63",
+   "share": 0.25,
+   "npcs": 1
+  },
+  "aeea6331": {
+   "rgb": "#362f28",
+   "set": "f74ecc63",
+   "share": 0.25,
+   "npcs": 1
+  },
+  "3048bd70": {
+   "rgb": "#9e8767",
+   "set": "80880ac3",
+   "share": 0.11,
+   "npcs": 1
+  },
+  "7b8e3ec7": {
+   "rgb": "#9e8767",
+   "set": "80880ac3",
+   "share": 0.11,
+   "npcs": 1
+  },
+  "ca8e05c5": {
+   "rgb": "#9e8767",
+   "set": "80880ac3",
+   "share": 0.23,
+   "npcs": 2
+  },
+  "c91115e6": {
+   "rgb": "#9e8767",
+   "set": "80880ac3",
+   "share": 0.23,
+   "npcs": 2
+  },
+  "db61a55a": {
+   "rgb": "#9e8767",
+   "set": "80880ac3",
+   "share": 0.36,
+   "npcs": 1
+  },
+  "f1a15fd4": {
+   "rgb": "#9e8767",
+   "set": "80880ac3",
+   "share": 0.36,
+   "npcs": 1
+  },
+  "91a82f64": {
+   "rgb": "#2f2825",
+   "set": "babff20a",
+   "share": 0.27,
+   "npcs": 1
+  },
+  "bfe1f9ff": {
+   "rgb": "#85847f",
+   "set": "2861d94e",
+   "share": 0.19,
+   "npcs": 1
+  },
+  "2ee16780": {
+   "rgb": "#827469",
+   "set": "fbd23d51",
+   "share": 0.21,
+   "npcs": 1
+  },
+  "4f9c083a": {
+   "rgb": "#28211c",
+   "set": "3f54fb32",
+   "share": 0.35,
+   "npcs": 1
+  },
+  "65d7410a": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.33,
+   "npcs": 1
+  },
+  "b19ea6aa": {
+   "rgb": "#be715d",
+   "set": "0cc60e53",
+   "share": 0.5,
+   "npcs": 1
+  },
+  "782de874": {
+   "rgb": "#a88e74",
+   "set": "ffc3b2e0",
+   "share": 0.16,
+   "npcs": 1
+  },
+  "911c1c87": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.18,
+   "npcs": 1
+  },
+  "e4cdca7d": {
+   "rgb": "#28211c",
+   "set": "3f54fb32",
+   "share": 0.25,
+   "npcs": 1
+  },
+  "5d788b10": {
+   "rgb": "#2f2825",
+   "set": "babff20a",
+   "share": 0.22,
+   "npcs": 1
+  },
+  "f432f474": {
+   "rgb": "#4e2510",
+   "set": "7a27d354",
+   "share": 0.22,
+   "npcs": 1
+  },
+  "e8958cc3": {
+   "rgb": "#51443b",
+   "set": "4c5cedd0",
+   "share": 0.06,
+   "npcs": 2
+  },
+  "b3bfc92f": {
+   "rgb": "#51443b",
+   "set": "4c5cedd0",
+   "share": 0.06,
+   "npcs": 2
+  },
+  "31726cd6": {
+   "rgb": "#402013",
+   "set": "5f5f7a51",
+   "share": 0.67,
+   "npcs": 1
+  },
+  "d04280bc": {
+   "rgb": "#28211c",
+   "set": "3f54fb32",
+   "share": 0.12,
+   "npcs": 1
+  },
+  "d7a20425": {
+   "rgb": "#261e1a",
+   "set": "cbd47bdb",
+   "share": 0.25,
+   "npcs": 2
+  },
+  "064541a8": {
+   "rgb": "#77685b",
+   "set": "ea2699fa",
+   "share": 0.17,
+   "npcs": 1
+  },
+  "557548ad": {
+   "rgb": "#9a918a",
+   "set": "5792396f",
+   "share": 0.38,
+   "npcs": 2
+  },
+  "f86db3cc": {
+   "rgb": "#9a918a",
+   "set": "5792396f",
+   "share": 0.25,
+   "npcs": 1
+  },
+  "de14a44f": {
+   "rgb": "#827469",
+   "set": "fbd23d51",
+   "share": 0.25,
+   "npcs": 1
+  },
+  "36d28c41": {
+   "rgb": "#a2566f",
+   "set": "700e0a1d",
+   "share": 0.5,
+   "npcs": 1
+  },
+  "21c034d4": {
+   "rgb": "#29abaf",
+   "set": "519ff843",
+   "share": 0.17,
+   "npcs": 1
+  },
+  "dc2bc744": {
+   "rgb": "#222221",
+   "set": "65a45396",
+   "share": 1.0,
+   "npcs": 1
+  },
+  "4a5a491c": {
+   "rgb": "#a59689",
+   "set": "4f0478a3",
+   "share": 0.14,
+   "npcs": 1
+  },
+  "ac184a2c": {
+   "rgb": "#54402c",
+   "set": "5347be28",
+   "share": 0.15,
+   "npcs": 1
+  },
+  "ce201c66": {
+   "rgb": "#54402c",
+   "set": "5347be28",
+   "share": 0.16,
+   "npcs": 1
+  },
+  "011b0bde": {
+   "rgb": "#261e1a",
+   "set": "cbd47bdb",
+   "share": 0.09,
+   "npcs": 1
+  },
+  "ab905d04": {
+   "rgb": "#82756a",
+   "set": "03ce4d49",
+   "share": 0.2,
+   "npcs": 1
+  },
+  "34f3221f": {
+   "rgb": "#121212",
+   "set": "2f94d443",
+   "share": 0.24,
+   "npcs": 1
+  },
+  "b5faa31b": {
+   "rgb": "#3c3732",
+   "set": "b22829fe",
+   "share": 0.22,
+   "npcs": 1
+  },
+  "e6c4820c": {
+   "rgb": "#28211c",
+   "set": "3f54fb32",
+   "share": 0.37,
+   "npcs": 1
+  },
+  "cf62d2dc": {
+   "rgb": "#28211c",
+   "set": "3f54fb32",
+   "share": 0.37,
+   "npcs": 1
+  },
+  "0cd5a0ca": {
+   "rgb": "#362f28",
+   "set": "f74ecc63",
+   "share": 0.19,
+   "npcs": 1
+  },
+  "4b2d736f": {
+   "rgb": "#362f28",
+   "set": "f74ecc63",
+   "share": 0.19,
+   "npcs": 1
+  },
+  "e707d4c2": {
+   "rgb": "#51443b",
+   "set": "4c5cedd0",
+   "share": 0.4,
+   "npcs": 1
+  },
+  "42f5a770": {
+   "rgb": "#82756a",
+   "set": "03ce4d49",
+   "share": 0.21,
+   "npcs": 1
+  },
+  "f668d9f2": {
+   "rgb": "#82756a",
+   "set": "03ce4d49",
+   "share": 0.17,
+   "npcs": 1
+  },
+  "e9d9785f": {
+   "rgb": "#573f2f",
+   "set": "39e6ba7f",
+   "share": 0.13,
+   "npcs": 1
+  },
+  "fd11ce32": {
+   "rgb": "#573f2f",
+   "set": "39e6ba7f",
+   "share": 0.13,
+   "npcs": 1
+  },
+  "9488bbbc": {
+   "rgb": "#261e1a",
+   "set": "cbd47bdb",
+   "share": 0.16,
+   "npcs": 1
+  },
+  "fc48b3fd": {
+   "rgb": "#353032",
+   "set": "725c6ca9",
+   "share": 0.25,
+   "npcs": 1
+  },
+  "ecdc7f12": {
+   "rgb": "#28211c",
+   "set": "3f54fb32",
+   "share": 0.24,
+   "npcs": 1
+  },
+  "c981a6cc": {
+   "rgb": "#28211c",
+   "set": "3f54fb32",
+   "share": 0.29,
+   "npcs": 1
+  },
+  "0e9aabbe": {
+   "rgb": "#341f1e",
+   "set": "487b01e0",
+   "share": 1.0,
+   "npcs": 1
+  }
+ }
+}
